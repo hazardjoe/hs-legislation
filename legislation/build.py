@@ -82,6 +82,8 @@ def _download(url: str, latest: dict, key: str, get_bytes, wait):
             data = get_bytes(u, key)
         except api.FetchError as e:
             error = str(e)
+            if e.status == 429:
+                break
             continue
         try:
             inst = convert.parse(data)

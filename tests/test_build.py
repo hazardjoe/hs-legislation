@@ -284,6 +284,12 @@ class BuildTest(unittest.TestCase):
         self.assertEqual(self.run_build(fake), 0)
         self.assertIn(base + "latest.xml", fake.bytes_calls)
 
+    def test_rate_limit_stops_trying(self):
+        fake = FakeApi(versions={W1: versions_for(W1, newest="2026-12-01B"), W2: versions_for(W2)},
+                       fail_bytes={"1990/109": 429})
+        self.assertEqual(self.run_build(fake), 1)
+        self.assertEqual(len([u for u in fake.bytes_calls if "1990/109" in u]), 1)
+
     def test_lettered_version_tries_dated_first(self):
         base = "https://www.legislation.govt.nz/act/public/1990/109/en/"
         fake = FakeApi(versions={W1: versions_for(W1, newest="2026-12-01B"), W2: versions_for(W2)},
