@@ -58,7 +58,7 @@ class FixtureTest(unittest.TestCase):
     def test_section_3(self):
         s3 = next(s for s in self.inst.sections if s.label == "3")
         self.assertEqual(s3.heading, "Application")
-        self.assertEqual(s3.file, "s3.md")
+        self.assertEqual(s3.file, "section-3.md")
         self.assertEqual(s3.ref, "s 3")
         self.assertEqual(s3.part, "Part 1 General provisions")
         self.assertIn("\n  (a) by the legislative, executive, or judicial branches", s3.markdown)
@@ -125,20 +125,20 @@ class SmallTest(unittest.TestCase):
     def test_odd_labels(self):
         self.assertEqual(
             [s.file for s in self.inst.sections],
-            ["s36a.md", "s6aa.md", "s36a-2.md", "s7.md", "schedule-1.md"],
+            ["section-36a.md", "section-6aa.md", "section-36a-2.md", "section-7.md", "schedule-1.md"],
         )
-        self.assertEqual(self.by_file["s36a.md"].ref, "r 36A")
-        self.assertEqual(self.by_file["s36a.md"].part, "Part 1 Preliminary > Subpart 2 Duties")
-        self.assertEqual(self.by_file["s6aa.md"].part, "Part 1 Preliminary")
+        self.assertEqual(self.by_file["section-36a.md"].ref, "r 36A")
+        self.assertEqual(self.by_file["section-36a.md"].part, "Part 1 Preliminary > Subpart 2 Duties")
+        self.assertEqual(self.by_file["section-6aa.md"].part, "Part 1 Preliminary")
 
     def test_inline_markup_kept(self):
         self.assertEqual(
-            self.by_file["s36a.md"].markdown,
+            self.by_file["section-36a.md"].markdown,
             "(1) A person must comply with section 2 of the Act.",
         )
 
     def test_repealed_kept(self):
-        md = self.by_file["s7.md"].markdown
+        md = self.by_file["section-7.md"].markdown
         self.assertTrue(md.startswith("[Repealed]"))
         self.assertIn("Amendment notes: Regulation 7: repealed, on 1 May 2024.", md)
 
@@ -158,7 +158,7 @@ class SmallTest(unittest.TestCase):
                b'</body><end><schedule.group><schedule><label>2</label><heading>S</heading>'
                b'<para><text>Schedule text.</text></para></schedule></schedule.group></end></act>')
         files = [s.file for s in convert.parse(xml).sections]
-        self.assertEqual(files, ["s1.md", "schedule-2.md"])
+        self.assertEqual(files, ["section-1.md", "schedule-2.md"])
 
 
 if __name__ == "__main__":

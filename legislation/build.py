@@ -1,4 +1,4 @@
-"""Build data/<region>/ from the NZ Legislation API.
+"""Build data/<jurisdiction>/ from the NZ Legislation API.
 
 Usage: python3 -m legislation.build nz
 
@@ -162,17 +162,17 @@ def _build_work(work, data_dir, old_entry, key, get_json, get_bytes, wait, fetch
     return entry, files
 
 
-def run(root: Path, region: str, key: str, get_json=api.get_json, get_bytes=api.get_bytes,
+def run(root: Path, jurisdiction: str, key: str, get_json=api.get_json, get_bytes=api.get_bytes,
         now: datetime.datetime | None = None, sleep=time.sleep) -> int:
     """Returns the number of failed requests: works plus the search."""
-    if region != "nz":
-        raise ValueError(f"unknown region: {region}")
+    if jurisdiction != "nz":
+        raise ValueError(f"unknown jurisdiction: {jurisdiction}")
     now = now or datetime.datetime.now(datetime.timezone.utc)
     fetched = now.strftime("%Y-%m-%d")
-    data_dir = root / "data" / region
-    works = json.loads((root / "regions" / region / "instruments.json").read_text(encoding="utf-8"))
+    data_dir = root / "data" / jurisdiction
+    works = json.loads((root / "jurisdictions" / jurisdiction / "works.json").read_text(encoding="utf-8"))
     old_index = _load(data_dir / "index.json") or {}
-    old_entries = {e.get("work_id"): e for e in old_index.get("instruments", [])}
+    old_entries = {e.get("work_id"): e for e in old_index.get("works", [])}
 
     first = [True]
 
@@ -231,7 +231,7 @@ def run(root: Path, region: str, key: str, get_json=api.get_json, get_bytes=api.
         "generated_at": now.strftime("%Y-%m-%dT%H:%M:%SZ"),
         "notice": convert.NOTICE,
         "source": SOURCE,
-        "instruments": entries,
+        "works": entries,
         "search": search,
         "errors": errors,
     }), encoding="utf-8")
@@ -247,7 +247,7 @@ def main(argv: list) -> int:
         print("NZ_LEGISLATION_API_KEY is not set", file=sys.stderr)
         return 1
     root = Path(__file__).resolve().parents[1]
-    works = len(json.loads((root / "regions" / "nz" / "instruments.json").read_text()))
+    works = len(json.loads((root / "jurisdictions" / "nz" / "works.json").read_text()))
     failed = run(root, "nz", key)
     return 1 if failed == works + 1 else 0
 

@@ -66,8 +66,8 @@ class BuildTest(unittest.TestCase):
     def setUp(self):
         self.tmp = tempfile.TemporaryDirectory()
         self.root = Path(self.tmp.name)
-        (self.root / "regions" / "nz").mkdir(parents=True)
-        (self.root / "regions" / "nz" / "instruments.json").write_text(json.dumps([
+        (self.root / "jurisdictions" / "nz").mkdir(parents=True)
+        (self.root / "jurisdictions" / "nz" / "works.json").write_text(json.dumps([
             {"work_id": W1, "title": "Bill of Rights"},
             {"work_id": W2, "title": "Second work"},
         ]))
@@ -85,7 +85,7 @@ class BuildTest(unittest.TestCase):
         return json.loads((self.data / "index.json").read_text(encoding="utf-8"))
 
     def entry(self, work_id):
-        return next(i for i in self.index()["instruments"] if i["work_id"] == work_id)
+        return next(i for i in self.index()["works"] if i["work_id"] == work_id)
 
     def snapshot(self):
         return {p: p.read_bytes() for p in self.root.rglob("*") if p.is_file()}
@@ -108,7 +108,7 @@ class BuildTest(unittest.TestCase):
         self.assertEqual(contents["version_id"], "act_public_1990_109_en_2022-08-30")
         self.assertEqual(len(contents["sections"]), 31)
         self.assertEqual(len(list(work.glob("*.md"))), 32)
-        s3 = (work / "s3.md").read_text(encoding="utf-8")
+        s3 = (work / "section-3.md").read_text(encoding="utf-8")
         self.assertTrue(s3.startswith("# New Zealand Bill of Rights Act 1990, s 3 Application\n"))
         self.assertIn("Fetched 13 December 2026", s3)
         self.assertTrue((work / "full.md").read_text(encoding="utf-8").startswith(
@@ -117,11 +117,11 @@ class BuildTest(unittest.TestCase):
     def test_same_version_downloads_nothing(self):
         self.run_build(FakeApi())
         fake = FakeApi()
-        before = (self.data / "works" / W1 / "s3.md").read_bytes()
+        before = (self.data / "works" / W1 / "section-3.md").read_bytes()
         self.assertEqual(self.run_build(fake, now=T2), 0)
         self.assertEqual(fake.bytes_calls, [])
         self.assertEqual(self.index()["generated_at"], "2026-12-20T06:00:00Z")
-        self.assertEqual((self.data / "works" / W1 / "s3.md").read_bytes(), before)
+        self.assertEqual((self.data / "works" / W1 / "section-3.md").read_bytes(), before)
 
     def test_new_version_reports_changes(self):
         self.run_build(FakeApi())
@@ -134,7 +134,7 @@ class BuildTest(unittest.TestCase):
         self.assertEqual(e["changes"], {"changed": ["3"], "added": [], "removed": []})
         self.assertEqual(e["previous_version_id"], "act_public_1990_109_en_2022-08-30")
         self.assertIn("applies to acts done",
-                      (self.data / "works" / W1 / "s3.md").read_text(encoding="utf-8"))
+                      (self.data / "works" / W1 / "section-3.md").read_text(encoding="utf-8"))
         # A third run with no new version keeps the changes from the last new version.
         self.run_build(FakeApi(versions={W1: versions_for(W1, newest="2026-12-01"),
                                          W2: versions_for(W2)}, xml={url: edited}))
@@ -225,7 +225,7 @@ class BuildTest(unittest.TestCase):
         bad["results"][0]["act_status"] = ["in_force"]
         self.assertEqual(self.run_build(FakeApi(versions={W1: versions_for(W1), W2: bad})), 1)
         self.assertEqual(self.index()["errors"], [{"work_id": W2, "error": "Unexpected error"}])
-        self.assertTrue((self.data / "works" / W1 / "s3.md").exists())
+        self.assertTrue((self.data / "works" / W1 / "section-3.md").exists())
 
     def test_unexpected_search_reply_keeps_works(self):
         import copy
@@ -237,13 +237,13 @@ class BuildTest(unittest.TestCase):
         self.assertEqual(self.run_build(fake), 1)
         self.assertEqual(self.index()["errors"], [{"work_id": "search", "error": "Unexpected error"}])
 
-    def test_other_region_refused(self):
+    def test_other_jurisdiction_refused(self):
         with self.assertRaises(ValueError):
             build.run(self.root, "au", KEY, now=T1)
 
 
 class MainTest(unittest.TestCase):
-    def test_bad_region_exits_2(self):
+    def test_bad_jurisdiction_exits_2(self):
         self.assertEqual(build.main(["build", "au"]), 2)
 
     def test_missing_key_exits_1(self):

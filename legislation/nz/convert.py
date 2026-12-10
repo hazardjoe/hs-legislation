@@ -118,7 +118,7 @@ def parse(xml: bytes) -> Instrument:
                 label = _text(k.find("label"))
                 body = _render_children(k, 0, skip=(k.find("label"), k.find("heading")))
                 add(label, _text(k.find("heading")), " > ".join(path),
-                    "s" + _slug(label), f"{letter} {label}", body)
+                    "section-" + _slug(label), f"{letter} {label}", body)
             elif k.tag == "schedule":
                 number = _text(k.find("label"))
                 label = f"Schedule {number}".strip()
