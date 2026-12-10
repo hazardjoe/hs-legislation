@@ -134,7 +134,7 @@ def parse(xml: bytes) -> Instrument:
     return inst
 
 
-def _words_date(iso: str) -> str:
+def words_date(iso: str) -> str:
     try:
         d = datetime.date.fromisoformat(iso[:10])
     except ValueError:
@@ -146,8 +146,8 @@ def section_header(work_title: str, sec: Section, as_at: str, status: str,
                    source: str, fetched: str) -> str:
     return (
         f"# {work_title}, {sec.ref} {sec.heading}\n"
-        f"As at {_words_date(as_at)} · {status} · Source: {source} · "
-        f"Fetched {_words_date(fetched)}\n"
+        f"As at {words_date(as_at)} · {status} · Source: {source} · "
+        f"Fetched {words_date(fetched)}\n"
         f"{NOTICE}\n"
     )
 

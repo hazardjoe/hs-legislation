@@ -1,0 +1,240 @@
+"""Build data/<region>/ from the NZ Legislation API.
+
+Usage: python3 -m legislation.build nz
+
+A work's files are rewritten only when its latest version is new. When one
+work fails, its committed files and index entry stay as they were and it is
+listed under "errors". When every request fails, nothing is written.
+"""
+
+from __future__ import annotations
+
+import datetime
+import json
+import os
+import sys
+import time
+import xml.etree.ElementTree as ET
+from pathlib import Path
+
+from legislation import diff
+from legislation.nz import api, convert, shape
+
+SOURCE = "NZ Legislation API (api.legislation.govt.nz)"
+
+
+class WorkError(Exception):
+    pass
+
+
+def _dump(data) -> str:
+    return json.dumps(data, indent=2, ensure_ascii=False) + "\n"
+
+
+def _load(path: Path):
+    try:
+        return json.loads(path.read_text(encoding="utf-8"))
+    except (OSError, ValueError):
+        return None
+
+
+def _body(md: str) -> str:
+    """A section file without its header lines."""
+    return md.split("\n\n", 1)[1] if "\n\n" in md else ""
+
+
+def _dated_url(url: str, as_at: str | None) -> str | None:
+    if as_at and url.endswith("/latest.xml"):
+        return url[: -len("latest.xml")] + as_at + ".xml"
+    return None
+
+
+def _download(url: str, as_at: str | None, key: str, get_bytes, wait):
+    """The XML and the URL it came from. Tries the dated link when latest.xml fails."""
+    urls = [url] + [u for u in [_dated_url(url, as_at)] if u]
+    error = None
+    for u in urls:
+        try:
+            wait()
+            data = get_bytes(u, key)
+        except api.FetchError as e:
+            error = str(e)
+            if e.status != 404:
+                break
+            continue
+        try:
+            inst = convert.parse(data)
+        except (ValueError, ET.ParseError):
+            error = "Reply was not legislation XML"
+            continue
+        if not inst.sections:
+            error = "Reply was not legislation XML"
+            continue
+        return inst, u
+    raise WorkError(error)
+
+
+def _build_work(work, data_dir, old_entry, key, get_json, get_bytes, wait, fetched):
+    """The work's new index entry, and files to write (path: text) or None to keep them."""
+    work_id = work["work_id"]
+    try:
+        wait()
+        v = shape.shape_versions(work_id, get_json(api.versions_path(work_id), key))
+    except api.FetchError as e:
+        raise WorkError(str(e))
+    latest = v["latest"]
+    if latest is None:
+        raise WorkError("No versions returned")
+
+    work_dir = data_dir / "works" / work_id
+    old = _load(work_dir / "contents.json")
+    title = v["title"] or work["title"]
+    entry = {
+        "work_id": work_id,
+        "title": title,
+        "status": latest["status"],
+        "total_versions": v["total_versions"],
+        "latest": latest,
+        "changes": None,
+        "previous_version_id": None,
+        "files": {"contents": f"works/{work_id}/contents.json", "full": f"works/{work_id}/full.md"},
+    }
+    if old and old.get("version_id") == latest["version_id"]:
+        if old_entry:
+            entry["changes"] = old_entry.get("changes")
+            entry["previous_version_id"] = old_entry.get("previous_version_id")
+        return entry, None
+
+    if not latest["xml"]:
+        raise WorkError("No XML for this version")
+    inst, source_xml = _download(latest["xml"], latest["as_at"], key, get_bytes, wait)
+
+    old_bodies = None
+    if old:
+        old_bodies = {}
+        for s in old.get("sections", []):
+            try:
+                old_bodies[s["label"]] = _body((work_dir / s["file"]).read_text(encoding="utf-8"))
+            except (OSError, KeyError, TypeError):
+                pass
+    entry["changes"] = diff.compare(old_bodies, {s.label: s.markdown for s in inst.sections})
+    entry["previous_version_id"] = old.get("version_id") if old else None
+
+    as_at = latest["as_at"] or inst.as_at
+    source = latest["html"] or "https://www.legislation.govt.nz/"
+    files = {}
+    for s in inst.sections:
+        header = convert.section_header(title, s, as_at, latest["status"], source, fetched)
+        files[s.file] = header + "\n" + s.markdown + "\n"
+    full_header = (
+        f"# {title}\n"
+        f"As at {convert.words_date(as_at)} · {latest['status']} · Source: {source} · "
+        f"Fetched {convert.words_date(fetched)}\n"
+        f"{convert.NOTICE}\n"
+    )
+    files["full.md"] = convert.render_full(inst, full_header)
+    files["contents.json"] = _dump({
+        "work_id": work_id,
+        "title": title,
+        "version_id": latest["version_id"],
+        "as_at": as_at,
+        "status": latest["status"],
+        "source_xml": source_xml,
+        "fetched_at": fetched,
+        "sections": [
+            {"label": s.label, "ref": s.ref, "heading": s.heading, "part": s.part, "file": s.file}
+            for s in inst.sections
+        ],
+    })
+    return entry, files
+
+
+def run(root: Path, region: str, key: str, get_json=api.get_json, get_bytes=api.get_bytes,
+        now: datetime.datetime | None = None, sleep=time.sleep) -> int:
+    """Returns the number of failed requests: works plus the search."""
+    if region != "nz":
+        raise ValueError(f"unknown region: {region}")
+    now = now or datetime.datetime.now(datetime.timezone.utc)
+    fetched = now.strftime("%Y-%m-%d")
+    data_dir = root / "data" / region
+    works = json.loads((root / "regions" / region / "instruments.json").read_text(encoding="utf-8"))
+    old_index = _load(data_dir / "index.json") or {}
+    old_entries = {e.get("work_id"): e for e in old_index.get("instruments", [])}
+
+    first = [True]
+
+    def wait():
+        if not first[0]:
+            sleep(1)
+        first[0] = False
+
+    entries, errors, writes = [], [], {}
+    for work in works:
+        work_id = work["work_id"]
+        old_entry = old_entries.get(work_id)
+        try:
+            entry, files = _build_work(work, data_dir, old_entry, key, get_json, get_bytes,
+                                       wait, fetched)
+        except WorkError as e:
+            errors.append({"work_id": work_id, "error": str(e) or "Unknown error"})
+            entries.append(old_entry or {
+                "work_id": work_id, "title": work["title"], "status": None,
+                "total_versions": None, "latest": None, "changes": None,
+                "previous_version_id": None, "files": None,
+            })
+            print(f"ERROR {work_id}: {errors[-1]['error']}")
+            continue
+        entries.append(entry)
+        if files is not None:
+            writes[work_id] = files
+        print(f"OK    {work_id}: {entry['latest']['version_id']}"
+              + (" (new)" if files is not None else ""))
+
+    try:
+        wait()
+        search = shape.shape_search(get_json(api.SEARCH_PATH, key))
+    except api.FetchError as e:
+        errors.append({"work_id": "search", "error": str(e)})
+        search = old_index.get("search")
+        print(f"ERROR search: {e}")
+
+    if len(errors) == len(works) + 1:
+        print("Every request failed; nothing written.")
+        return len(errors)
+
+    for work_id, files in writes.items():
+        work_dir = data_dir / "works" / work_id
+        work_dir.mkdir(parents=True, exist_ok=True)
+        for old_md in work_dir.glob("*.md"):
+            old_md.unlink()
+        for name, text in files.items():
+            (work_dir / name).write_text(text, encoding="utf-8")
+
+    data_dir.mkdir(parents=True, exist_ok=True)
+    (data_dir / "index.json").write_text(_dump({
+        "generated_at": now.strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "notice": convert.NOTICE,
+        "source": SOURCE,
+        "instruments": entries,
+        "search": search,
+        "errors": errors,
+    }), encoding="utf-8")
+    return len(errors)
+
+
+def main(argv: list) -> int:
+    if len(argv) != 2 or argv[1] != "nz":
+        print("usage: python3 -m legislation.build nz", file=sys.stderr)
+        return 2
+    key = os.environ.get("NZ_LEGISLATION_API_KEY", "")
+    if not key:
+        print("NZ_LEGISLATION_API_KEY is not set", file=sys.stderr)
+        return 1
+    root = Path(__file__).resolve().parents[1]
+    works = len(json.loads((root / "regions" / "nz" / "instruments.json").read_text()))
+    failed = run(root, "nz", key)
+    return 1 if failed == works + 1 else 0
+
+
+if __name__ == "__main__":
+    sys.exit(main(sys.argv))
