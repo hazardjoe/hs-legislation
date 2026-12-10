@@ -82,8 +82,6 @@ def _download(url: str, latest: dict, key: str, get_bytes, wait):
             data = get_bytes(u, key)
         except api.FetchError as e:
             error = str(e)
-            if e.status != 404:
-                break
             continue
         try:
             inst = convert.parse(data)
@@ -159,7 +157,8 @@ def _build_work(work, data_dir, old_entry, key, get_json, get_bytes, wait, fetch
             old_bodies, {k: s.markdown for k, s in zip(new_keys, inst.sections)})
         entry["previous_version_id"] = old.get("version_id") if old else None
 
-    as_at = latest["as_at"] or inst.as_at
+    # The headers give the date of the text actually fetched.
+    as_at = inst.as_at or latest["as_at"]
     return entry, _render_files(work_id, title, inst, latest, as_at, source, source_xml, fetched)
 
 

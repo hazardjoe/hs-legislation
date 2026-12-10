@@ -271,6 +271,18 @@ class BuildTest(unittest.TestCase):
                        xml={base + "2026-12-01.xml": xml_at("2026-11-30")})
         self.assertEqual(self.run_build(fake), 0)
         self.assertEqual(self.index()["errors"], [])
+        s3 = (self.data / "works" / W1 / "section-3.md").read_text(encoding="utf-8")
+        self.assertIn("As at 30 November 2026", s3)
+        contents = json.loads((self.data / "works" / W1 / "contents.json").read_text())
+        self.assertEqual(contents["as_at"], "2026-11-30")
+
+    def test_dated_server_error_tries_latest(self):
+        base = "https://www.legislation.govt.nz/act/public/1990/109/en/"
+        fake = FakeApi(versions={W1: versions_for(W1, newest="2026-12-01B"), W2: versions_for(W2)},
+                       fail_bytes={"2026-12-01B.xml": 503},
+                       xml={base + "latest.xml": xml_at("2026-12-01")})
+        self.assertEqual(self.run_build(fake), 0)
+        self.assertIn(base + "latest.xml", fake.bytes_calls)
 
     def test_lettered_version_tries_dated_first(self):
         base = "https://www.legislation.govt.nz/act/public/1990/109/en/"
