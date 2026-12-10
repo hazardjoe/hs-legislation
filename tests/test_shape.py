@@ -34,6 +34,11 @@ class VersionsTest(unittest.TestCase):
     def test_bad_work_id_gives_no_latest(self):
         shaped = shape.shape_versions("evil; rm -rf", self.raw)
         self.assertIsNone(shaped["latest"])
+        self.assertIsNone(shape.shape_versions("act_public_1990_109\n", self.raw)["latest"])
+        raw = load("api-versions-act_public_1990_109.json")
+        raw["results"][0]["version_id"] += "\n"
+        newest = shape.shape_versions("act_public_1990_109", raw)["latest"]["version_id"]
+        self.assertEqual(newest, raw["results"][1]["version_id"])
 
     def test_offsite_link_blanked(self):
         raw = load("api-versions-act_public_1990_109.json")
@@ -130,6 +135,8 @@ class ApiTest(unittest.TestCase):
     def test_versions_path_refuses_bad_id(self):
         with self.assertRaises(ValueError):
             api.versions_path("../../evil")
+        with self.assertRaises(ValueError):
+            api.versions_path("act_public_2015_70\n")
 
     def test_fetch_error_message_is_status_only(self):
         self.assertEqual(str(api.FetchError(429)), "HTTP 429")

@@ -19,7 +19,12 @@ T1 = datetime.datetime(2026, 12, 13, 6, 0, 0, tzinfo=datetime.timezone.utc)
 T2 = T1 + datetime.timedelta(days=7)
 
 
-def versions_for(work_id, newest=None):
+def xml_at(as_at, old=b"", new=b""):
+    """The fixture XML with its as-at date moved, and optionally one phrase edited."""
+    return XML.replace(b'date.as.at="2022-08-30"', b'date.as.at="%s"' % as_at.encode()).replace(old, new)
+
+
+def versions_for(work_id, newest=None, status=None):
     """The fixture's versions reply, moved to another work ID or with a newer first version."""
     text = VERSIONS.replace("1990_109", work_id[-8:]).replace(
         "1990/109", work_id[-8:].replace("_", "/")
@@ -28,6 +33,8 @@ def versions_for(work_id, newest=None):
     if newest:
         first = data["results"][0]
         first["version_id"] = first["version_id"].replace("2022-08-30", newest)
+    if status:
+        data["results"][0]["act_status"] = status
     return data
 
 
@@ -125,7 +132,7 @@ class BuildTest(unittest.TestCase):
 
     def test_new_version_reports_changes(self):
         self.run_build(FakeApi())
-        edited = XML.replace(b"applies only to acts done", b"applies to acts done")
+        edited = xml_at("2026-12-01", b"applies only to acts done", b"applies to acts done")
         url = "https://www.legislation.govt.nz/act/public/1990/109/en/latest.xml"
         fake = FakeApi(versions={W1: versions_for(W1, newest="2026-12-01"),
                                  W2: versions_for(W2)}, xml={url: edited})
@@ -144,8 +151,10 @@ class BuildTest(unittest.TestCase):
         self.run_build(FakeApi())
         old_w2 = self.entry(W2)
         w2_files = {p: p.read_bytes() for p in (self.data / "works" / W2).iterdir()}
+        url = "https://www.legislation.govt.nz/act/public/1990/109/en/latest.xml"
         fake = FakeApi(versions={W1: versions_for(W1, newest="2026-12-01"),
-                                 W2: versions_for(W2)}, fail_json={W2: 429})
+                                 W2: versions_for(W2)}, fail_json={W2: 429},
+                       xml={url: xml_at("2026-12-01")})
         self.assertEqual(self.run_build(fake, now=T2), 1)
         idx = self.index()
         self.assertEqual(idx["errors"], [{"work_id": W2, "error": "HTTP 429"}])
@@ -208,15 +217,15 @@ class BuildTest(unittest.TestCase):
                          [{"work_id": W2, "error": "No XML for this version"}])
 
     def test_duplicate_labels_reported(self):
-        def act(first):
-            return ("<act date.as.at=\"2022-08-30\"><cover><title>T</title></cover><body>"
+        def act(first, as_at="2022-08-30"):
+            return (f"<act date.as.at=\"{as_at}\"><cover><title>T</title></cover><body>"
                     f"<prov><label>5</label><heading>A</heading><prov.body><subprov><label/><para><text>{first}</text></para></subprov></prov.body></prov>"
                     "<prov><label>5</label><heading>B</heading><prov.body><subprov><label/><para><text>Second.</text></para></subprov></prov.body></prov>"
                     "</body></act>").encode()
         url = "https://www.legislation.govt.nz/act/public/1990/109/en/latest.xml"
         self.run_build(FakeApi(xml={url: act("First.")}))
         fake = FakeApi(versions={W1: versions_for(W1, newest="2026-12-01"), W2: versions_for(W2)},
-                       xml={url: act("First, amended.")})
+                       xml={url: act("First, amended.", "2026-12-01")})
         self.run_build(fake, now=T2)
         self.assertEqual(self.entry(W1)["changes"], {"changed": ["5"], "added": [], "removed": []})
 
@@ -236,6 +245,34 @@ class BuildTest(unittest.TestCase):
         fake.get_json = lambda path, key: bad if path == api.SEARCH_PATH else real(path, key)
         self.assertEqual(self.run_build(fake), 1)
         self.assertEqual(self.index()["errors"], [{"work_id": "search", "error": "Unexpected error"}])
+
+    def test_dated_fallback_keeps_version_letter(self):
+        base = "https://www.legislation.govt.nz/act/public/1990/109/en/"
+        fake = FakeApi(versions={W1: versions_for(W1, newest="2026-12-01B"), W2: versions_for(W2)},
+                       fail_bytes={base + "latest.xml": 404},
+                       xml={base + "2026-12-01B.xml": xml_at("2026-12-01")})
+        self.assertEqual(self.run_build(fake), 0)
+        self.assertIn(base + "2026-12-01B.xml", fake.bytes_calls)
+        self.assertNotIn(base + "2026-12-01.xml", fake.bytes_calls)
+
+    def test_xml_for_another_version_is_an_error(self):
+        self.run_build(FakeApi())
+        before = (self.data / "works" / W1 / "contents.json").read_bytes()
+        fake = FakeApi(versions={W1: versions_for(W1, newest="2026-12-01"), W2: versions_for(W2)})
+        self.assertEqual(self.run_build(fake, now=T2), 1)
+        self.assertEqual(self.index()["errors"],
+                         [{"work_id": W1, "error": "XML is not the listed version"}])
+        self.assertEqual((self.data / "works" / W1 / "contents.json").read_bytes(), before)
+
+    def test_status_change_rewrites_headers(self):
+        self.run_build(FakeApi())
+        fake = FakeApi(versions={W1: versions_for(W1, status="repealed"), W2: versions_for(W2)})
+        self.assertEqual(self.run_build(fake, now=T2), 0)
+        s3 = (self.data / "works" / W1 / "section-3.md").read_text(encoding="utf-8")
+        self.assertIn(" · Repealed · ", s3)
+        self.assertIsNone(self.entry(W1)["changes"])
+        contents = json.loads((self.data / "works" / W1 / "contents.json").read_text())
+        self.assertEqual(contents["status"], "Repealed")
 
     def test_other_jurisdiction_refused(self):
         with self.assertRaises(ValueError):

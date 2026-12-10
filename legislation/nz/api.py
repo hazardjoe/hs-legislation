@@ -49,7 +49,7 @@ _opener = urllib.request.build_opener(_SameHostRedirect())
 
 
 def versions_path(work_id: str) -> str:
-    if not _SAFE_ID.match(work_id):
+    if not _SAFE_ID.fullmatch(work_id):
         raise ValueError("bad work ID")
     return f"/works/{work_id}/versions/?sort=desc"
 

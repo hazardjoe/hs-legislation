@@ -9,6 +9,7 @@ from __future__ import annotations
 import datetime
 import re
 import xml.etree.ElementTree as ET
+from xml.parsers import expat
 from dataclasses import dataclass, field
 
 NOTICE = (
@@ -99,9 +100,21 @@ def _slug(label: str) -> str:
     return re.sub(r"[^0-9a-z]", "-", label.lower()) or "x"
 
 
+def _refuse_entities(*_args):
+    raise ValueError("XML declares entities")
+
+
 def parse(xml: bytes) -> Instrument:
     if b"<!entity" in xml.lower():
         raise ValueError("XML declares entities")
+    # The byte check misses other encodings such as UTF-16, so expat reads it once first
+    # and stops at any entity declaration.
+    check = expat.ParserCreate()
+    check.EntityDeclHandler = _refuse_entities
+    try:
+        check.Parse(xml, True)
+    except expat.ExpatError:
+        raise ValueError("XML could not be read") from None
     root = ET.fromstring(xml)
     letter = "s" if root.tag == "act" else "r"
     inst = Instrument(title=_text(root.find("cover/title")), as_at=root.get("date.as.at", ""))

@@ -14,7 +14,7 @@ WORK_RE = r"^(act|bill|secondary-legislation|amendment-paper)_[a-z-]+_~?\d{4}_~?
 _WORK = re.compile(WORK_RE)
 # A version ID is the work ID, a language, then the as-at date; a letter can follow
 # the date when two versions share one.
-_VERSION_DATE = re.compile(r"_(\d{4}-\d{2}-\d{2})[A-Za-z]*$")
+_VERSION_DATE = re.compile(r"_(\d{4}-\d{2}-\d{2})[A-Za-z]*\Z")
 _VERSION_TAIL = re.compile(r"^[0-9A-Za-z_~-]+$")
 _CONTROL = re.compile(r"[\x00-\x1f\x7f-\x9f]")
 
@@ -44,13 +44,13 @@ def as_at(version_id: str) -> str | None:
 
 
 def _valid_work(work_id) -> bool:
-    return isinstance(work_id, str) and bool(_WORK.match(work_id))
+    return isinstance(work_id, str) and bool(_WORK.fullmatch(work_id))
 
 
 def _valid_version(work_id: str, version_id) -> bool:
     if not isinstance(version_id, str) or not version_id.startswith(work_id + "_"):
         return False
-    return bool(_VERSION_TAIL.match(version_id))
+    return bool(_VERSION_TAIL.fullmatch(version_id))
 
 
 def _clean_title(title) -> str:

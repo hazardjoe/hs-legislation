@@ -12,6 +12,7 @@ from __future__ import annotations
 import datetime
 import json
 import os
+import re
 import sys
 import time
 import xml.etree.ElementTree as ET
@@ -53,15 +54,21 @@ def _section_keys(labels: list) -> list:
     return keys
 
 
-def _dated_url(url: str, as_at: str | None) -> str | None:
-    if as_at and url.endswith("/latest.xml"):
-        return url[: -len("latest.xml")] + as_at + ".xml"
+_VERSION_TAIL = re.compile(r"_(\d{4}-\d{2}-\d{2}[A-Za-z]*)\Z")
+
+
+def _dated_url(url: str, version_id: str) -> str | None:
+    """latest.xml's dated twin. Keeps a letter after the date: two versions can share a date."""
+    m = _VERSION_TAIL.search(version_id)
+    if m and url.endswith("/latest.xml"):
+        return url[: -len("latest.xml")] + m.group(1) + ".xml"
     return None
 
 
-def _download(url: str, as_at: str | None, key: str, get_bytes, wait):
-    """The XML and the URL it came from. Tries the dated link when latest.xml fails."""
-    urls = [url] + [u for u in [_dated_url(url, as_at)] if u]
+def _download(url: str, latest: dict, key: str, get_bytes, wait):
+    """The XML and the URL it came from. Tries the dated link when latest.xml fails or is
+    for another version."""
+    urls = [url] + [u for u in [_dated_url(url, latest["version_id"])] if u]
     error = None
     for u in urls:
         try:
@@ -79,6 +86,9 @@ def _download(url: str, as_at: str | None, key: str, get_bytes, wait):
             continue
         if not inst.sections:
             error = "Reply was not legislation XML"
+            continue
+        if inst.as_at and latest["as_at"] and inst.as_at != latest["as_at"]:
+            error = "XML is not the listed version"
             continue
         return inst, u
     raise WorkError(error)
@@ -109,18 +119,20 @@ def _build_work(work, data_dir, old_entry, key, get_json, get_bytes, wait, fetch
         "previous_version_id": None,
         "files": {"contents": f"works/{work_id}/contents.json", "full": f"works/{work_id}/full.md"},
     }
-    if old and old.get("version_id") == latest["version_id"]:
-        if old_entry:
-            entry["changes"] = old_entry.get("changes")
-            entry["previous_version_id"] = old_entry.get("previous_version_id")
+    same_version = bool(old) and old.get("version_id") == latest["version_id"]
+    if same_version and old_entry:
+        entry["changes"] = old_entry.get("changes")
+        entry["previous_version_id"] = old_entry.get("previous_version_id")
+    # Every file's header carries the status and title, so a change to either rewrites them.
+    if same_version and old.get("status") == latest["status"] and old.get("title") == title:
         return entry, None
 
     if not latest["xml"]:
         raise WorkError("No XML for this version")
-    inst, source_xml = _download(latest["xml"], latest["as_at"], key, get_bytes, wait)
+    inst, source_xml = _download(latest["xml"], latest, key, get_bytes, wait)
 
     old_bodies = None
-    if old:
+    if old and not same_version:
         old_secs = old.get("sections", [])
         old_bodies = {}
         for k, s in zip(_section_keys([s.get("label", "") for s in old_secs]), old_secs):
@@ -129,9 +141,10 @@ def _build_work(work, data_dir, old_entry, key, get_json, get_bytes, wait, fetch
             except (OSError, KeyError, TypeError, ValueError):
                 pass
     new_keys = _section_keys([s.label for s in inst.sections])
-    entry["changes"] = diff.compare(
-        old_bodies, {k: s.markdown for k, s in zip(new_keys, inst.sections)})
-    entry["previous_version_id"] = old.get("version_id") if old else None
+    if not same_version:
+        entry["changes"] = diff.compare(
+            old_bodies, {k: s.markdown for k, s in zip(new_keys, inst.sections)})
+        entry["previous_version_id"] = old.get("version_id") if old else None
 
     as_at = latest["as_at"] or inst.as_at
     source = latest["html"] or "https://www.legislation.govt.nz/"

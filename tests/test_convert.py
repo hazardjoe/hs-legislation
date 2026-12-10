@@ -94,6 +94,10 @@ class FixtureTest(unittest.TestCase):
         bad = b'<?xml version="1.0"?><!DOCTYPE act [<!ENTITY x "y">]><act>&x;</act>'
         with self.assertRaises(ValueError):
             convert.parse(bad)
+        utf16 = ('<?xml version="1.0" encoding="UTF-16"?><!DOCTYPE act [<!ENTITY x "y">]>'
+                 '<act>&x;</act>').encode("utf-16")
+        with self.assertRaises(ValueError):
+            convert.parse(utf16)
 
     def test_header_and_full(self):
         s3 = next(s for s in self.inst.sections if s.label == "3")
