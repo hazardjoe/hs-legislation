@@ -1,0 +1,48 @@
+name: weekly
+
+on:
+  schedule:
+    - cron: "0 6 * * 0" # Sunday 06:00 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: weekly
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Test
+        run: python3 -m unittest
+
+      - name: Fetch NZ legislation
+        env:
+          NZ_LEGISLATION_API_KEY: ${{ secrets.NZ_LEGISLATION_API_KEY }}
+        run: python3 -m legislation.build nz
+
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          if git diff --cached --quiet; then
+            echo "No changes"
+            exit 0
+          fi
+          git commit -q -m "Weekly fetch $(date -u +%F)"
+          git push
+
+      - name: Fail if any request failed
+        run: |
+          n=$(jq '.errors | length' data/nz/index.json)
+          if [ "$n" -gt 0 ]; then
+            jq -r '.errors[] | "\(.work_id): \(.error)"' data/nz/index.json
+            exit 1
+          fi
