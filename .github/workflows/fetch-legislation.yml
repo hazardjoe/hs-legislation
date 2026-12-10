@@ -1,15 +1,15 @@
-name: weekly
+name: Fetch legislation
 
 on:
   schedule:
-    - cron: "0 6 * * 0" # Sunday 06:00 UTC
+    - cron: "30 6 * * 0" # Sunday 06:30 UTC, off the busy start of the hour
   workflow_dispatch:
 
 permissions:
   contents: write
 
 concurrency:
-  group: weekly
+  group: fetch-legislation
   cancel-in-progress: false
 
 jobs:
