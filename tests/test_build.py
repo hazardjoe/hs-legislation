@@ -207,6 +207,36 @@ class BuildTest(unittest.TestCase):
         self.assertEqual(self.index()["errors"],
                          [{"work_id": W2, "error": "No XML for this version"}])
 
+    def test_duplicate_labels_reported(self):
+        def act(first):
+            return ("<act date.as.at=\"2022-08-30\"><cover><title>T</title></cover><body>"
+                    f"<prov><label>5</label><heading>A</heading><prov.body><subprov><label/><para><text>{first}</text></para></subprov></prov.body></prov>"
+                    "<prov><label>5</label><heading>B</heading><prov.body><subprov><label/><para><text>Second.</text></para></subprov></prov.body></prov>"
+                    "</body></act>").encode()
+        url = "https://www.legislation.govt.nz/act/public/1990/109/en/latest.xml"
+        self.run_build(FakeApi(xml={url: act("First.")}))
+        fake = FakeApi(versions={W1: versions_for(W1, newest="2026-12-01"), W2: versions_for(W2)},
+                       xml={url: act("First, amended.")})
+        self.run_build(fake, now=T2)
+        self.assertEqual(self.entry(W1)["changes"], {"changed": ["5"], "added": [], "removed": []})
+
+    def test_unexpected_reply_keeps_other_works(self):
+        bad = versions_for(W2)
+        bad["results"][0]["act_status"] = ["in_force"]
+        self.assertEqual(self.run_build(FakeApi(versions={W1: versions_for(W1), W2: bad})), 1)
+        self.assertEqual(self.index()["errors"], [{"work_id": W2, "error": "Unexpected error"}])
+        self.assertTrue((self.data / "works" / W1 / "s3.md").exists())
+
+    def test_unexpected_search_reply_keeps_works(self):
+        import copy
+        bad = copy.deepcopy(SEARCH)
+        bad["results"][0]["instrument_status"] = {"x": 1}
+        fake = FakeApi()
+        real = fake.get_json
+        fake.get_json = lambda path, key: bad if path == api.SEARCH_PATH else real(path, key)
+        self.assertEqual(self.run_build(fake), 1)
+        self.assertEqual(self.index()["errors"], [{"work_id": "search", "error": "Unexpected error"}])
+
     def test_other_region_refused(self):
         with self.assertRaises(ValueError):
             build.run(self.root, "au", KEY, now=T1)

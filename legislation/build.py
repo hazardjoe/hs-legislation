@@ -43,6 +43,16 @@ def _body(md: str) -> str:
     return md.split("\n\n", 1)[1] if "\n\n" in md else ""
 
 
+def _section_keys(labels: list) -> list:
+    """Unique keys for comparing sections: the label, with " (2)" on a repeated label."""
+    seen: dict = {}
+    keys = []
+    for label in labels:
+        n = seen[label] = seen.get(label, 0) + 1
+        keys.append(label if n == 1 else f"{label} ({n})")
+    return keys
+
+
 def _dated_url(url: str, as_at: str | None) -> str | None:
     if as_at and url.endswith("/latest.xml"):
         return url[: -len("latest.xml")] + as_at + ".xml"
@@ -111,13 +121,16 @@ def _build_work(work, data_dir, old_entry, key, get_json, get_bytes, wait, fetch
 
     old_bodies = None
     if old:
+        old_secs = old.get("sections", [])
         old_bodies = {}
-        for s in old.get("sections", []):
+        for k, s in zip(_section_keys([s.get("label", "") for s in old_secs]), old_secs):
             try:
-                old_bodies[s["label"]] = _body((work_dir / s["file"]).read_text(encoding="utf-8"))
-            except (OSError, KeyError, TypeError):
+                old_bodies[k] = _body((work_dir / s["file"]).read_text(encoding="utf-8"))
+            except (OSError, KeyError, TypeError, ValueError):
                 pass
-    entry["changes"] = diff.compare(old_bodies, {s.label: s.markdown for s in inst.sections})
+    new_keys = _section_keys([s.label for s in inst.sections])
+    entry["changes"] = diff.compare(
+        old_bodies, {k: s.markdown for k, s in zip(new_keys, inst.sections)})
     entry["previous_version_id"] = old.get("version_id") if old else None
 
     as_at = latest["as_at"] or inst.as_at
@@ -175,8 +188,10 @@ def run(root: Path, region: str, key: str, get_json=api.get_json, get_bytes=api.
         try:
             entry, files = _build_work(work, data_dir, old_entry, key, get_json, get_bytes,
                                        wait, fetched)
-        except WorkError as e:
-            errors.append({"work_id": work_id, "error": str(e) or "Unknown error"})
+        except Exception as e:
+            # Any other exception's text could quote the reply, so it isn't recorded.
+            message = (str(e) or "Unknown error") if isinstance(e, WorkError) else "Unexpected error"
+            errors.append({"work_id": work_id, "error": message})
             entries.append(old_entry or {
                 "work_id": work_id, "title": work["title"], "status": None,
                 "total_versions": None, "latest": None, "changes": None,
@@ -193,10 +208,11 @@ def run(root: Path, region: str, key: str, get_json=api.get_json, get_bytes=api.
     try:
         wait()
         search = shape.shape_search(get_json(api.SEARCH_PATH, key))
-    except api.FetchError as e:
-        errors.append({"work_id": "search", "error": str(e)})
+    except Exception as e:
+        message = str(e) if isinstance(e, api.FetchError) else "Unexpected error"
+        errors.append({"work_id": "search", "error": message})
         search = old_index.get("search")
-        print(f"ERROR search: {e}")
+        print(f"ERROR search: {message}")
 
     if len(errors) == len(works) + 1:
         print("Every request failed; nothing written.")

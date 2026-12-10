@@ -21,8 +21,9 @@ _INLINE = {
     "citation", "extref", "intref", "emphasis", "def-term", "insertwords", "deletewords",
     "leg-title", "sup", "sub", "b", "i", "u", "ref", "link", "inline-font",
 }
-# Front and back matter that isn't a section; part-level notes are dropped with it.
-_SKIP = {"cover", "contents", "front", "end", "notes", "crosshead", "label", "heading"}
+# Front matter and headings that aren't sections; part-level notes are dropped with them.
+# "end" is walked: some instruments put their schedules there.
+_SKIP = {"cover", "contents", "front", "notes", "crosshead", "label", "heading"}
 
 
 @dataclass

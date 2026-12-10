@@ -39,7 +39,8 @@ class _SameHostRedirect(urllib.request.HTTPRedirectHandler):
     def redirect_request(self, req, fp, code, msg, headers, newurl):
         old = urllib.parse.urlsplit(req.full_url)
         new = urllib.parse.urlsplit(newurl)
-        if new.scheme != "https" or new.hostname != old.hostname or new.username:
+        if (new.scheme != "https" or new.hostname != old.hostname or new.username
+                or new.port != old.port):
             raise FetchError(code)
         return super().redirect_request(req, fp, code, msg, headers, newurl)
 

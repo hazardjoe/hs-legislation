@@ -152,5 +152,14 @@ class SmallTest(unittest.TestCase):
         self.assertIn("Item | Fee", sch.markdown)
 
 
+    def test_schedule_inside_end(self):
+        xml = (b'<act date.as.at="2024-01-01"><cover><title>T</title></cover><body>'
+               b'<prov><label>1</label><heading>H</heading><prov.body><subprov><label/><para><text>x</text></para></subprov></prov.body></prov>'
+               b'</body><end><schedule.group><schedule><label>2</label><heading>S</heading>'
+               b'<para><text>Schedule text.</text></para></schedule></schedule.group></end></act>')
+        files = [s.file for s in convert.parse(xml).sections]
+        self.assertEqual(files, ["s1.md", "schedule-2.md"])
+
+
 if __name__ == "__main__":
     unittest.main()

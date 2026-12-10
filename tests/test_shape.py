@@ -140,7 +140,8 @@ class ApiTest(unittest.TestCase):
         req = urllib.request.Request(
             "https://www.legislation.govt.nz/act/x.xml", headers={"X-Api-Key": "k"}
         )
-        for target in ("https://evil.com/x.xml", "http://www.legislation.govt.nz/x.xml"):
+        for target in ("https://evil.com/x.xml", "http://www.legislation.govt.nz/x.xml",
+                       "https://www.legislation.govt.nz:8443/x.xml"):
             with self.assertRaises(api.FetchError):
                 handler.redirect_request(req, None, 302, "Found", {}, target)
         same = handler.redirect_request(
