@@ -66,9 +66,15 @@ def _dated_url(url: str, version_id: str) -> str | None:
 
 
 def _download(url: str, latest: dict, key: str, get_bytes, wait):
-    """The XML and the URL it came from. Tries the dated link when latest.xml fails or is
-    for another version."""
-    urls = [url] + [u for u in [_dated_url(url, latest["version_id"])] if u]
+    """The XML and the URL it came from.
+
+    The dated link names one version exactly, so its XML is accepted as it is. latest.xml
+    can lag behind the versions list, so it is accepted only when its as-at date matches.
+    When two versions share a date (a letter follows it), the date can't tell them apart,
+    so the dated link is tried first.
+    """
+    dated = _dated_url(url, latest["version_id"])
+    urls = [url] if not dated else [dated, url] if dated[-5].isalpha() else [url, dated]
     error = None
     for u in urls:
         try:
@@ -87,7 +93,7 @@ def _download(url: str, latest: dict, key: str, get_bytes, wait):
         if not inst.sections:
             error = "Reply was not legislation XML"
             continue
-        if inst.as_at and latest["as_at"] and inst.as_at != latest["as_at"]:
+        if u != dated and inst.as_at and latest["as_at"] and inst.as_at != latest["as_at"]:
             error = "XML is not the listed version"
             continue
         return inst, u
@@ -126,6 +132,13 @@ def _build_work(work, data_dir, old_entry, key, get_json, get_bytes, wait, fetch
     # Every file's header carries the status and title, so a change to either rewrites them.
     if same_version and old.get("status") == latest["status"] and old.get("title") == title:
         return entry, None
+    source = latest["html"] or "https://www.legislation.govt.nz/"
+    if same_version:
+        kept = _from_committed(work_dir, old)
+        if kept:
+            files = _render_files(work_id, title, kept, latest, kept.as_at, source,
+                                  old.get("source_xml", ""), old.get("fetched_at", fetched))
+            return entry, files
 
     if not latest["xml"]:
         raise WorkError("No XML for this version")
@@ -147,7 +160,24 @@ def _build_work(work, data_dir, old_entry, key, get_json, get_bytes, wait, fetch
         entry["previous_version_id"] = old.get("version_id") if old else None
 
     as_at = latest["as_at"] or inst.as_at
-    source = latest["html"] or "https://www.legislation.govt.nz/"
+    return entry, _render_files(work_id, title, inst, latest, as_at, source, source_xml, fetched)
+
+
+def _from_committed(work_dir: Path, old: dict):
+    """The committed copy as an Instrument, or None if any file can't be read."""
+    sections = []
+    try:
+        for s in old["sections"]:
+            body = _body((work_dir / s["file"]).read_text(encoding="utf-8")).rstrip("\n")
+            sections.append(convert.Section(s["label"], s["heading"], s["part"], s["file"],
+                                            body, s.get("ref", "")))
+    except (OSError, KeyError, TypeError, ValueError):
+        return None
+    return convert.Instrument(title=old.get("title", ""), as_at=old.get("as_at", ""),
+                              sections=sections)
+
+
+def _render_files(work_id, title, inst, latest, as_at, source, source_xml, fetched) -> dict:
     files = {}
     for s in inst.sections:
         header = convert.section_header(title, s, as_at, latest["status"], source, fetched)
@@ -172,7 +202,7 @@ def _build_work(work, data_dir, old_entry, key, get_json, get_bytes, wait, fetch
             for s in inst.sections
         ],
     })
-    return entry, files
+    return files
 
 
 def run(root: Path, jurisdiction: str, key: str, get_json=api.get_json, get_bytes=api.get_bytes,

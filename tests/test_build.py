@@ -255,14 +255,30 @@ class BuildTest(unittest.TestCase):
         self.assertIn(base + "2026-12-01B.xml", fake.bytes_calls)
         self.assertNotIn(base + "2026-12-01.xml", fake.bytes_calls)
 
-    def test_xml_for_another_version_is_an_error(self):
+    def test_stale_latest_uses_dated(self):
         self.run_build(FakeApi())
-        before = (self.data / "works" / W1 / "contents.json").read_bytes()
-        fake = FakeApi(versions={W1: versions_for(W1, newest="2026-12-01"), W2: versions_for(W2)})
-        self.assertEqual(self.run_build(fake, now=T2), 1)
-        self.assertEqual(self.index()["errors"],
-                         [{"work_id": W1, "error": "XML is not the listed version"}])
-        self.assertEqual((self.data / "works" / W1 / "contents.json").read_bytes(), before)
+        base = "https://www.legislation.govt.nz/act/public/1990/109/en/"
+        fake = FakeApi(versions={W1: versions_for(W1, newest="2026-12-01"), W2: versions_for(W2)},
+                       xml={base + "2026-12-01.xml": xml_at("2026-12-01", b"applies only", b"applies")})
+        self.assertEqual(self.run_build(fake, now=T2), 0)
+        contents = json.loads((self.data / "works" / W1 / "contents.json").read_text())
+        self.assertEqual(contents["source_xml"], base + "2026-12-01.xml")
+        self.assertEqual(self.entry(W1)["changes"]["changed"], ["3"])
+
+    def test_dated_xml_accepted_whatever_its_date(self):
+        base = "https://www.legislation.govt.nz/act/public/1990/109/en/"
+        fake = FakeApi(versions={W1: versions_for(W1, newest="2026-12-01"), W2: versions_for(W2)},
+                       xml={base + "2026-12-01.xml": xml_at("2026-11-30")})
+        self.assertEqual(self.run_build(fake), 0)
+        self.assertEqual(self.index()["errors"], [])
+
+    def test_lettered_version_tries_dated_first(self):
+        base = "https://www.legislation.govt.nz/act/public/1990/109/en/"
+        fake = FakeApi(versions={W1: versions_for(W1, newest="2026-12-01B"), W2: versions_for(W2)},
+                       xml={base + "2026-12-01B.xml": xml_at("2026-12-01")})
+        self.assertEqual(self.run_build(fake), 0)
+        w1_calls = [u for u in fake.bytes_calls if "1990/109" in u]
+        self.assertEqual(w1_calls, [base + "2026-12-01B.xml"])
 
     def test_status_change_rewrites_headers(self):
         self.run_build(FakeApi())
@@ -270,6 +286,9 @@ class BuildTest(unittest.TestCase):
         self.assertEqual(self.run_build(fake, now=T2), 0)
         s3 = (self.data / "works" / W1 / "section-3.md").read_text(encoding="utf-8")
         self.assertIn(" · Repealed · ", s3)
+        self.assertEqual(fake.bytes_calls, [])
+        self.assertIn(" · Repealed · ", (self.data / "works" / W1 / "full.md").read_text())
+        self.assertIn("applies only to acts done", s3)
         self.assertIsNone(self.entry(W1)["changes"])
         contents = json.loads((self.data / "works" / W1 / "contents.json").read_text())
         self.assertEqual(contents["status"], "Repealed")
