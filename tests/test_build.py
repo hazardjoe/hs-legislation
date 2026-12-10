@@ -108,6 +108,7 @@ class BuildTest(unittest.TestCase):
         self.assertIsNone(e["changes"])
         self.assertIsNone(e["previous_version_id"])
         self.assertEqual(e["latest"]["version_id"], "act_public_1990_109_en_2022-08-30")
+        self.assertEqual(len(e["versions"]), 4)
         self.assertEqual(e["files"], {"contents": f"works/{W1}/contents.json",
                                       "full": f"works/{W1}/full.md"})
         work = self.data / "works" / W1
@@ -231,7 +232,7 @@ class BuildTest(unittest.TestCase):
 
     def test_unexpected_reply_keeps_other_works(self):
         bad = versions_for(W2)
-        bad["results"][0]["act_status"] = ["in_force"]
+        bad["results"][0]["formats"] = 5
         self.assertEqual(self.run_build(FakeApi(versions={W1: versions_for(W1), W2: bad})), 1)
         self.assertEqual(self.index()["errors"], [{"work_id": W2, "error": "Unexpected error"}])
         self.assertTrue((self.data / "works" / W1 / "section-3.md").exists())
@@ -239,7 +240,7 @@ class BuildTest(unittest.TestCase):
     def test_unexpected_search_reply_keeps_works(self):
         import copy
         bad = copy.deepcopy(SEARCH)
-        bad["results"][0]["instrument_status"] = {"x": 1}
+        bad["results"][0]["latest_matching_version"]["formats"] = 5
         fake = FakeApi()
         real = fake.get_json
         fake.get_json = lambda path, key: bad if path == api.SEARCH_PATH else real(path, key)

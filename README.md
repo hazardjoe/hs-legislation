@@ -28,7 +28,9 @@ https://raw.githubusercontent.com/hazardjoe/hs-legislation/main/data/nz/works/ac
 
 - `generated_at`: when the workflow last ran (UTC). Every run commits a change here, even when nothing else changed.
 - `works[].latest`: the latest version's ID, as-at date, status and official links.
+- `works[].versions`: up to 20 versions, newest first, with the same fields as `latest`. Only the latest version's text is fetched.
 - `works[].changes`: for the latest version, the section labels that changed, were added or were removed since the previous version this repo held. `null` when the repo has held only one version.
+- `search`: the title search for "health and safety", most recently updated first. `partial` is true when there were more than 20 matches; `results[].latest.is_latest` is false when the matching version isn't the work's latest.
 - `errors`: works (or `search`) that couldn't be fetched this run. Their files and entries are kept from the last good run.
 
 ## Schedule

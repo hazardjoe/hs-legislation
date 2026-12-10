@@ -121,6 +121,7 @@ def _build_work(work, data_dir, old_entry, key, get_json, get_bytes, wait, fetch
         "status": latest["status"],
         "total_versions": v["total_versions"],
         "latest": latest,
+        "versions": v["versions"],
         "changes": None,
         "previous_version_id": None,
         "files": {"contents": f"works/{work_id}/contents.json", "full": f"works/{work_id}/full.md"},
@@ -238,7 +239,7 @@ def run(root: Path, jurisdiction: str, key: str, get_json=api.get_json, get_byte
             errors.append({"work_id": work_id, "error": message})
             entries.append(old_entry or {
                 "work_id": work_id, "title": work["title"], "status": None,
-                "total_versions": None, "latest": None, "changes": None,
+                "total_versions": None, "latest": None, "versions": [], "changes": None,
                 "previous_version_id": None, "files": None,
             })
             print(f"ERROR {work_id}: {errors[-1]['error']}")

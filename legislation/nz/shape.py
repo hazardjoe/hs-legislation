@@ -18,6 +18,9 @@ _VERSION_DATE = re.compile(r"_(\d{4}-\d{2}-\d{2})[A-Za-z]*\Z")
 _VERSION_TAIL = re.compile(r"^[0-9A-Za-z_~-]+$")
 _CONTROL = re.compile(r"[\x00-\x1f\x7f-\x9f]")
 
+_STATUS_CODE = re.compile(r"[a-z_]{1,40}")
+MAX_VERSIONS = 20
+
 SEARCH_TERM = "health and safety"
 SEARCH_PAGE = 20
 
@@ -83,7 +86,12 @@ def _status(record: dict) -> str:
     for field in ("act_status", "instrument_status", "legislation_status"):
         value = record.get(field)
         if value:
-            return _STATUS_WORDS.get(value, "Not recorded")
+            if value in _STATUS_WORDS:
+                return _STATUS_WORDS[value]
+            # A status this code doesn't know is shown as the API wrote it, if it looks like one.
+            if isinstance(value, str) and _STATUS_CODE.fullmatch(value):
+                return value.replace("_", " ").capitalize()
+            return "Not recorded"
     bill = record.get("bill_status")
     if isinstance(bill, str) and bill:
         return "Bill: " + _clean_title(bill)[:60]
@@ -92,26 +100,29 @@ def _status(record: dict) -> str:
 
 def shape_versions(work_id: str, api_json: dict) -> dict:
     results = api_json.get("results") or []
-    latest = None
+    versions = []
     title = ""
     if _valid_work(work_id):
         for r in results:
             if not isinstance(r, dict) or not _valid_version(work_id, r.get("version_id")):
                 continue
-            title = _clean_title(r.get("title"))
-            latest = {
+            if not versions:
+                title = _clean_title(r.get("title"))
+            versions.append({
                 "version_id": r["version_id"],
                 "as_at": as_at(r["version_id"]),
                 "status": _status(r),
                 **_links(r),
-            }
-            break
+            })
+            if len(versions) == MAX_VERSIONS:
+                break
     total = api_json.get("total")
     return {
         "work_id": work_id,
         "title": title,
         "total_versions": total if isinstance(total, int) else len(results),
-        "latest": latest,
+        "latest": versions[0] if versions else None,
+        "versions": versions,
     }
 
 
@@ -132,6 +143,7 @@ def shape_search(api_json: dict) -> dict:
             "latest": {
                 "version_id": v["version_id"],
                 "as_at": as_at(v["version_id"]),
+                "is_latest": v.get("is_latest_version") is not False,
                 "html": _links(v)["html"],
             },
         })

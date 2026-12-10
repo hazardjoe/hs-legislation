@@ -61,6 +61,30 @@ class VersionsTest(unittest.TestCase):
         self.assertTrue(title.startswith("AB"))
         self.assertEqual(len(title), 300)
 
+    def test_versions_list(self):
+        versions = self.shaped["versions"]
+        self.assertEqual([v["version_id"] for v in versions],
+                         [r["version_id"] for r in self.raw["results"]])
+        self.assertEqual(versions[0], self.shaped["latest"])
+        self.assertEqual(versions[-1]["as_at"], "1990-08-28")
+        self.assertEqual(set(versions[0]), {"version_id", "as_at", "status", "html", "pdf", "xml"})
+
+    def test_versions_capped_at_20(self):
+        raw = load("api-versions-act_public_1990_109.json")
+        first = raw["results"][0]
+        raw["results"] = [dict(first, version_id=f"act_public_1990_109_en_2000-01-{d:02d}")
+                          for d in range(1, 26)]
+        self.assertEqual(len(shape.shape_versions("act_public_1990_109", raw)["versions"]), 20)
+
+    def test_unknown_status_passed_through(self):
+        raw = load("api-versions-act_public_1990_109.json")
+        raw["results"][0]["act_status"] = "partly_in_force"
+        self.assertEqual(shape.shape_versions("act_public_1990_109", raw)["latest"]["status"],
+                         "Partly in force")
+        raw["results"][0]["act_status"] = "<script>"
+        self.assertEqual(shape.shape_versions("act_public_1990_109", raw)["latest"]["status"],
+                         "Not recorded")
+
 
 class SearchTest(unittest.TestCase):
     def setUp(self):
@@ -87,6 +111,7 @@ class SearchTest(unittest.TestCase):
     def test_search_latest(self):
         first = self.shaped["results"][0]
         self.assertEqual(first["latest"]["as_at"], "2026-09-23")
+        self.assertIs(first["latest"]["is_latest"], True)
         self.assertTrue(first["latest"]["html"].startswith("https://www.legislation.govt.nz/"))
 
     def test_bad_search_record_dropped(self):
