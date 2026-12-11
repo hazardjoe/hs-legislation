@@ -1,0 +1,403 @@
+{
+  "work_id": "secondary-legislation_pco-drafted_2016_13",
+  "title": "Health and Safety at Work (General Risk and Workplace Management) Regulations 2016",
+  "version_id": "secondary-legislation_pco-drafted_2016_13_en_2024-08-10",
+  "as_at": "2024-08-10",
+  "status": "In force",
+  "source_xml": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/13/en/latest.xml",
+  "fetched_at": "2026-12-11",
+  "sections": [
+    {
+      "label": "1",
+      "ref": "r 1",
+      "heading": "Title",
+      "part": "",
+      "file": "section-1.md"
+    },
+    {
+      "label": "2",
+      "ref": "r 2",
+      "heading": "Commencement",
+      "part": "",
+      "file": "section-2.md"
+    },
+    {
+      "label": "3",
+      "ref": "r 3",
+      "heading": "Interpretation",
+      "part": "",
+      "file": "section-3.md"
+    },
+    {
+      "label": "4",
+      "ref": "r 4",
+      "heading": "Application of regulations 5 to 8",
+      "part": "Part 1 General duties",
+      "file": "section-4.md"
+    },
+    {
+      "label": "5",
+      "ref": "r 5",
+      "heading": "Duty to identify hazards",
+      "part": "Part 1 General duties",
+      "file": "section-5.md"
+    },
+    {
+      "label": "6",
+      "ref": "r 6",
+      "heading": "Hierarchy of control measures",
+      "part": "Part 1 General duties",
+      "file": "section-6.md"
+    },
+    {
+      "label": "7",
+      "ref": "r 7",
+      "heading": "Duty to maintain effective control measures",
+      "part": "Part 1 General duties",
+      "file": "section-7.md"
+    },
+    {
+      "label": "8",
+      "ref": "r 8",
+      "heading": "Duty to review control measures",
+      "part": "Part 1 General duties",
+      "file": "section-8.md"
+    },
+    {
+      "label": "9",
+      "ref": "r 9",
+      "heading": "Duty to provide information, supervision, training, and instruction",
+      "part": "Part 1 General duties",
+      "file": "section-9.md"
+    },
+    {
+      "label": "10",
+      "ref": "r 10",
+      "heading": "Duty in relation to general workplace facilities",
+      "part": "Part 1 General duties",
+      "file": "section-10.md"
+    },
+    {
+      "label": "11",
+      "ref": "r 11",
+      "heading": "Duty to provide certain workplace facilities",
+      "part": "Part 1 General duties",
+      "file": "section-11.md"
+    },
+    {
+      "label": "12",
+      "ref": "r 12",
+      "heading": "Duty to provide workplace facilities in sufficient number and to maintain facilities",
+      "part": "Part 1 General duties",
+      "file": "section-12.md"
+    },
+    {
+      "label": "13",
+      "ref": "r 13",
+      "heading": "Duty to provide first aid",
+      "part": "Part 1 General duties",
+      "file": "section-13.md"
+    },
+    {
+      "label": "14",
+      "ref": "r 14",
+      "heading": "Duty to prepare, maintain, and implement emergency plan",
+      "part": "Part 1 General duties",
+      "file": "section-14.md"
+    },
+    {
+      "label": "15",
+      "ref": "r 15",
+      "heading": "General duty of PCBU to provide personal protective equipment",
+      "part": "Part 1 General duties",
+      "file": "section-15.md"
+    },
+    {
+      "label": "16",
+      "ref": "r 16",
+      "heading": "Worker may choose to provide personal protective equipment",
+      "part": "Part 1 General duties",
+      "file": "section-16.md"
+    },
+    {
+      "label": "17",
+      "ref": "r 17",
+      "heading": "Other duties of PCBU relating to personal protective equipment",
+      "part": "Part 1 General duties",
+      "file": "section-17.md"
+    },
+    {
+      "label": "18",
+      "ref": "r 18",
+      "heading": "Duty of worker to wear or use personal protective equipment",
+      "part": "Part 1 General duties",
+      "file": "section-18.md"
+    },
+    {
+      "label": "19",
+      "ref": "r 19",
+      "heading": "Duty of PCBU to ensure personal protective equipment worn or used by other persons",
+      "part": "Part 1 General duties",
+      "file": "section-19.md"
+    },
+    {
+      "label": "20",
+      "ref": "r 20",
+      "heading": "Duty of other persons to wear or use personal protective equipment",
+      "part": "Part 1 General duties",
+      "file": "section-20.md"
+    },
+    {
+      "label": "21",
+      "ref": "r 21",
+      "heading": "Managing risks associated with remote or isolated work",
+      "part": "Part 2 Management of particular risks",
+      "file": "section-21.md"
+    },
+    {
+      "label": "22",
+      "ref": "r 22",
+      "heading": "Managing risks associated with atmosphere with potential for fire or explosion",
+      "part": "Part 2 Management of particular risks",
+      "file": "section-22.md"
+    },
+    {
+      "label": "23",
+      "ref": "r 23",
+      "heading": "Managing risks associated with ignition sources",
+      "part": "Part 2 Management of particular risks",
+      "file": "section-23.md"
+    },
+    {
+      "label": "24",
+      "ref": "r 24",
+      "heading": "Managing risks associated with working under raised objects",
+      "part": "Part 2 Management of particular risks",
+      "file": "section-24.md"
+    },
+    {
+      "label": "25",
+      "ref": "r 25",
+      "heading": "Managing risks associated with falling objects",
+      "part": "Part 2 Management of particular risks",
+      "file": "section-25.md"
+    },
+    {
+      "label": "26",
+      "ref": "r 26",
+      "heading": "Containers of liquids",
+      "part": "Part 2 Management of particular risks",
+      "file": "section-26.md"
+    },
+    {
+      "label": "27",
+      "ref": "r 27",
+      "heading": "Managing risks associated with loose but enclosed materials",
+      "part": "Part 2 Management of particular risks",
+      "file": "section-27.md"
+    },
+    {
+      "label": "28",
+      "ref": "r 28",
+      "heading": "Managing risks associated with substances hazardous to health",
+      "part": "Part 2 Management of particular risks",
+      "file": "section-28.md"
+    },
+    {
+      "label": "29",
+      "ref": "r 29",
+      "heading": "Ensuring prescribed exposure standards for substances hazardous to health are not exceeded",
+      "part": "Part 2 Management of particular risks",
+      "file": "section-29.md"
+    },
+    {
+      "label": "30",
+      "ref": "r 30",
+      "heading": "When exposure monitoring required",
+      "part": "Part 2 Management of particular risks",
+      "file": "section-30.md"
+    },
+    {
+      "label": "31",
+      "ref": "r 31",
+      "heading": "When health monitoring required",
+      "part": "Part 2 Management of particular risks",
+      "file": "section-31.md"
+    },
+    {
+      "label": "32",
+      "ref": "r 32",
+      "heading": "Duties relating to exposure monitoring",
+      "part": "Part 3 Duties relating to exposure monitoring and health monitoring",
+      "file": "section-32.md"
+    },
+    {
+      "label": "33",
+      "ref": "r 33",
+      "heading": "Duty to inform worker of health monitoring",
+      "part": "Part 3 Duties relating to exposure monitoring and health monitoring",
+      "file": "section-33.md"
+    },
+    {
+      "label": "34",
+      "ref": "r 34",
+      "heading": "Duty to ensure appropriate health monitoring is provided",
+      "part": "Part 3 Duties relating to exposure monitoring and health monitoring",
+      "file": "section-34.md"
+    },
+    {
+      "label": "35",
+      "ref": "r 35",
+      "heading": "Duty to ensure health monitoring is supervised",
+      "part": "Part 3 Duties relating to exposure monitoring and health monitoring",
+      "file": "section-35.md"
+    },
+    {
+      "label": "36",
+      "ref": "r 36",
+      "heading": "Duty to pay costs of health monitoring",
+      "part": "Part 3 Duties relating to exposure monitoring and health monitoring",
+      "file": "section-36.md"
+    },
+    {
+      "label": "37",
+      "ref": "r 37",
+      "heading": "Information that must be provided to occupational health practitioner",
+      "part": "Part 3 Duties relating to exposure monitoring and health monitoring",
+      "file": "section-37.md"
+    },
+    {
+      "label": "38",
+      "ref": "r 38",
+      "heading": "Duty to obtain health monitoring report",
+      "part": "Part 3 Duties relating to exposure monitoring and health monitoring",
+      "file": "section-38.md"
+    },
+    {
+      "label": "39",
+      "ref": "r 39",
+      "heading": "Duty to give health monitoring report to worker",
+      "part": "Part 3 Duties relating to exposure monitoring and health monitoring",
+      "file": "section-39.md"
+    },
+    {
+      "label": "40",
+      "ref": "r 40",
+      "heading": "Duty to give health monitoring report to relevant PCBUs",
+      "part": "Part 3 Duties relating to exposure monitoring and health monitoring",
+      "file": "section-40.md"
+    },
+    {
+      "label": "41",
+      "ref": "r 41",
+      "heading": "Duty to give health monitoring report to regulator",
+      "part": "Part 3 Duties relating to exposure monitoring and health monitoring",
+      "file": "section-41.md"
+    },
+    {
+      "label": "42",
+      "ref": "r 42",
+      "heading": "Health monitoring records",
+      "part": "Part 3 Duties relating to exposure monitoring and health monitoring",
+      "file": "section-42.md"
+    },
+    {
+      "label": "43",
+      "ref": "r 43",
+      "heading": "Duty to ensure young persons do not carry out certain work",
+      "part": "Part 4 Young persons at workplace",
+      "file": "section-43.md"
+    },
+    {
+      "label": "44",
+      "ref": "r 44",
+      "heading": "General duties relating to young persons at workplace",
+      "part": "Part 4 Young persons at workplace",
+      "file": "section-44.md"
+    },
+    {
+      "label": "45",
+      "ref": "r 45",
+      "heading": "Duty to ensure young persons do not perform harmful tasks",
+      "part": "Part 4 Young persons at workplace",
+      "file": "section-45.md"
+    },
+    {
+      "label": "46",
+      "ref": "r 46",
+      "heading": "Duty to ensure young persons do not work at or with machinery",
+      "part": "Part 4 Young persons at workplace",
+      "file": "section-46.md"
+    },
+    {
+      "label": "47",
+      "ref": "r 47",
+      "heading": "Duty to ensure young persons do not drive or ride upon certain vehicles",
+      "part": "Part 4 Young persons at workplace",
+      "file": "section-47.md"
+    },
+    {
+      "label": "48",
+      "ref": "r 48",
+      "heading": "Duty to ensure young persons do not carry out night work",
+      "part": "Part 4 Young persons at workplace",
+      "file": "section-48.md"
+    },
+    {
+      "label": "49",
+      "ref": "r 49",
+      "heading": "Duty to ensure workers at limited-attendance child-care centres are suitable",
+      "part": "Part 5 Limited-attendance child-care centres",
+      "file": "section-49.md"
+    },
+    {
+      "label": "50",
+      "ref": "r 50",
+      "heading": "Duty to carry out Police vetting of workers at limited-attendance child-care centres",
+      "part": "Part 5 Limited-attendance child-care centres",
+      "file": "section-50.md"
+    },
+    {
+      "label": "51",
+      "ref": "r 51",
+      "heading": "Duty to ensure Police vet obtained before worker begins work at centre",
+      "part": "Part 5 Limited-attendance child-care centres",
+      "file": "section-51.md"
+    },
+    {
+      "label": "52",
+      "ref": "r 52",
+      "heading": "Procedures relating to Police vets of limited-attendance child-care workers",
+      "part": "Part 5 Limited-attendance child-care centres",
+      "file": "section-52.md"
+    },
+    {
+      "label": "53",
+      "ref": "r 53",
+      "heading": "Consequential amendments to Health and Safety in Employment Regulations 1995",
+      "part": "Part 6 Consequential amendments",
+      "file": "section-53.md"
+    },
+    {
+      "label": "54",
+      "ref": "r 54",
+      "heading": "Regulations 5 and 6 revoked",
+      "part": "Part 6 Consequential amendments",
+      "file": "section-54.md"
+    },
+    {
+      "label": "55",
+      "ref": "r 55",
+      "heading": "Regulations 14 and 15 revoked",
+      "part": "Part 6 Consequential amendments",
+      "file": "section-55.md"
+    },
+    {
+      "label": "56",
+      "ref": "r 56",
+      "heading": "Parts 5 to 7 revoked",
+      "part": "Part 6 Consequential amendments",
+      "file": "section-56.md"
+    }
+  ]
+}

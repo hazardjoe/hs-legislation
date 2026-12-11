@@ -1,0 +1,1243 @@
+{
+  "generated_at": "2026-12-11T00:05:02Z",
+  "notice": "Copy of public NZ legislation from the NZ Legislation API. Not the official version: check legislation.govt.nz.",
+  "source": "NZ Legislation API (api.legislation.govt.nz)",
+  "works": [
+    {
+      "work_id": "act_public_2015_70",
+      "title": "Health and Safety at Work Act 2015",
+      "status": "In force",
+      "total_versions": 21,
+      "latest": {
+        "version_id": "act_public_2015_70_en_2025-04-05B",
+        "as_at": "2025-04-05",
+        "status": "In force",
+        "html": "https://www.legislation.govt.nz/act/public/2015/70/en/latest/",
+        "pdf": "https://www.legislation.govt.nz/act/public/2015/70/en/latest.pdf",
+        "xml": "https://www.legislation.govt.nz/act/public/2015/70/en/latest.xml"
+      },
+      "versions": [
+        {
+          "version_id": "act_public_2015_70_en_2025-04-05B",
+          "as_at": "2025-04-05",
+          "status": "In force",
+          "html": "https://www.legislation.govt.nz/act/public/2015/70/en/latest/",
+          "pdf": "https://www.legislation.govt.nz/act/public/2015/70/en/latest.pdf",
+          "xml": "https://www.legislation.govt.nz/act/public/2015/70/en/latest.xml"
+        },
+        {
+          "version_id": "act_public_2015_70_en_2025-04-01",
+          "as_at": "2025-04-01",
+          "status": "In force",
+          "html": "https://www.legislation.govt.nz/act/public/2015/70/en/2025-04-01/",
+          "pdf": "https://www.legislation.govt.nz/act/public/2015/70/en/2025-04-01.pdf",
+          "xml": "https://www.legislation.govt.nz/act/public/2015/70/en/2025-04-01.xml"
+        },
+        {
+          "version_id": "act_public_2015_70_en_2025-03-30",
+          "as_at": "2025-03-30",
+          "status": "In force",
+          "html": "https://www.legislation.govt.nz/act/public/2015/70/en/2025-03-30/",
+          "pdf": "https://www.legislation.govt.nz/act/public/2015/70/en/2025-03-30.pdf",
+          "xml": "https://www.legislation.govt.nz/act/public/2015/70/en/2025-03-30.xml"
+        },
+        {
+          "version_id": "act_public_2015_70_en_2023-12-23",
+          "as_at": "2023-12-23",
+          "status": "In force",
+          "html": "https://www.legislation.govt.nz/act/public/2015/70/en/2023-12-23/",
+          "pdf": "https://www.legislation.govt.nz/act/public/2015/70/en/2023-12-23.pdf",
+          "xml": "https://www.legislation.govt.nz/act/public/2015/70/en/2023-12-23.xml"
+        },
+        {
+          "version_id": "act_public_2015_70_en_2023-11-28",
+          "as_at": "2023-11-28",
+          "status": "In force",
+          "html": "https://www.legislation.govt.nz/act/public/2015/70/en/2023-11-28/",
+          "pdf": "https://www.legislation.govt.nz/act/public/2015/70/en/2023-11-28.pdf",
+          "xml": "https://www.legislation.govt.nz/act/public/2015/70/en/2023-11-28.xml"
+        },
+        {
+          "version_id": "act_public_2015_70_en_2023-08-24",
+          "as_at": "2023-08-24",
+          "status": "In force",
+          "html": "https://www.legislation.govt.nz/act/public/2015/70/en/2023-08-24/",
+          "pdf": "https://www.legislation.govt.nz/act/public/2015/70/en/2023-08-24.pdf",
+          "xml": "https://www.legislation.govt.nz/act/public/2015/70/en/2023-08-24.xml"
+        },
+        {
+          "version_id": "act_public_2015_70_en_2023-06-13",
+          "as_at": "2023-06-13",
+          "status": "In force",
+          "html": "https://www.legislation.govt.nz/act/public/2015/70/en/2023-06-13/",
+          "pdf": "https://www.legislation.govt.nz/act/public/2015/70/en/2023-06-13.pdf",
+          "xml": "https://www.legislation.govt.nz/act/public/2015/70/en/2023-06-13.xml"
+        },
+        {
+          "version_id": "act_public_2015_70_en_2023-04-05",
+          "as_at": "2023-04-05",
+          "status": "In force",
+          "html": "https://www.legislation.govt.nz/act/public/2015/70/en/2023-04-05/",
+          "pdf": "https://www.legislation.govt.nz/act/public/2015/70/en/2023-04-05.pdf",
+          "xml": "https://www.legislation.govt.nz/act/public/2015/70/en/2023-04-05.xml"
+        },
+        {
+          "version_id": "act_public_2015_70_en_2021-10-28",
+          "as_at": "2021-10-28",
+          "status": "In force",
+          "html": "https://www.legislation.govt.nz/act/public/2015/70/en/2021-10-28/",
+          "pdf": "https://www.legislation.govt.nz/act/public/2015/70/en/2021-10-28.pdf",
+          "xml": "https://www.legislation.govt.nz/act/public/2015/70/en/2021-10-28.xml"
+        },
+        {
+          "version_id": "act_public_2015_70_en_2020-12-01",
+          "as_at": "2020-12-01",
+          "status": "In force",
+          "html": "https://www.legislation.govt.nz/act/public/2015/70/en/2020-12-01/",
+          "pdf": "https://www.legislation.govt.nz/act/public/2015/70/en/2020-12-01.pdf",
+          "xml": "https://www.legislation.govt.nz/act/public/2015/70/en/2020-12-01.xml"
+        },
+        {
+          "version_id": "act_public_2015_70_en_2020-08-07",
+          "as_at": "2020-08-07",
+          "status": "In force",
+          "html": "https://www.legislation.govt.nz/act/public/2015/70/en/2020-08-07/",
+          "pdf": "https://www.legislation.govt.nz/act/public/2015/70/en/2020-08-07.pdf",
+          "xml": "https://www.legislation.govt.nz/act/public/2015/70/en/2020-08-07.xml"
+        },
+        {
+          "version_id": "act_public_2015_70_en_2020-08-01",
+          "as_at": "2020-08-01",
+          "status": "In force",
+          "html": "https://www.legislation.govt.nz/act/public/2015/70/en/2020-08-01/",
+          "pdf": "https://www.legislation.govt.nz/act/public/2015/70/en/2020-08-01.pdf",
+          "xml": "https://www.legislation.govt.nz/act/public/2015/70/en/2020-08-01.xml"
+        },
+        {
+          "version_id": "act_public_2015_70_en_2018-10-01",
+          "as_at": "2018-10-01",
+          "status": "In force",
+          "html": "https://www.legislation.govt.nz/act/public/2015/70/en/2018-10-01/",
+          "pdf": "https://www.legislation.govt.nz/act/public/2015/70/en/2018-10-01.pdf",
+          "xml": "https://www.legislation.govt.nz/act/public/2015/70/en/2018-10-01.xml"
+        },
+        {
+          "version_id": "act_public_2015_70_en_2018-03-29",
+          "as_at": "2018-03-29",
+          "status": "In force",
+          "html": "https://www.legislation.govt.nz/act/public/2015/70/en/2018-03-29/",
+          "pdf": "https://www.legislation.govt.nz/act/public/2015/70/en/2018-03-29.pdf",
+          "xml": "https://www.legislation.govt.nz/act/public/2015/70/en/2018-03-29.xml"
+        },
+        {
+          "version_id": "act_public_2015_70_en_2017-12-21",
+          "as_at": "2017-12-21",
+          "status": "In force",
+          "html": "https://www.legislation.govt.nz/act/public/2015/70/en/2017-12-21/",
+          "pdf": "https://www.legislation.govt.nz/act/public/2015/70/en/2017-12-21.pdf",
+          "xml": "https://www.legislation.govt.nz/act/public/2015/70/en/2017-12-21.xml"
+        },
+        {
+          "version_id": "act_public_2015_70_en_2017-09-28",
+          "as_at": "2017-09-28",
+          "status": "In force",
+          "html": "https://www.legislation.govt.nz/act/public/2015/70/en/2017-09-28/",
+          "pdf": "https://www.legislation.govt.nz/act/public/2015/70/en/2017-09-28.pdf",
+          "xml": "https://www.legislation.govt.nz/act/public/2015/70/en/2017-09-28.xml"
+        },
+        {
+          "version_id": "act_public_2015_70_en_2017-09-01",
+          "as_at": "2017-09-01",
+          "status": "In force",
+          "html": "https://www.legislation.govt.nz/act/public/2015/70/en/2017-09-01/",
+          "pdf": "https://www.legislation.govt.nz/act/public/2015/70/en/2017-09-01.pdf",
+          "xml": "https://www.legislation.govt.nz/act/public/2015/70/en/2017-09-01.xml"
+        },
+        {
+          "version_id": "act_public_2015_70_en_2017-07-01",
+          "as_at": "2017-07-01",
+          "status": "In force",
+          "html": "https://www.legislation.govt.nz/act/public/2015/70/en/2017-07-01/",
+          "pdf": "https://www.legislation.govt.nz/act/public/2015/70/en/2017-07-01.pdf",
+          "xml": "https://www.legislation.govt.nz/act/public/2015/70/en/2017-07-01.xml"
+        },
+        {
+          "version_id": "act_public_2015_70_en_2017-04-19",
+          "as_at": "2017-04-19",
+          "status": "In force",
+          "html": "https://www.legislation.govt.nz/act/public/2015/70/en/2017-04-19/",
+          "pdf": "https://www.legislation.govt.nz/act/public/2015/70/en/2017-04-19.pdf",
+          "xml": "https://www.legislation.govt.nz/act/public/2015/70/en/2017-04-19.xml"
+        },
+        {
+          "version_id": "act_public_2015_70_en_2017-03-01",
+          "as_at": "2017-03-01",
+          "status": "In force",
+          "html": "https://www.legislation.govt.nz/act/public/2015/70/en/2017-03-01/",
+          "pdf": "https://www.legislation.govt.nz/act/public/2015/70/en/2017-03-01.pdf",
+          "xml": "https://www.legislation.govt.nz/act/public/2015/70/en/2017-03-01.xml"
+        }
+      ],
+      "changes": null,
+      "previous_version_id": null,
+      "files": {
+        "contents": "works/act_public_2015_70/contents.json",
+        "full": "works/act_public_2015_70/full.md"
+      }
+    },
+    {
+      "work_id": "act_public_2026_38",
+      "title": "Health and Safety at Work Amendment Act 2026",
+      "status": "Not yet in force",
+      "total_versions": 1,
+      "latest": {
+        "version_id": "act_public_2026_38_en_2026-07-09B",
+        "as_at": "2026-07-09",
+        "status": "Not yet in force",
+        "html": "https://www.legislation.govt.nz/act/public/2026/38/en/latest/",
+        "pdf": "https://www.legislation.govt.nz/act/public/2026/38/en/latest.pdf",
+        "xml": "https://www.legislation.govt.nz/act/public/2026/38/en/latest.xml"
+      },
+      "versions": [
+        {
+          "version_id": "act_public_2026_38_en_2026-07-09B",
+          "as_at": "2026-07-09",
+          "status": "Not yet in force",
+          "html": "https://www.legislation.govt.nz/act/public/2026/38/en/latest/",
+          "pdf": "https://www.legislation.govt.nz/act/public/2026/38/en/latest.pdf",
+          "xml": "https://www.legislation.govt.nz/act/public/2026/38/en/latest.xml"
+        }
+      ],
+      "changes": null,
+      "previous_version_id": null,
+      "files": {
+        "contents": "works/act_public_2026_38/contents.json",
+        "full": "works/act_public_2026_38/full.md"
+      }
+    },
+    {
+      "work_id": "secondary-legislation_pco-drafted_2016_13",
+      "title": "Health and Safety at Work (General Risk and Workplace Management) Regulations 2016",
+      "status": "In force",
+      "total_versions": 4,
+      "latest": {
+        "version_id": "secondary-legislation_pco-drafted_2016_13_en_2024-08-10",
+        "as_at": "2024-08-10",
+        "status": "In force",
+        "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/13/en/latest/",
+        "pdf": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/13/en/latest.pdf",
+        "xml": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/13/en/latest.xml"
+      },
+      "versions": [
+        {
+          "version_id": "secondary-legislation_pco-drafted_2016_13_en_2024-08-10",
+          "as_at": "2024-08-10",
+          "status": "In force",
+          "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/13/en/latest/",
+          "pdf": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/13/en/latest.pdf",
+          "xml": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/13/en/latest.xml"
+        },
+        {
+          "version_id": "secondary-legislation_pco-drafted_2016_13_en_2020-12-01",
+          "as_at": "2020-12-01",
+          "status": "In force",
+          "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/13/en/2020-12-01/",
+          "pdf": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/13/en/2020-12-01.pdf",
+          "xml": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/13/en/2020-12-01.xml"
+        },
+        {
+          "version_id": "secondary-legislation_pco-drafted_2016_13_en_2017-12-01",
+          "as_at": "2017-12-01",
+          "status": "In force",
+          "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/13/en/2017-12-01/",
+          "pdf": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/13/en/2017-12-01.pdf",
+          "xml": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/13/en/2017-12-01.xml"
+        },
+        {
+          "version_id": "secondary-legislation_pco-drafted_2016_13_en_2016-02-15",
+          "as_at": "2016-02-15",
+          "status": "In force",
+          "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/13/en/2016-02-15/",
+          "pdf": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/13/en/2016-02-15.pdf",
+          "xml": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/13/en/2016-02-15.xml"
+        }
+      ],
+      "changes": null,
+      "previous_version_id": null,
+      "files": {
+        "contents": "works/secondary-legislation_pco-drafted_2016_13/contents.json",
+        "full": "works/secondary-legislation_pco-drafted_2016_13/full.md"
+      }
+    },
+    {
+      "work_id": "secondary-legislation_pco-drafted_2016_15",
+      "title": "Health and Safety at Work (Asbestos) Regulations 2016",
+      "status": "In force",
+      "total_versions": 7,
+      "latest": {
+        "version_id": "secondary-legislation_pco-drafted_2016_15_en_2025-03-30",
+        "as_at": "2025-03-30",
+        "status": "In force",
+        "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/15/en/latest/",
+        "pdf": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/15/en/latest.pdf",
+        "xml": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/15/en/latest.xml"
+      },
+      "versions": [
+        {
+          "version_id": "secondary-legislation_pco-drafted_2016_15_en_2025-03-30",
+          "as_at": "2025-03-30",
+          "status": "In force",
+          "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/15/en/latest/",
+          "pdf": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/15/en/latest.pdf",
+          "xml": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/15/en/latest.xml"
+        },
+        {
+          "version_id": "secondary-legislation_pco-drafted_2016_15_en_2023-12-23",
+          "as_at": "2023-12-23",
+          "status": "In force",
+          "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/15/en/2023-12-23/",
+          "pdf": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/15/en/2023-12-23.pdf",
+          "xml": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/15/en/2023-12-23.xml"
+        },
+        {
+          "version_id": "secondary-legislation_pco-drafted_2016_15_en_2023-08-24",
+          "as_at": "2023-08-24",
+          "status": "In force",
+          "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/15/en/2023-08-24/",
+          "pdf": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/15/en/2023-08-24.pdf",
+          "xml": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/15/en/2023-08-24.xml"
+        },
+        {
+          "version_id": "secondary-legislation_pco-drafted_2016_15_en_2019-04-12",
+          "as_at": "2019-04-12",
+          "status": "In force",
+          "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/15/en/2019-04-12/",
+          "pdf": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/15/en/2019-04-12.pdf",
+          "xml": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/15/en/2019-04-12.xml"
+        },
+        {
+          "version_id": "secondary-legislation_pco-drafted_2016_15_en_2017-05-15",
+          "as_at": "2017-05-15",
+          "status": "In force",
+          "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/15/en/2017-05-15/",
+          "pdf": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/15/en/2017-05-15.pdf",
+          "xml": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/15/en/2017-05-15.xml"
+        },
+        {
+          "version_id": "secondary-legislation_pco-drafted_2016_15_en_2016-02-15B",
+          "as_at": "2016-02-15",
+          "status": "In force",
+          "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/15/en/2016-02-15B/",
+          "pdf": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/15/en/2016-02-15B.pdf",
+          "xml": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/15/en/2016-02-15B.xml"
+        },
+        {
+          "version_id": "secondary-legislation_pco-drafted_2016_15_en_2016-02-15",
+          "as_at": "2016-02-15",
+          "status": "In force",
+          "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/15/en/2016-02-15/",
+          "pdf": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/15/en/2016-02-15.pdf",
+          "xml": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/15/en/2016-02-15.xml"
+        }
+      ],
+      "changes": null,
+      "previous_version_id": null,
+      "files": {
+        "contents": "works/secondary-legislation_pco-drafted_2016_15/contents.json",
+        "full": "works/secondary-legislation_pco-drafted_2016_15/full.md"
+      }
+    },
+    {
+      "work_id": "secondary-legislation_pco-drafted_2016_16",
+      "title": "Health and Safety at Work (Worker Engagement, Participation, and Representation) Regulations 2016",
+      "status": "In force",
+      "total_versions": 3,
+      "latest": {
+        "version_id": "secondary-legislation_pco-drafted_2016_16_en_2023-06-13",
+        "as_at": "2023-06-13",
+        "status": "In force",
+        "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/16/en/latest/",
+        "pdf": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/16/en/latest.pdf",
+        "xml": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/16/en/latest.xml"
+      },
+      "versions": [
+        {
+          "version_id": "secondary-legislation_pco-drafted_2016_16_en_2023-06-13",
+          "as_at": "2023-06-13",
+          "status": "In force",
+          "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/16/en/latest/",
+          "pdf": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/16/en/latest.pdf",
+          "xml": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/16/en/latest.xml"
+        },
+        {
+          "version_id": "secondary-legislation_pco-drafted_2016_16_en_2022-08-01",
+          "as_at": "2022-08-01",
+          "status": "In force",
+          "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/16/en/2022-08-01/",
+          "pdf": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/16/en/2022-08-01.pdf",
+          "xml": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/16/en/2022-08-01.xml"
+        },
+        {
+          "version_id": "secondary-legislation_pco-drafted_2016_16_en_2016-02-15",
+          "as_at": "2016-02-15",
+          "status": "In force",
+          "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/16/en/2016-02-15/",
+          "pdf": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/16/en/2016-02-15.pdf",
+          "xml": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/16/en/2016-02-15.xml"
+        }
+      ],
+      "changes": null,
+      "previous_version_id": null,
+      "files": {
+        "contents": "works/secondary-legislation_pco-drafted_2016_16/contents.json",
+        "full": "works/secondary-legislation_pco-drafted_2016_16/full.md"
+      }
+    },
+    {
+      "work_id": "secondary-legislation_pco-drafted_2016_17",
+      "title": "Health and Safety at Work (Mining Operations and Quarrying Operations) Regulations 2016",
+      "status": "In force",
+      "total_versions": 10,
+      "latest": {
+        "version_id": "secondary-legislation_pco-drafted_2016_17_en_2025-07-18",
+        "as_at": "2025-07-18",
+        "status": "In force",
+        "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/17/en/latest/",
+        "pdf": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/17/en/latest.pdf",
+        "xml": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/17/en/latest.xml"
+      },
+      "versions": [
+        {
+          "version_id": "secondary-legislation_pco-drafted_2016_17_en_2025-07-18",
+          "as_at": "2025-07-18",
+          "status": "In force",
+          "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/17/en/latest/",
+          "pdf": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/17/en/latest.pdf",
+          "xml": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/17/en/latest.xml"
+        },
+        {
+          "version_id": "secondary-legislation_pco-drafted_2016_17_en_2025-03-30",
+          "as_at": "2025-03-30",
+          "status": "In force",
+          "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/17/en/2025-03-30/",
+          "pdf": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/17/en/2025-03-30.pdf",
+          "xml": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/17/en/2025-03-30.xml"
+        },
+        {
+          "version_id": "secondary-legislation_pco-drafted_2016_17_en_2024-07-18",
+          "as_at": "2024-07-18",
+          "status": "In force",
+          "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/17/en/2024-07-18/",
+          "pdf": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/17/en/2024-07-18.pdf",
+          "xml": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/17/en/2024-07-18.xml"
+        },
+        {
+          "version_id": "secondary-legislation_pco-drafted_2016_17_en_2023-07-18",
+          "as_at": "2023-07-18",
+          "status": "In force",
+          "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/17/en/2023-07-18/",
+          "pdf": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/17/en/2023-07-18.pdf",
+          "xml": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/17/en/2023-07-18.xml"
+        },
+        {
+          "version_id": "secondary-legislation_pco-drafted_2016_17_en_2022-07-18",
+          "as_at": "2022-07-18",
+          "status": "In force",
+          "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/17/en/2022-07-18/",
+          "pdf": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/17/en/2022-07-18.pdf",
+          "xml": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/17/en/2022-07-18.xml"
+        },
+        {
+          "version_id": "secondary-legislation_pco-drafted_2016_17_en_2020-08-07",
+          "as_at": "2020-08-07",
+          "status": "In force",
+          "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/17/en/2020-08-07/",
+          "pdf": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/17/en/2020-08-07.pdf",
+          "xml": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/17/en/2020-08-07.xml"
+        },
+        {
+          "version_id": "secondary-legislation_pco-drafted_2016_17_en_2020-08-01",
+          "as_at": "2020-08-01",
+          "status": "In force",
+          "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/17/en/2020-08-01/",
+          "pdf": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/17/en/2020-08-01.pdf",
+          "xml": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/17/en/2020-08-01.xml"
+        },
+        {
+          "version_id": "secondary-legislation_pco-drafted_2016_17_en_2020-04-01",
+          "as_at": "2020-04-01",
+          "status": "In force",
+          "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/17/en/2020-04-01/",
+          "pdf": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/17/en/2020-04-01.pdf",
+          "xml": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/17/en/2020-04-01.xml"
+        },
+        {
+          "version_id": "secondary-legislation_pco-drafted_2016_17_en_2017-05-15",
+          "as_at": "2017-05-15",
+          "status": "In force",
+          "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/17/en/2017-05-15/",
+          "pdf": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/17/en/2017-05-15.pdf",
+          "xml": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/17/en/2017-05-15.xml"
+        },
+        {
+          "version_id": "secondary-legislation_pco-drafted_2016_17_en_2016-02-15",
+          "as_at": "2016-02-15",
+          "status": "In force",
+          "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/17/en/2016-02-15/",
+          "pdf": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/17/en/2016-02-15.pdf",
+          "xml": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/17/en/2016-02-15.xml"
+        }
+      ],
+      "changes": null,
+      "previous_version_id": null,
+      "files": {
+        "contents": "works/secondary-legislation_pco-drafted_2016_17/contents.json",
+        "full": "works/secondary-legislation_pco-drafted_2016_17/full.md"
+      }
+    },
+    {
+      "work_id": "secondary-legislation_pco-drafted_2017_131",
+      "title": "Health and Safety at Work (Hazardous Substances) Regulations 2017",
+      "status": "In force",
+      "total_versions": 14,
+      "latest": {
+        "version_id": "secondary-legislation_pco-drafted_2017_131_en_2026-09-23",
+        "as_at": "2026-09-23",
+        "status": "In force",
+        "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/131/en/latest/",
+        "pdf": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/131/en/latest.pdf",
+        "xml": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/131/en/latest.xml"
+      },
+      "versions": [
+        {
+          "version_id": "secondary-legislation_pco-drafted_2017_131_en_2026-09-23",
+          "as_at": "2026-09-23",
+          "status": "In force",
+          "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/131/en/latest/",
+          "pdf": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/131/en/latest.pdf",
+          "xml": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/131/en/latest.xml"
+        },
+        {
+          "version_id": "secondary-legislation_pco-drafted_2017_131_en_2026-07-30",
+          "as_at": "2026-07-30",
+          "status": "In force",
+          "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/131/en/2026-07-30/",
+          "pdf": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/131/en/2026-07-30.pdf",
+          "xml": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/131/en/2026-07-30.xml"
+        },
+        {
+          "version_id": "secondary-legislation_pco-drafted_2017_131_en_2025-10-20",
+          "as_at": "2025-10-20",
+          "status": "In force",
+          "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/131/en/2025-10-20/",
+          "pdf": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/131/en/2025-10-20.pdf",
+          "xml": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/131/en/2025-10-20.xml"
+        },
+        {
+          "version_id": "secondary-legislation_pco-drafted_2017_131_en_2025-04-05",
+          "as_at": "2025-04-05",
+          "status": "In force",
+          "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/131/en/2025-04-05/",
+          "pdf": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/131/en/2025-04-05.pdf",
+          "xml": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/131/en/2025-04-05.xml"
+        },
+        {
+          "version_id": "secondary-legislation_pco-drafted_2017_131_en_2023-12-23",
+          "as_at": "2023-12-23",
+          "status": "In force",
+          "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/131/en/2023-12-23/",
+          "pdf": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/131/en/2023-12-23.pdf",
+          "xml": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/131/en/2023-12-23.xml"
+        },
+        {
+          "version_id": "secondary-legislation_pco-drafted_2017_131_en_2023-08-24",
+          "as_at": "2023-08-24",
+          "status": "In force",
+          "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/131/en/2023-08-24/",
+          "pdf": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/131/en/2023-08-24.pdf",
+          "xml": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/131/en/2023-08-24.xml"
+        },
+        {
+          "version_id": "secondary-legislation_pco-drafted_2017_131_en_2022-01-05",
+          "as_at": "2022-01-05",
+          "status": "In force",
+          "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/131/en/2022-01-05/",
+          "pdf": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/131/en/2022-01-05.pdf",
+          "xml": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/131/en/2022-01-05.xml"
+        },
+        {
+          "version_id": "secondary-legislation_pco-drafted_2017_131_en_2021-06-24",
+          "as_at": "2021-06-24",
+          "status": "In force",
+          "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/131/en/2021-06-24/",
+          "pdf": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/131/en/2021-06-24.pdf",
+          "xml": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/131/en/2021-06-24.xml"
+        },
+        {
+          "version_id": "secondary-legislation_pco-drafted_2017_131_en_2020-12-01",
+          "as_at": "2020-12-01",
+          "status": "In force",
+          "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/131/en/2020-12-01/",
+          "pdf": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/131/en/2020-12-01.pdf",
+          "xml": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/131/en/2020-12-01.xml"
+        },
+        {
+          "version_id": "secondary-legislation_pco-drafted_2017_131_en_2020-08-01",
+          "as_at": "2020-08-01",
+          "status": "In force",
+          "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/131/en/2020-08-01/",
+          "pdf": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/131/en/2020-08-01.pdf",
+          "xml": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/131/en/2020-08-01.xml"
+        },
+        {
+          "version_id": "secondary-legislation_pco-drafted_2017_131_en_2019-07-01",
+          "as_at": "2019-07-01",
+          "status": "In force",
+          "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/131/en/2019-07-01/",
+          "pdf": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/131/en/2019-07-01.pdf",
+          "xml": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/131/en/2019-07-01.xml"
+        },
+        {
+          "version_id": "secondary-legislation_pco-drafted_2017_131_en_2017-12-01",
+          "as_at": "2017-12-01",
+          "status": "In force",
+          "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/131/en/2017-12-01/",
+          "pdf": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/131/en/2017-12-01.pdf",
+          "xml": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/131/en/2017-12-01.xml"
+        },
+        {
+          "version_id": "secondary-legislation_pco-drafted_2017_131_en_2017-06-26B",
+          "as_at": "2017-06-26",
+          "status": "In force",
+          "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/131/en/2017-06-26B/",
+          "pdf": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/131/en/2017-06-26B.pdf",
+          "xml": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/131/en/2017-06-26B.xml"
+        },
+        {
+          "version_id": "secondary-legislation_pco-drafted_2017_131_en_2017-06-26",
+          "as_at": "2017-06-26",
+          "status": "In force",
+          "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/131/en/2017-06-26/",
+          "pdf": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/131/en/2017-06-26.pdf",
+          "xml": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/131/en/2017-06-26.xml"
+        }
+      ],
+      "changes": null,
+      "previous_version_id": null,
+      "files": {
+        "contents": "works/secondary-legislation_pco-drafted_2017_131/contents.json",
+        "full": "works/secondary-legislation_pco-drafted_2017_131/full.md"
+      }
+    },
+    {
+      "work_id": "secondary-legislation_pco-drafted_1995_167",
+      "title": "Health and Safety in Employment Regulations 1995",
+      "status": "In force",
+      "total_versions": 8,
+      "latest": {
+        "version_id": "secondary-legislation_pco-drafted_1995_167_en_2025-10-20",
+        "as_at": "2025-10-20",
+        "status": "In force",
+        "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/167/en/latest/",
+        "pdf": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/167/en/latest.pdf",
+        "xml": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/167/en/latest.xml"
+      },
+      "versions": [
+        {
+          "version_id": "secondary-legislation_pco-drafted_1995_167_en_2025-10-20",
+          "as_at": "2025-10-20",
+          "status": "In force",
+          "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/167/en/latest/",
+          "pdf": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/167/en/latest.pdf",
+          "xml": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/167/en/latest.xml"
+        },
+        {
+          "version_id": "secondary-legislation_pco-drafted_1995_167_en_2017-05-15",
+          "as_at": "2017-05-15",
+          "status": "In force",
+          "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/167/en/2017-05-15/",
+          "pdf": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/167/en/2017-05-15.pdf",
+          "xml": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/167/en/2017-05-15.xml"
+        },
+        {
+          "version_id": "secondary-legislation_pco-drafted_1995_167_en_2016-04-04",
+          "as_at": "2016-04-04",
+          "status": "In force",
+          "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/167/en/2016-04-04/",
+          "pdf": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/167/en/2016-04-04.pdf",
+          "xml": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/167/en/2016-04-04.xml"
+        },
+        {
+          "version_id": "secondary-legislation_pco-drafted_1995_167_en_2013-12-16",
+          "as_at": "2013-12-16",
+          "status": "In force",
+          "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/167/en/2013-12-16/",
+          "pdf": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/167/en/2013-12-16.pdf",
+          "xml": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/167/en/2013-12-16.xml"
+        },
+        {
+          "version_id": "secondary-legislation_pco-drafted_1995_167_en_2013-07-01",
+          "as_at": "2013-07-01",
+          "status": "In force",
+          "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/167/en/2013-07-01/",
+          "pdf": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/167/en/2013-07-01.pdf",
+          "xml": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/167/en/2013-07-01.xml"
+        },
+        {
+          "version_id": "secondary-legislation_pco-drafted_1995_167_en_2009-04-01",
+          "as_at": "2009-04-01",
+          "status": "In force",
+          "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/167/en/2009-04-01/",
+          "pdf": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/167/en/2009-04-01.pdf",
+          "xml": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/167/en/2009-04-01.xml"
+        },
+        {
+          "version_id": "secondary-legislation_pco-drafted_1995_167_en_2008-07-01",
+          "as_at": "2008-07-01",
+          "status": "In force",
+          "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/167/en/2008-07-01/",
+          "pdf": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/167/en/2008-07-01.pdf",
+          "xml": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/167/en/2008-07-01.xml"
+        },
+        {
+          "version_id": "secondary-legislation_pco-drafted_1995_167_en_2007-09-03",
+          "as_at": "2007-09-03",
+          "status": "In force",
+          "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/167/en/2007-09-03/",
+          "pdf": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/167/en/2007-09-03.pdf",
+          "xml": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/167/en/2007-09-03.xml"
+        }
+      ],
+      "changes": null,
+      "previous_version_id": null,
+      "files": {
+        "contents": "works/secondary-legislation_pco-drafted_1995_167/contents.json",
+        "full": "works/secondary-legislation_pco-drafted_1995_167/full.md"
+      }
+    },
+    {
+      "work_id": "secondary-legislation_pco-drafted_2010_76",
+      "title": "Gas (Safety and Measurement) Regulations 2010",
+      "status": "In force",
+      "total_versions": 11,
+      "latest": {
+        "version_id": "secondary-legislation_pco-drafted_2010_76_en_2026-01-15",
+        "as_at": "2026-01-15",
+        "status": "In force",
+        "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/76/en/latest/",
+        "pdf": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/76/en/latest.pdf",
+        "xml": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/76/en/latest.xml"
+      },
+      "versions": [
+        {
+          "version_id": "secondary-legislation_pco-drafted_2010_76_en_2026-01-15",
+          "as_at": "2026-01-15",
+          "status": "In force",
+          "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/76/en/latest/",
+          "pdf": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/76/en/latest.pdf",
+          "xml": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/76/en/latest.xml"
+        },
+        {
+          "version_id": "secondary-legislation_pco-drafted_2010_76_en_2025-11-13",
+          "as_at": "2025-11-13",
+          "status": "In force",
+          "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/76/en/2025-11-13/",
+          "pdf": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/76/en/2025-11-13.pdf",
+          "xml": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/76/en/2025-11-13.xml"
+        },
+        {
+          "version_id": "secondary-legislation_pco-drafted_2010_76_en_2021-10-28",
+          "as_at": "2021-10-28",
+          "status": "In force",
+          "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/76/en/2021-10-28/",
+          "pdf": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/76/en/2021-10-28.pdf",
+          "xml": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/76/en/2021-10-28.xml"
+        },
+        {
+          "version_id": "secondary-legislation_pco-drafted_2010_76_en_2016-04-04",
+          "as_at": "2016-04-04",
+          "status": "In force",
+          "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/76/en/2016-04-04/",
+          "pdf": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/76/en/2016-04-04.pdf",
+          "xml": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/76/en/2016-04-04.xml"
+        },
+        {
+          "version_id": "secondary-legislation_pco-drafted_2010_76_en_2015-10-21",
+          "as_at": "2015-10-21",
+          "status": "In force",
+          "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/76/en/2015-10-21/",
+          "pdf": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/76/en/2015-10-21.pdf",
+          "xml": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/76/en/2015-10-21.xml"
+        },
+        {
+          "version_id": "secondary-legislation_pco-drafted_2010_76_en_2014-07-31",
+          "as_at": "2014-07-31",
+          "status": "In force",
+          "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/76/en/2014-07-31/",
+          "pdf": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/76/en/2014-07-31.pdf",
+          "xml": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/76/en/2014-07-31.xml"
+        },
+        {
+          "version_id": "secondary-legislation_pco-drafted_2010_76_en_2013-12-16",
+          "as_at": "2013-12-16",
+          "status": "In force",
+          "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/76/en/2013-12-16/",
+          "pdf": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/76/en/2013-12-16.pdf",
+          "xml": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/76/en/2013-12-16.xml"
+        },
+        {
+          "version_id": "secondary-legislation_pco-drafted_2010_76_en_2013-10-04",
+          "as_at": "2013-10-04",
+          "status": "In force",
+          "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/76/en/2013-10-04/",
+          "pdf": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/76/en/2013-10-04.pdf",
+          "xml": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/76/en/2013-10-04.xml"
+        },
+        {
+          "version_id": "secondary-legislation_pco-drafted_2010_76_en_2013-07-01",
+          "as_at": "2013-07-01",
+          "status": "In force",
+          "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/76/en/2013-07-01/",
+          "pdf": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/76/en/2013-07-01.pdf",
+          "xml": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/76/en/2013-07-01.xml"
+        },
+        {
+          "version_id": "secondary-legislation_pco-drafted_2010_76_en_2011-11-10",
+          "as_at": "2011-11-10",
+          "status": "In force",
+          "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/76/en/2011-11-10/",
+          "pdf": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/76/en/2011-11-10.pdf",
+          "xml": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/76/en/2011-11-10.xml"
+        },
+        {
+          "version_id": "secondary-legislation_pco-drafted_2010_76_en_2010-03-29",
+          "as_at": "2010-03-29",
+          "status": "In force",
+          "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/76/en/2010-03-29/",
+          "pdf": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/76/en/2010-03-29.pdf",
+          "xml": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/76/en/2010-03-29.xml"
+        }
+      ],
+      "changes": null,
+      "previous_version_id": null,
+      "files": {
+        "contents": "works/secondary-legislation_pco-drafted_2010_76/contents.json",
+        "full": "works/secondary-legislation_pco-drafted_2010_76/full.md"
+      }
+    },
+    {
+      "work_id": "secondary-legislation_pco-drafted_2010_36",
+      "title": "Electricity (Safety) Regulations 2010",
+      "status": "In force",
+      "total_versions": 18,
+      "latest": {
+        "version_id": "secondary-legislation_pco-drafted_2010_36_en_2026-10-02",
+        "as_at": "2026-10-02",
+        "status": "In force",
+        "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/36/en/latest/",
+        "pdf": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/36/en/latest.pdf",
+        "xml": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/36/en/latest.xml"
+      },
+      "versions": [
+        {
+          "version_id": "secondary-legislation_pco-drafted_2010_36_en_2026-10-02",
+          "as_at": "2026-10-02",
+          "status": "In force",
+          "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/36/en/latest/",
+          "pdf": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/36/en/latest.pdf",
+          "xml": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/36/en/latest.xml"
+        },
+        {
+          "version_id": "secondary-legislation_pco-drafted_2010_36_en_2026-09-23",
+          "as_at": "2026-09-23",
+          "status": "In force",
+          "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/36/en/2026-09-23/",
+          "pdf": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/36/en/2026-09-23.pdf",
+          "xml": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/36/en/2026-09-23.xml"
+        },
+        {
+          "version_id": "secondary-legislation_pco-drafted_2010_36_en_2026-01-15",
+          "as_at": "2026-01-15",
+          "status": "In force",
+          "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/36/en/2026-01-15/",
+          "pdf": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/36/en/2026-01-15.pdf",
+          "xml": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/36/en/2026-01-15.xml"
+        },
+        {
+          "version_id": "secondary-legislation_pco-drafted_2010_36_en_2025-11-13",
+          "as_at": "2025-11-13",
+          "status": "In force",
+          "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/36/en/2025-11-13/",
+          "pdf": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/36/en/2025-11-13.pdf",
+          "xml": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/36/en/2025-11-13.xml"
+        },
+        {
+          "version_id": "secondary-legislation_pco-drafted_2010_36_en_2025-04-05",
+          "as_at": "2025-04-05",
+          "status": "In force",
+          "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/36/en/2025-04-05/",
+          "pdf": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/36/en/2025-04-05.pdf",
+          "xml": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/36/en/2025-04-05.xml"
+        },
+        {
+          "version_id": "secondary-legislation_pco-drafted_2010_36_en_2022-07-18",
+          "as_at": "2022-07-18",
+          "status": "In force",
+          "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/36/en/2022-07-18/",
+          "pdf": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/36/en/2022-07-18.pdf",
+          "xml": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/36/en/2022-07-18.xml"
+        },
+        {
+          "version_id": "secondary-legislation_pco-drafted_2010_36_en_2021-10-28",
+          "as_at": "2021-10-28",
+          "status": "In force",
+          "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/36/en/2021-10-28/",
+          "pdf": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/36/en/2021-10-28.pdf",
+          "xml": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/36/en/2021-10-28.xml"
+        },
+        {
+          "version_id": "secondary-legislation_pco-drafted_2010_36_en_2019-01-21",
+          "as_at": "2019-01-21",
+          "status": "In force",
+          "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/36/en/2019-01-21/",
+          "pdf": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/36/en/2019-01-21.pdf",
+          "xml": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/36/en/2019-01-21.xml"
+        },
+        {
+          "version_id": "secondary-legislation_pco-drafted_2010_36_en_2016-04-04",
+          "as_at": "2016-04-04",
+          "status": "In force",
+          "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/36/en/2016-04-04/",
+          "pdf": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/36/en/2016-04-04.pdf",
+          "xml": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/36/en/2016-04-04.xml"
+        },
+        {
+          "version_id": "secondary-legislation_pco-drafted_2010_36_en_2014-08-01",
+          "as_at": "2014-08-01",
+          "status": "In force",
+          "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/36/en/2014-08-01/",
+          "pdf": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/36/en/2014-08-01.pdf",
+          "xml": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/36/en/2014-08-01.xml"
+        },
+        {
+          "version_id": "secondary-legislation_pco-drafted_2010_36_en_2014-07-01",
+          "as_at": "2014-07-01",
+          "status": "In force",
+          "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/36/en/2014-07-01/",
+          "pdf": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/36/en/2014-07-01.pdf",
+          "xml": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/36/en/2014-07-01.xml"
+        },
+        {
+          "version_id": "secondary-legislation_pco-drafted_2010_36_en_2014-02-01",
+          "as_at": "2014-02-01",
+          "status": "In force",
+          "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/36/en/2014-02-01/",
+          "pdf": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/36/en/2014-02-01.pdf",
+          "xml": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/36/en/2014-02-01.xml"
+        },
+        {
+          "version_id": "secondary-legislation_pco-drafted_2010_36_en_2013-12-31",
+          "as_at": "2013-12-31",
+          "status": "In force",
+          "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/36/en/2013-12-31/",
+          "pdf": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/36/en/2013-12-31.pdf",
+          "xml": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/36/en/2013-12-31.xml"
+        },
+        {
+          "version_id": "secondary-legislation_pco-drafted_2010_36_en_2013-12-16",
+          "as_at": "2013-12-16",
+          "status": "In force",
+          "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/36/en/2013-12-16/",
+          "pdf": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/36/en/2013-12-16.pdf",
+          "xml": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/36/en/2013-12-16.xml"
+        },
+        {
+          "version_id": "secondary-legislation_pco-drafted_2010_36_en_2013-10-04",
+          "as_at": "2013-10-04",
+          "status": "In force",
+          "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/36/en/2013-10-04/",
+          "pdf": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/36/en/2013-10-04.pdf",
+          "xml": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/36/en/2013-10-04.xml"
+        },
+        {
+          "version_id": "secondary-legislation_pco-drafted_2010_36_en_2013-07-01",
+          "as_at": "2013-07-01",
+          "status": "In force",
+          "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/36/en/2013-07-01/",
+          "pdf": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/36/en/2013-07-01.pdf",
+          "xml": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/36/en/2013-07-01.xml"
+        },
+        {
+          "version_id": "secondary-legislation_pco-drafted_2010_36_en_2011-11-10",
+          "as_at": "2011-11-10",
+          "status": "In force",
+          "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/36/en/2011-11-10/",
+          "pdf": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/36/en/2011-11-10.pdf",
+          "xml": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/36/en/2011-11-10.xml"
+        },
+        {
+          "version_id": "secondary-legislation_pco-drafted_2010_36_en_2010-03-01",
+          "as_at": "2010-03-01",
+          "status": "In force",
+          "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/36/en/2010-03-01/",
+          "pdf": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/36/en/2010-03-01.pdf",
+          "xml": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/36/en/2010-03-01.xml"
+        }
+      ],
+      "changes": null,
+      "previous_version_id": null,
+      "files": {
+        "contents": "works/secondary-legislation_pco-drafted_2010_36/contents.json",
+        "full": "works/secondary-legislation_pco-drafted_2010_36/full.md"
+      }
+    }
+  ],
+  "search": {
+    "term": "health and safety",
+    "total": 106,
+    "partial": true,
+    "results": [
+      {
+        "work_id": "secondary-legislation_pco-drafted_2016_30",
+        "title": "Health and Safety at Work (Infringement Offences and Fees) Regulations 2016",
+        "type": "secondary_legislation",
+        "status": "In force",
+        "latest": {
+          "version_id": "secondary-legislation_pco-drafted_2016_30_en_2026-09-23",
+          "as_at": "2026-09-23",
+          "is_latest": true,
+          "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/30/en/latest/"
+        }
+      },
+      {
+        "work_id": "secondary-legislation_pco-drafted_2017_131",
+        "title": "Health and Safety at Work (Hazardous Substances) Regulations 2017",
+        "type": "secondary_legislation",
+        "status": "In force",
+        "latest": {
+          "version_id": "secondary-legislation_pco-drafted_2017_131_en_2026-09-23",
+          "as_at": "2026-09-23",
+          "is_latest": true,
+          "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/131/en/latest/"
+        }
+      },
+      {
+        "work_id": "act_public_2001_93",
+        "title": "Health and Disability Services (Safety) Act 2001",
+        "type": "act",
+        "status": "In force",
+        "latest": {
+          "version_id": "act_public_2001_93_en_2026-07-10",
+          "as_at": "2026-07-10",
+          "is_latest": true,
+          "html": "https://www.legislation.govt.nz/act/public/2001/93/en/latest/"
+        }
+      },
+      {
+        "work_id": "act_public_2026_38",
+        "title": "Health and Safety at Work Amendment Act 2026",
+        "type": "act",
+        "status": "Not yet in force",
+        "latest": {
+          "version_id": "act_public_2026_38_en_2026-07-09B",
+          "as_at": "2026-07-09",
+          "is_latest": true,
+          "html": "https://www.legislation.govt.nz/act/public/2026/38/en/latest/"
+        }
+      },
+      {
+        "work_id": "secondary-legislation_pco-drafted_2026_207",
+        "title": "Health and Safety at Work (Hazardous Substances) Amendment Regulations 2026",
+        "type": "secondary_legislation",
+        "status": "In force",
+        "latest": {
+          "version_id": "secondary-legislation_pco-drafted_2026_207_en_2026-06-29B",
+          "as_at": "2026-06-29",
+          "is_latest": true,
+          "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2026/207/en/latest/"
+        }
+      },
+      {
+        "work_id": "bill_government_2026_244",
+        "title": "Health and Safety at Work Amendment Bill",
+        "type": "bill",
+        "status": "Bill: enacted",
+        "latest": {
+          "version_id": "bill_government_2026_244_en_2026-06-16",
+          "as_at": "2026-06-16",
+          "is_latest": true,
+          "html": "https://www.legislation.govt.nz/bill/government/2026/244/en/latest/"
+        }
+      },
+      {
+        "work_id": "secondary-legislation_pco-drafted_1995_167",
+        "title": "Health and Safety in Employment Regulations 1995",
+        "type": "secondary_legislation",
+        "status": "In force",
+        "latest": {
+          "version_id": "secondary-legislation_pco-drafted_1995_167_en_2025-10-20",
+          "as_at": "2025-10-20",
+          "is_latest": true,
+          "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/167/en/latest/"
+        }
+      },
+      {
+        "work_id": "secondary-legislation_pco-drafted_2025_199",
+        "title": "Health and Safety at Work (Hazardous Substances) Amendment Regulations 2025",
+        "type": "secondary_legislation",
+        "status": "In force",
+        "latest": {
+          "version_id": "secondary-legislation_pco-drafted_2025_199_en_2025-09-18",
+          "as_at": "2025-09-18",
+          "is_latest": true,
+          "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2025/199/en/latest/"
+        }
+      },
+      {
+        "work_id": "secondary-legislation_pco-drafted_2025_200",
+        "title": "Health and Safety in Employment (Scaffolding) Amendment Regulations 2025",
+        "type": "secondary_legislation",
+        "status": "In force",
+        "latest": {
+          "version_id": "secondary-legislation_pco-drafted_2025_200_en_2025-09-15",
+          "as_at": "2025-09-15",
+          "is_latest": true,
+          "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2025/200/en/latest/"
+        }
+      },
+      {
+        "work_id": "secondary-legislation_pco-drafted_2016_17",
+        "title": "Health and Safety at Work (Mining Operations and Quarrying Operations) Regulations 2016",
+        "type": "secondary_legislation",
+        "status": "In force",
+        "latest": {
+          "version_id": "secondary-legislation_pco-drafted_2016_17_en_2025-07-18",
+          "as_at": "2025-07-18",
+          "is_latest": true,
+          "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/17/en/latest/"
+        }
+      },
+      {
+        "work_id": "act_public_2015_70",
+        "title": "Health and Safety at Work Act 2015",
+        "type": "act",
+        "status": "In force",
+        "latest": {
+          "version_id": "act_public_2015_70_en_2025-04-05B",
+          "as_at": "2025-04-05",
+          "is_latest": true,
+          "html": "https://www.legislation.govt.nz/act/public/2015/70/en/latest/"
+        }
+      },
+      {
+        "work_id": "secondary-legislation_pco-drafted_2016_20",
+        "title": "Health and Safety at Work (Rates of Funding Levy) Regulations 2016",
+        "type": "secondary_legislation",
+        "status": "In force",
+        "latest": {
+          "version_id": "secondary-legislation_pco-drafted_2016_20_en_2025-04-01",
+          "as_at": "2025-04-01",
+          "is_latest": true,
+          "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/20/en/latest/"
+        }
+      },
+      {
+        "work_id": "secondary-legislation_pco-drafted_2016_18",
+        "title": "Health and Safety at Work (Petroleum Exploration and Extraction) Regulations 2016",
+        "type": "secondary_legislation",
+        "status": "In force",
+        "latest": {
+          "version_id": "secondary-legislation_pco-drafted_2016_18_en_2025-03-30",
+          "as_at": "2025-03-30",
+          "is_latest": true,
+          "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/18/en/latest/"
+        }
+      },
+      {
+        "work_id": "secondary-legislation_pco-drafted_2016_14",
+        "title": "Health and Safety at Work (Major Hazard Facilities) Regulations 2016",
+        "type": "secondary_legislation",
+        "status": "In force",
+        "latest": {
+          "version_id": "secondary-legislation_pco-drafted_2016_14_en_2025-03-30",
+          "as_at": "2025-03-30",
+          "is_latest": true,
+          "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/14/en/latest/"
+        }
+      },
+      {
+        "work_id": "secondary-legislation_pco-drafted_2016_15",
+        "title": "Health and Safety at Work (Asbestos) Regulations 2016",
+        "type": "secondary_legislation",
+        "status": "In force",
+        "latest": {
+          "version_id": "secondary-legislation_pco-drafted_2016_15_en_2025-03-30",
+          "as_at": "2025-03-30",
+          "is_latest": true,
+          "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/15/en/latest/"
+        }
+      },
+      {
+        "work_id": "secondary-legislation_pco-drafted_2016_19",
+        "title": "Health and Safety at Work (Adventure Activities) Regulations 2016",
+        "type": "secondary_legislation",
+        "status": "In force",
+        "latest": {
+          "version_id": "secondary-legislation_pco-drafted_2016_19_en_2025-03-30",
+          "as_at": "2025-03-30",
+          "is_latest": true,
+          "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/19/en/latest/"
+        }
+      },
+      {
+        "work_id": "secondary-legislation_pco-drafted_2016_13",
+        "title": "Health and Safety at Work (General Risk and Workplace Management) Regulations 2016",
+        "type": "secondary_legislation",
+        "status": "In force",
+        "latest": {
+          "version_id": "secondary-legislation_pco-drafted_2016_13_en_2024-08-10",
+          "as_at": "2024-08-10",
+          "is_latest": true,
+          "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/13/en/latest/"
+        }
+      },
+      {
+        "work_id": "secondary-legislation_pco-drafted_2023_173",
+        "title": "Health and Safety at Work (Class Exemption—Fumigation at Marsden Point) Revocation Notice 2023",
+        "type": "secondary_legislation",
+        "status": "Revoked",
+        "latest": {
+          "version_id": "secondary-legislation_pco-drafted_2023_173_en_2023-08-29",
+          "as_at": "2023-08-29",
+          "is_latest": true,
+          "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/173/en/latest/"
+        }
+      },
+      {
+        "work_id": "secondary-legislation_pco-drafted_2023_189",
+        "title": "Health and Safety at Work (Adventure Activities) Amendment Regulations 2023",
+        "type": "secondary_legislation",
+        "status": "In force",
+        "latest": {
+          "version_id": "secondary-legislation_pco-drafted_2023_189_en_2023-08-11",
+          "as_at": "2023-08-11",
+          "is_latest": true,
+          "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2023/189/en/latest/"
+        }
+      },
+      {
+        "work_id": "secondary-legislation_pco-drafted_2020_293",
+        "title": "Health and Safety at Work (Class Exemption—Fumigation at Marsden Point) Notice 2020",
+        "type": "secondary_legislation",
+        "status": "Revoked",
+        "latest": {
+          "version_id": "secondary-legislation_pco-drafted_2020_293_en_2023-08-01",
+          "as_at": "2023-08-01",
+          "is_latest": true,
+          "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2020/293/en/latest/"
+        }
+      }
+    ]
+  },
+  "errors": []
+}

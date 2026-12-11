@@ -1,0 +1,10 @@
+# Gas (Safety and Measurement) Regulations 2010, r 26 Owners and operators of distribution systems must ensure continuity of supply and safety
+As at 15 January 2026 · In force · Source: https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/76/en/latest/ · Fetched 11 December 2026
+Copy of public NZ legislation from the NZ Legislation API. Not the official version: check legislation.govt.nz.
+
+(1) Every owner and every operator of a distribution system or of a part of a distribution system must ensure, so far as is reasonably practicable, that the system or part is designed, constructed, maintained, and operated in a manner that, as far as practicable, achieves continuity of supply and safety of the distribution system.
+(2) Compliance with AS/NZS 4645 is deemed to be compliance with subclause (1).
+(3)
+(4) Every person commits an offence and is liable on conviction to a level 2 penalty who, being the owner or operator of a distribution system or of a part of a distribution system, fails to ensure, so far as is reasonably practicable, that the distribution system or part is designed, constructed, maintained, and operated in a manner that, as far as practicable, achieves continuity of supply and safety.
+SR 1993/76 r 7(1), (3)
+Amendment notes: Regulation 26(1): amended, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).; Regulation 26(2): amended, on 13 November 2025, by regulation 7(1) of the Gas (Safety and Measurement) Amendment Regulations 2025 (SL 2025/226).; Regulation 26(3): revoked, on 13 November 2025, by regulation 7(2) of the Gas (Safety and Measurement) Amendment Regulations 2025 (SL 2025/226).; Regulation 26(4): amended, on 4 April 2016, by section 232 of the Health and Safety at Work Act 2015 (2015 No 70).; Regulation 26(4): amended, on 4 October 2013, by regulation 3(2) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).; Section 26(4): amended, on 1 July 2013, by regulation 8(1) of the Gas (Safety and Measurement) Amendment Regulations 2012 (SR 2012/280).

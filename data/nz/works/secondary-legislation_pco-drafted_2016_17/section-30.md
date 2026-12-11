@@ -1,0 +1,17 @@
+# Health and Safety at Work (Mining Operations and Quarrying Operations) Regulations 2016, r 30 Underviewer
+As at 18 July 2025 · In force · Source: https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/17/en/latest/ · Fetched 11 December 2026
+Copy of public NZ legislation from the NZ Legislation API. Not the official version: check legislation.govt.nz.
+
+(1) The responsible person for an underground coal mining operation must—
+  (a) appoint at least 1 underviewer for the operation; and
+  (b) ensure that an underviewer is present for each shift at the operation that involves production, significant maintenance, or development work.
+(2) Subject to subclause (3), the responsible person and a person appointed as an underviewer must ensure that the person holds a current certificate of competence as a first-class coal mine manager or an underviewer.
+(2AAA) If additional or alternative requirements are prescribed in accordance with regulation 34(5) for a certificate of competence required by this regulation, the underviewer must hold a current certificate of competence for which those additional or alternative requirements have been met.
+(2A) This regulation does not apply to a responsible person appointed for a tourist mining operation.
+(3) WorkSafe may, at any time, give written notice to the responsible person that a person appointed as underviewer must hold a current certificate of competence as a first-class coal mine manager.
+(4)
+(5) A person who contravenes this regulation commits an offence and is liable on conviction,—
+  (a) for an individual, to a fine not exceeding $10,000:
+  (b) for any other person, to a fine not exceeding $50,000.
+SR 2013/483 r 30
+Amendment notes: Regulation 30(1): replaced, on 18 July 2022, by regulation 18(1) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).; Regulation 30(2): amended, on 18 July 2022, by regulation 18(2)﻿(a) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).; Regulation 30(2): amended, on 18 July 2022, by regulation 18(2)﻿(b) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).; Regulation 30(2AAA): inserted, on 18 July 2023, by regulation 142(1) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).; Regulation 30(2A): inserted, on 18 July 2022, by regulation 18(3) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).; Regulation 30(2A): amended, on 18 July 2023, by regulation 142(2) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).; Regulation 30(3): amended, on 18 July 2022, by regulation 18(2)﻿(a) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).; Regulation 30(3): amended, on 18 July 2022, by regulation 18(2)﻿(b) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).; Regulation 30(4): revoked, on 18 July 2022, by regulation 18(4) of the Health and Safety at Work (Mining Operations and Quarrying Operations) Amendment Regulations 2022 (SL 2022/176).

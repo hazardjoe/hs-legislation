@@ -1,0 +1,557 @@
+{
+  "work_id": "secondary-legislation_pco-drafted_1995_167",
+  "title": "Health and Safety in Employment Regulations 1995",
+  "version_id": "secondary-legislation_pco-drafted_1995_167_en_2025-10-20",
+  "as_at": "2025-10-20",
+  "status": "In force",
+  "source_xml": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/1995/167/en/latest.xml",
+  "fetched_at": "2026-12-11",
+  "sections": [
+    {
+      "label": "1",
+      "ref": "r 1",
+      "heading": "Title and commencement",
+      "part": "",
+      "file": "section-1.md"
+    },
+    {
+      "label": "2",
+      "ref": "r 2",
+      "heading": "Interpretation",
+      "part": "",
+      "file": "section-2.md"
+    },
+    {
+      "label": "3",
+      "ref": "r 3",
+      "heading": "Relationship between Act and regulations",
+      "part": "",
+      "file": "section-3.md"
+    },
+    {
+      "label": "4",
+      "ref": "r 4",
+      "heading": "Duties in respect of facilities at every place of work",
+      "part": "Part 1 General duties of employers",
+      "file": "section-4.md"
+    },
+    {
+      "label": "5",
+      "ref": "r 5",
+      "heading": "Duties in respect of facilities at certain places of work",
+      "part": "Part 1 General duties of employers",
+      "file": "section-5.md"
+    },
+    {
+      "label": "6",
+      "ref": "r 6",
+      "heading": "Duty in respect of indisposed employees",
+      "part": "Part 1 General duties of employers",
+      "file": "section-6.md"
+    },
+    {
+      "label": "7",
+      "ref": "r 7",
+      "heading": "Tests for suitability and sufficiency of facilities",
+      "part": "Part 1 General duties of employers",
+      "file": "section-7.md"
+    },
+    {
+      "label": "8",
+      "ref": "r 8",
+      "heading": "Duty in respect of drinking water",
+      "part": "Part 1 General duties of employers",
+      "file": "section-8.md"
+    },
+    {
+      "label": "9",
+      "ref": "r 9",
+      "heading": "Duty in respect of cleanliness of place of work",
+      "part": "Part 1 General duties of employers",
+      "file": "section-9.md"
+    },
+    {
+      "label": "10",
+      "ref": "r 10",
+      "heading": "Application of regulation 11",
+      "part": "Part 2 Duties in relation to management of particular hazards",
+      "file": "section-10.md"
+    },
+    {
+      "label": "11",
+      "ref": "r 11",
+      "heading": "Noise",
+      "part": "Part 2 Duties in relation to management of particular hazards",
+      "file": "section-11.md"
+    },
+    {
+      "label": "12",
+      "ref": "r 12",
+      "heading": "Application of regulations 13 to 21",
+      "part": "Part 2 Duties in relation to management of particular hazards",
+      "file": "section-12.md"
+    },
+    {
+      "label": "13",
+      "ref": "r 13",
+      "heading": "Overcrowding",
+      "part": "Part 2 Duties in relation to management of particular hazards",
+      "file": "section-13.md"
+    },
+    {
+      "label": "14",
+      "ref": "r 14",
+      "heading": "Containers of liquids",
+      "part": "Part 2 Duties in relation to management of particular hazards",
+      "file": "section-14.md"
+    },
+    {
+      "label": "15",
+      "ref": "r 15",
+      "heading": "Loose but enclosed materials",
+      "part": "Part 2 Duties in relation to management of particular hazards",
+      "file": "section-15.md"
+    },
+    {
+      "label": "16",
+      "ref": "r 16",
+      "heading": "Raised objects",
+      "part": "Part 2 Duties in relation to management of particular hazards",
+      "file": "section-16.md"
+    },
+    {
+      "label": "17",
+      "ref": "r 17",
+      "heading": "Cleaning, maintenance, or repair of machinery",
+      "part": "Part 2 Duties in relation to management of particular hazards",
+      "file": "section-17.md"
+    },
+    {
+      "label": "18",
+      "ref": "r 18",
+      "heading": "Woodworking and abrasive grinding machinery",
+      "part": "Part 2 Duties in relation to management of particular hazards",
+      "file": "section-18.md"
+    },
+    {
+      "label": "19",
+      "ref": "r 19",
+      "heading": "Application of regulation 20",
+      "part": "Part 2 Duties in relation to management of particular hazards",
+      "file": "section-19.md"
+    },
+    {
+      "label": "20",
+      "ref": "r 20",
+      "heading": "Self-propelled mobile mechanical plant",
+      "part": "Part 2 Duties in relation to management of particular hazards",
+      "file": "section-20.md"
+    },
+    {
+      "label": "21",
+      "ref": "r 21",
+      "heading": "Heights of more than 3 metres",
+      "part": "Part 2 Duties in relation to management of particular hazards",
+      "file": "section-21.md"
+    },
+    {
+      "label": "22",
+      "ref": "r 22",
+      "heading": "Scaffolding",
+      "part": "Part 2 Duties in relation to management of particular hazards",
+      "file": "section-22.md"
+    },
+    {
+      "label": "23",
+      "ref": "r 23",
+      "heading": "Application of regulations 24 and 25",
+      "part": "Part 2 Duties in relation to management of particular hazards",
+      "file": "section-23.md"
+    },
+    {
+      "label": "24",
+      "ref": "r 24",
+      "heading": "Excavations with face more than 1.5 metres high",
+      "part": "Part 2 Duties in relation to management of particular hazards",
+      "file": "section-24.md"
+    },
+    {
+      "label": "25",
+      "ref": "r 25",
+      "heading": "Excavations of hazardous depth",
+      "part": "Part 2 Duties in relation to management of particular hazards",
+      "file": "section-25.md"
+    },
+    {
+      "label": "26",
+      "ref": "r 26",
+      "heading": "Notification",
+      "part": "Part 2 Duties in relation to management of particular hazards",
+      "file": "section-26.md"
+    },
+    {
+      "label": "27",
+      "ref": "r 27",
+      "heading": "Certificates of competence",
+      "part": "Part 3 Certificates of competence",
+      "file": "section-27.md"
+    },
+    {
+      "label": "28",
+      "ref": "r 28",
+      "heading": "WorkSafe may recognise organisations",
+      "part": "Part 3 Certificates of competence",
+      "file": "section-28.md"
+    },
+    {
+      "label": "29",
+      "ref": "r 29",
+      "heading": "Application for certificate of competence to be made to chief executive or WorkSafe",
+      "part": "Part 3 Certificates of competence",
+      "file": "section-29.md"
+    },
+    {
+      "label": "30",
+      "ref": "r 30",
+      "heading": "Application to contain evidence",
+      "part": "Part 3 Certificates of competence",
+      "file": "section-30.md"
+    },
+    {
+      "label": "31",
+      "ref": "r 31",
+      "heading": "Requirements of applicants",
+      "part": "Part 3 Certificates of competence",
+      "file": "section-31.md"
+    },
+    {
+      "label": "32",
+      "ref": "r 32",
+      "heading": "Requirements of diver",
+      "part": "Part 3 Certificates of competence",
+      "file": "section-32.md"
+    },
+    {
+      "label": "33",
+      "ref": "r 33",
+      "heading": "Requirements of construction blaster",
+      "part": "Part 3 Certificates of competence",
+      "file": "section-33.md"
+    },
+    {
+      "label": "34",
+      "ref": "r 34",
+      "heading": "Requirements of powder-actuated tool operator",
+      "part": "Part 3 Certificates of competence",
+      "file": "section-34.md"
+    },
+    {
+      "label": "35",
+      "ref": "r 35",
+      "heading": "Requirements of scaffolder",
+      "part": "Part 3 Certificates of competence",
+      "file": "section-35.md"
+    },
+    {
+      "label": "36",
+      "ref": "r 36",
+      "heading": "Investigations by chief executive or WorkSafe",
+      "part": "Part 3 Certificates of competence",
+      "file": "section-36.md"
+    },
+    {
+      "label": "37",
+      "ref": "r 37",
+      "heading": "Use of information",
+      "part": "Part 3 Certificates of competence",
+      "file": "section-37.md"
+    },
+    {
+      "label": "38",
+      "ref": "r 38",
+      "heading": "Chief executive or WorkSafe to issue certificate of competence",
+      "part": "Part 3 Certificates of competence",
+      "file": "section-38.md"
+    },
+    {
+      "label": "39",
+      "ref": "r 39",
+      "heading": "WorkSafe to determine duration",
+      "part": "Part 3 Certificates of competence",
+      "file": "section-39.md"
+    },
+    {
+      "label": "40",
+      "ref": "r 40",
+      "heading": "Renewal of certificate of competence",
+      "part": "Part 3 Certificates of competence",
+      "file": "section-40.md"
+    },
+    {
+      "label": "41",
+      "ref": "r 41",
+      "heading": "Cancellation or suspension of certificate of competence",
+      "part": "Part 3 Certificates of competence",
+      "file": "section-41.md"
+    },
+    {
+      "label": "42",
+      "ref": "r 42",
+      "heading": "Replacement of certificate of competence",
+      "part": "Part 3 Certificates of competence",
+      "file": "section-42.md"
+    },
+    {
+      "label": "43",
+      "ref": "r 43",
+      "heading": "Register",
+      "part": "Part 3 Certificates of competence",
+      "file": "section-43.md"
+    },
+    {
+      "label": "44",
+      "ref": "r 44",
+      "heading": "Appeal to District Court",
+      "part": "Part 3 Certificates of competence",
+      "file": "section-44.md"
+    },
+    {
+      "label": "45",
+      "ref": "r 45",
+      "heading": "Fees inclusive of goods and services tax",
+      "part": "Part 3 Certificates of competence",
+      "file": "section-45.md"
+    },
+    {
+      "label": "46",
+      "ref": "r 46",
+      "heading": "Transitional provisions relating to certificates of competence",
+      "part": "Part 3 Certificates of competence",
+      "file": "section-46.md"
+    },
+    {
+      "label": "47",
+      "ref": "r 47",
+      "heading": "Application of regulations 48 and 49",
+      "part": "Part 4 Duties in relation to certificates of competence",
+      "file": "section-47.md"
+    },
+    {
+      "label": "48",
+      "ref": "r 48",
+      "heading": "Diver",
+      "part": "Part 4 Duties in relation to certificates of competence",
+      "file": "section-48.md"
+    },
+    {
+      "label": "49",
+      "ref": "r 49",
+      "heading": "Duty in respect of medical fitness of diver",
+      "part": "Part 4 Duties in relation to certificates of competence",
+      "file": "section-49.md"
+    },
+    {
+      "label": "50",
+      "ref": "r 50",
+      "heading": "Application of regulations 52 and 53",
+      "part": "Part 4 Duties in relation to certificates of competence",
+      "file": "section-50.md"
+    },
+    {
+      "label": "51",
+      "ref": "r 51",
+      "heading": "Construction blaster",
+      "part": "Part 4 Duties in relation to certificates of competence",
+      "file": "section-51.md"
+    },
+    {
+      "label": "52",
+      "ref": "r 52",
+      "heading": "Powder-actuated tool operator",
+      "part": "Part 4 Duties in relation to certificates of competence",
+      "file": "section-52.md"
+    },
+    {
+      "label": "53",
+      "ref": "r 53",
+      "heading": "Scaffolder",
+      "part": "Part 4 Duties in relation to certificates of competence",
+      "file": "section-53.md"
+    },
+    {
+      "label": "54",
+      "ref": "r 54",
+      "heading": "Employment of young persons",
+      "part": "Part 5 Duties in relation to young persons",
+      "file": "section-54.md"
+    },
+    {
+      "label": "55",
+      "ref": "r 55",
+      "heading": "Injurious tasks",
+      "part": "Part 5 Duties in relation to young persons",
+      "file": "section-55.md"
+    },
+    {
+      "label": "56",
+      "ref": "r 56",
+      "heading": "Machinery",
+      "part": "Part 5 Duties in relation to young persons",
+      "file": "section-56.md"
+    },
+    {
+      "label": "57",
+      "ref": "r 57",
+      "heading": "Tractors and self-propelled mobile mechanical plant",
+      "part": "Part 5 Duties in relation to young persons",
+      "file": "section-57.md"
+    },
+    {
+      "label": "58",
+      "ref": "r 58",
+      "heading": "Night employment",
+      "part": "Part 5 Duties in relation to young persons",
+      "file": "section-58.md"
+    },
+    {
+      "label": "58A",
+      "ref": "r 58A",
+      "heading": "Application of regulations 58B to 58F",
+      "part": "Part 5 Duties in relation to young persons",
+      "file": "section-58a.md"
+    },
+    {
+      "label": "58B",
+      "ref": "r 58B",
+      "heading": "Engaging young persons as contractors",
+      "part": "Part 5 Duties in relation to young persons",
+      "file": "section-58b.md"
+    },
+    {
+      "label": "58C",
+      "ref": "r 58C",
+      "heading": "Injurious tasks",
+      "part": "Part 5 Duties in relation to young persons",
+      "file": "section-58c.md"
+    },
+    {
+      "label": "58D",
+      "ref": "r 58D",
+      "heading": "Machinery",
+      "part": "Part 5 Duties in relation to young persons",
+      "file": "section-58d.md"
+    },
+    {
+      "label": "58E",
+      "ref": "r 58E",
+      "heading": "Tractors and self-propelled mobile mechanical plant",
+      "part": "Part 5 Duties in relation to young persons",
+      "file": "section-58e.md"
+    },
+    {
+      "label": "58F",
+      "ref": "r 58F",
+      "heading": "Night work",
+      "part": "Part 5 Duties in relation to young persons",
+      "file": "section-58f.md"
+    },
+    {
+      "label": "59",
+      "ref": "r 59",
+      "heading": "Presence of young persons",
+      "part": "Part 5 Duties in relation to young persons",
+      "file": "section-59.md"
+    },
+    {
+      "label": "60",
+      "ref": "r 60",
+      "heading": "Tractors and self-propelled mobile mechanical plant",
+      "part": "Part 5 Duties in relation to young persons",
+      "file": "section-60.md"
+    },
+    {
+      "label": "61",
+      "ref": "r 61",
+      "heading": "Exception for tractors",
+      "part": "Part 5 Duties in relation to young persons",
+      "file": "section-61.md"
+    },
+    {
+      "label": "62",
+      "ref": "r 62",
+      "heading": "Application of this Part",
+      "part": "Part 6 Duties in relation to agricultural employees' accommodation",
+      "file": "section-62.md"
+    },
+    {
+      "label": "63",
+      "ref": "r 63",
+      "heading": "Accommodation and general facilities for agricultural employees",
+      "part": "Part 6 Duties in relation to agricultural employees' accommodation",
+      "file": "section-63.md"
+    },
+    {
+      "label": "64",
+      "ref": "r 64",
+      "heading": "Cooking facilities or meals for agricultural employees",
+      "part": "Part 6 Duties in relation to agricultural employees' accommodation",
+      "file": "section-64.md"
+    },
+    {
+      "label": "65",
+      "ref": "r 65",
+      "heading": "Sufficient compliance with certain duties in this Part",
+      "part": "Part 7 Duties of designers, manufacturers, and suppliers",
+      "file": "section-65.md"
+    },
+    {
+      "label": "66",
+      "ref": "r 66",
+      "heading": "Duties of designers of plant",
+      "part": "Part 7 Duties of designers, manufacturers, and suppliers",
+      "file": "section-66.md"
+    },
+    {
+      "label": "67",
+      "ref": "r 67",
+      "heading": "Duties of manufacturers and suppliers of plant",
+      "part": "Part 7 Duties of designers, manufacturers, and suppliers",
+      "file": "section-67.md"
+    },
+    {
+      "label": "68",
+      "ref": "r 68",
+      "heading": "Duties of designers of protective clothing and protective equipment",
+      "part": "Part 7 Duties of designers, manufacturers, and suppliers",
+      "file": "section-68.md"
+    },
+    {
+      "label": "69",
+      "ref": "r 69",
+      "heading": "Duties of manufacturers and suppliers of protective clothing and protective equipment",
+      "part": "Part 7 Duties of designers, manufacturers, and suppliers",
+      "file": "section-69.md"
+    },
+    {
+      "label": "70",
+      "ref": "r 70",
+      "heading": "Offences",
+      "part": "Part 8 Offences",
+      "file": "section-70.md"
+    },
+    {
+      "label": "Schedule 1",
+      "ref": "Schedule 1",
+      "heading": "Protective devices or apparatus for woodworking or abrasive grinding machinery",
+      "part": "",
+      "file": "schedule-1.md"
+    },
+    {
+      "label": "Schedule 2",
+      "ref": "Schedule 2",
+      "heading": "Fees for issue, renewal, and replacement of certificates of competence",
+      "part": "",
+      "file": "schedule-2.md"
+    }
+  ]
+}

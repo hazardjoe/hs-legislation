@@ -1,0 +1,4848 @@
+{
+  "work_id": "secondary-legislation_pco-drafted_2017_131",
+  "title": "Health and Safety at Work (Hazardous Substances) Regulations 2017",
+  "version_id": "secondary-legislation_pco-drafted_2017_131_en_2026-09-23",
+  "as_at": "2026-09-23",
+  "status": "In force",
+  "source_xml": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2017/131/en/latest.xml",
+  "fetched_at": "2026-12-11",
+  "sections": [
+    {
+      "label": "1",
+      "ref": "r 1",
+      "heading": "Title",
+      "part": "",
+      "file": "section-1.md"
+    },
+    {
+      "label": "2",
+      "ref": "r 2",
+      "heading": "Commencement",
+      "part": "",
+      "file": "section-2.md"
+    },
+    {
+      "label": "3",
+      "ref": "r 3",
+      "heading": "Interpretation",
+      "part": "",
+      "file": "section-3.md"
+    },
+    {
+      "label": "4",
+      "ref": "r 4",
+      "heading": "Meaning of hazardous substance",
+      "part": "",
+      "file": "section-4.md"
+    },
+    {
+      "label": "5",
+      "ref": "r 5",
+      "heading": "Transitional, savings, and related provisions",
+      "part": "",
+      "file": "section-5.md"
+    },
+    {
+      "label": "6",
+      "ref": "r 6",
+      "heading": "References to class, hazard classifications, etc",
+      "part": "",
+      "file": "section-6.md"
+    },
+    {
+      "label": "7",
+      "ref": "r 7",
+      "heading": "References to standards",
+      "part": "",
+      "file": "section-7.md"
+    },
+    {
+      "label": "8",
+      "ref": "r 8",
+      "heading": "References to distances",
+      "part": "",
+      "file": "section-8.md"
+    },
+    {
+      "label": "9",
+      "ref": "r 9",
+      "heading": "Separation distances not to extend beyond boundary unless agreed",
+      "part": "",
+      "file": "section-9.md"
+    },
+    {
+      "label": "10",
+      "ref": "r 10",
+      "heading": "References to quantities",
+      "part": "",
+      "file": "section-10.md"
+    },
+    {
+      "label": "11",
+      "ref": "r 11",
+      "heading": "Safe work instruments that impose or modify requirements",
+      "part": "",
+      "file": "section-11.md"
+    },
+    {
+      "label": "12",
+      "ref": "r 12",
+      "heading": "Safe work instruments that prescribe exposure standards",
+      "part": "",
+      "file": "section-12.md"
+    },
+    {
+      "label": "1.1",
+      "ref": "r 1.1",
+      "heading": "Application to Defence Force",
+      "part": "Part 1 Application",
+      "file": "section-1-1.md"
+    },
+    {
+      "label": "1.2",
+      "ref": "r 1.2",
+      "heading": "Management of hazardous substances controlled by Defence Force",
+      "part": "Part 1 Application",
+      "file": "section-1-2.md"
+    },
+    {
+      "label": "1.3",
+      "ref": "r 1.3",
+      "heading": "Further obligations of Chief of Defence Force",
+      "part": "Part 1 Application",
+      "file": "section-1-3.md"
+    },
+    {
+      "label": "1.4",
+      "ref": "r 1.4",
+      "heading": "Hazardous waste",
+      "part": "Part 1 Application",
+      "file": "section-1-4.md"
+    },
+    {
+      "label": "1.5",
+      "ref": "r 1.5",
+      "heading": "Hazardous substances used for motive power or control of vehicle, ship, or aircraft",
+      "part": "Part 1 Application",
+      "file": "section-1-5.md"
+    },
+    {
+      "label": "1.6",
+      "ref": "r 1.6",
+      "heading": "Transport by land, sea, or air",
+      "part": "Part 1 Application",
+      "file": "section-1-6.md"
+    },
+    {
+      "label": "1.7",
+      "ref": "r 1.7",
+      "heading": "Offshore petroleum installations",
+      "part": "Part 1 Application",
+      "file": "section-1-7.md"
+    },
+    {
+      "label": "1.8",
+      "ref": "r 1.8",
+      "heading": "Fuel gas",
+      "part": "Part 1 Application",
+      "file": "section-1-8.md"
+    },
+    {
+      "label": "1.9",
+      "ref": "r 1.9",
+      "heading": "Ethanol dilutions",
+      "part": "Part 1 Application",
+      "file": "section-1-9.md"
+    },
+    {
+      "label": "1.10",
+      "ref": "r 1.10",
+      "heading": "Transhipment of class 1 substances through New Zealand",
+      "part": "Part 1 Application",
+      "file": "section-1-10.md"
+    },
+    {
+      "label": "1.11",
+      "ref": "r 1.11",
+      "heading": "Laboratories and laboratory storerooms",
+      "part": "Part 1 Application",
+      "file": "section-1-11.md"
+    },
+    {
+      "label": "1.12",
+      "ref": "r 1.12",
+      "heading": "Gas under pressure",
+      "part": "Part 1 Application",
+      "file": "section-1-12.md"
+    },
+    {
+      "label": "1.13",
+      "ref": "r 1.13",
+      "heading": "Refrigeration systems containing flammable gas refrigerants",
+      "part": "Part 1 Application",
+      "file": "section-1-13.md"
+    },
+    {
+      "label": "2.1",
+      "ref": "r 2.1",
+      "heading": "Workplace labelling of hazardous substance containers",
+      "part": "Part 2 Labelling, signage, safety data sheets, and packaging",
+      "file": "section-2-1.md"
+    },
+    {
+      "label": "2.2",
+      "ref": "r 2.2",
+      "heading": "Labelling of other containers containing hazardous substances",
+      "part": "Part 2 Labelling, signage, safety data sheets, and packaging",
+      "file": "section-2-2.md"
+    },
+    {
+      "label": "2.3",
+      "ref": "r 2.3",
+      "heading": "Labelling of containers for hazardous waste located in workplace",
+      "part": "Part 2 Labelling, signage, safety data sheets, and packaging",
+      "file": "section-2-3.md"
+    },
+    {
+      "label": "2.4",
+      "ref": "r 2.4",
+      "heading": "Alternative labelling for stationary tanks, process containers, and transportable containers",
+      "part": "Part 2 Labelling, signage, safety data sheets, and packaging",
+      "file": "section-2-4.md"
+    },
+    {
+      "label": "2.5",
+      "ref": "r 2.5",
+      "heading": "Duty of PCBU to display signage: general duty",
+      "part": "Part 2 Labelling, signage, safety data sheets, and packaging",
+      "file": "section-2-5.md"
+    },
+    {
+      "label": "2.6",
+      "ref": "r 2.6",
+      "heading": "Signage requirements for general duty",
+      "part": "Part 2 Labelling, signage, safety data sheets, and packaging",
+      "file": "section-2-6.md"
+    },
+    {
+      "label": "2.7",
+      "ref": "r 2.7",
+      "heading": "Signage requirements for transit depots",
+      "part": "Part 2 Labelling, signage, safety data sheets, and packaging",
+      "file": "section-2-7.md"
+    },
+    {
+      "label": "2.8",
+      "ref": "r 2.8",
+      "heading": "Additional signage requirements for fireworks and safety ammunition",
+      "part": "Part 2 Labelling, signage, safety data sheets, and packaging",
+      "file": "section-2-8.md"
+    },
+    {
+      "label": "2.9",
+      "ref": "r 2.9",
+      "heading": "Signage at workplace where milking animals are milked",
+      "part": "Part 2 Labelling, signage, safety data sheets, and packaging",
+      "file": "section-2-9.md"
+    },
+    {
+      "label": "2.10",
+      "ref": "r 2.10",
+      "heading": "Duty of PCBU to maintain signage",
+      "part": "Part 2 Labelling, signage, safety data sheets, and packaging",
+      "file": "section-2-10.md"
+    },
+    {
+      "label": "2.11",
+      "ref": "r 2.11",
+      "heading": "Duty of PCBU to obtain and provide access to safety data sheets",
+      "part": "Part 2 Labelling, signage, safety data sheets, and packaging",
+      "file": "section-2-11.md"
+    },
+    {
+      "label": "2.12",
+      "ref": "r 2.12",
+      "heading": "Duty of PCBU relating to packaging of decanted or transferred substances",
+      "part": "Part 2 Labelling, signage, safety data sheets, and packaging",
+      "file": "section-2-12.md"
+    },
+    {
+      "label": "2.13",
+      "ref": "r 2.13",
+      "heading": "Packaging of other containers containing hazardous substances",
+      "part": "Part 2 Labelling, signage, safety data sheets, and packaging",
+      "file": "section-2-13.md"
+    },
+    {
+      "label": "2.14",
+      "ref": "r 2.14",
+      "heading": "Duty of PCBU in relation to certain portable containers",
+      "part": "Part 2 Labelling, signage, safety data sheets, and packaging",
+      "file": "section-2-14.md"
+    },
+    {
+      "label": "3.1",
+      "ref": "r 3.1",
+      "heading": "Duty of PCBU to keep hazardous substances inventory",
+      "part": "Part 3 General duties relating to risk management",
+      "file": "section-3-1.md"
+    },
+    {
+      "label": "3.2",
+      "ref": "r 3.2",
+      "heading": "Managing risks associated with hazardous substances",
+      "part": "Part 3 General duties relating to risk management",
+      "file": "section-3-2.md"
+    },
+    {
+      "label": "3.3",
+      "ref": "r 3.3",
+      "heading": "Duty of PCBU to review control measures",
+      "part": "Part 3 General duties relating to risk management",
+      "file": "section-3-3.md"
+    },
+    {
+      "label": "4.1",
+      "ref": "r 4.1",
+      "heading": "Certification required for certain work",
+      "part": "Part 4 Certified handlers and supervision and training of workers",
+      "file": "section-4-1.md"
+    },
+    {
+      "label": "4.2",
+      "ref": "r 4.2",
+      "heading": "Issue of compliance certificates for certified handlers",
+      "part": "Part 4 Certified handlers and supervision and training of workers",
+      "file": "section-4-2.md"
+    },
+    {
+      "label": "4.3",
+      "ref": "r 4.3",
+      "heading": "Competency requirements for certified handlers",
+      "part": "Part 4 Certified handlers and supervision and training of workers",
+      "file": "section-4-3.md"
+    },
+    {
+      "label": "4.4",
+      "ref": "r 4.4",
+      "heading": "Workers who do not require certificate",
+      "part": "Part 4 Certified handlers and supervision and training of workers",
+      "file": "section-4-4.md"
+    },
+    {
+      "label": "4.5",
+      "ref": "r 4.5",
+      "heading": "Duty of PCBU to provide information, training, and instruction",
+      "part": "Part 4 Certified handlers and supervision and training of workers",
+      "file": "section-4-5.md"
+    },
+    {
+      "label": "4.6",
+      "ref": "r 4.6",
+      "heading": "Duty of PCBU to provide supervision",
+      "part": "Part 4 Certified handlers and supervision and training of workers",
+      "file": "section-4-6.md"
+    },
+    {
+      "label": "5.1",
+      "ref": "r 5.1",
+      "heading": "Exemption for certain refrigerants",
+      "part": "Part 5 Emergency management",
+      "file": "section-5-1.md"
+    },
+    {
+      "label": "5.2",
+      "ref": "r 5.2",
+      "heading": "Application of this subpart",
+      "part": "Part 5 Emergency management > Subpart 1 Fire extinguishers",
+      "file": "section-5-2.md"
+    },
+    {
+      "label": "5.3",
+      "ref": "r 5.3",
+      "heading": "Duty of PCBU to provide fire extinguishers",
+      "part": "Part 5 Emergency management > Subpart 1 Fire extinguishers",
+      "file": "section-5-3.md"
+    },
+    {
+      "label": "5.4",
+      "ref": "r 5.4",
+      "heading": "Location of fire extinguishers",
+      "part": "Part 5 Emergency management > Subpart 1 Fire extinguishers",
+      "file": "section-5-4.md"
+    },
+    {
+      "label": "5.5",
+      "ref": "r 5.5",
+      "heading": "Capability of fire extinguishers",
+      "part": "Part 5 Emergency management > Subpart 1 Fire extinguishers",
+      "file": "section-5-5.md"
+    },
+    {
+      "label": "5.6",
+      "ref": "r 5.6",
+      "heading": "Application of this subpart",
+      "part": "Part 5 Emergency management > Subpart 2 Emergency response plans",
+      "file": "section-5-6.md"
+    },
+    {
+      "label": "5.7",
+      "ref": "r 5.7",
+      "heading": "Duty to prepare emergency response plan",
+      "part": "Part 5 Emergency management > Subpart 2 Emergency response plans",
+      "file": "section-5-7.md"
+    },
+    {
+      "label": "5.8",
+      "ref": "r 5.8",
+      "heading": "Duty to implement emergency response plan",
+      "part": "Part 5 Emergency management > Subpart 2 Emergency response plans",
+      "file": "section-5-8.md"
+    },
+    {
+      "label": "5.9",
+      "ref": "r 5.9",
+      "heading": "Availability of equipment, facilities, and people",
+      "part": "Part 5 Emergency management > Subpart 2 Emergency response plans",
+      "file": "section-5-9.md"
+    },
+    {
+      "label": "5.10",
+      "ref": "r 5.10",
+      "heading": "Availability of emergency response plans",
+      "part": "Part 5 Emergency management > Subpart 2 Emergency response plans",
+      "file": "section-5-10.md"
+    },
+    {
+      "label": "5.11",
+      "ref": "r 5.11",
+      "heading": "Fire and Emergency New Zealand may review emergency response plan",
+      "part": "Part 5 Emergency management > Subpart 2 Emergency response plans",
+      "file": "section-5-11.md"
+    },
+    {
+      "label": "5.12",
+      "ref": "r 5.12",
+      "heading": "Test and revision of emergency response plan",
+      "part": "Part 5 Emergency management > Subpart 2 Emergency response plans",
+      "file": "section-5-12.md"
+    },
+    {
+      "label": "5.13",
+      "ref": "r 5.13",
+      "heading": "Plan may be part of other management documentation",
+      "part": "Part 5 Emergency management > Subpart 2 Emergency response plans",
+      "file": "section-5-13.md"
+    },
+    {
+      "label": "6.1",
+      "ref": "r 6.1",
+      "heading": "Interpretation",
+      "part": "Part 6 Compliance certification",
+      "file": "section-6-1.md"
+    },
+    {
+      "label": "6.2",
+      "ref": "r 6.2",
+      "heading": "Compliance certifiers must be authorised",
+      "part": "Part 6 Compliance certification > Subpart 1 Authorisation of compliance certifiers",
+      "file": "section-6-2.md"
+    },
+    {
+      "label": "6.3",
+      "ref": "r 6.3",
+      "heading": "Who may apply for authorisation",
+      "part": "Part 6 Compliance certification > Subpart 1 Authorisation of compliance certifiers",
+      "file": "section-6-3.md"
+    },
+    {
+      "label": "6.4",
+      "ref": "r 6.4",
+      "heading": "Applicant and compliance certifier that is not individual",
+      "part": "Part 6 Compliance certification > Subpart 1 Authorisation of compliance certifiers",
+      "file": "section-6-4.md"
+    },
+    {
+      "label": "6.5",
+      "ref": "r 6.5",
+      "heading": "Applications for authorisation",
+      "part": "Part 6 Compliance certification > Subpart 1 Authorisation of compliance certifiers",
+      "file": "section-6-5.md"
+    },
+    {
+      "label": "6.6",
+      "ref": "r 6.6",
+      "heading": "Qualifications for authorisation",
+      "part": "Part 6 Compliance certification > Subpart 1 Authorisation of compliance certifiers",
+      "file": "section-6-6.md"
+    },
+    {
+      "label": "6.7",
+      "ref": "r 6.7",
+      "heading": "Criteria for fit and proper person",
+      "part": "Part 6 Compliance certification > Subpart 1 Authorisation of compliance certifiers",
+      "file": "section-6-7.md"
+    },
+    {
+      "label": "6.8",
+      "ref": "r 6.8",
+      "heading": "Grant of authorisation",
+      "part": "Part 6 Compliance certification > Subpart 1 Authorisation of compliance certifiers",
+      "file": "section-6-8.md"
+    },
+    {
+      "label": "6.9",
+      "ref": "r 6.9",
+      "heading": "Term of authorisation",
+      "part": "Part 6 Compliance certification > Subpart 1 Authorisation of compliance certifiers",
+      "file": "section-6-9.md"
+    },
+    {
+      "label": "6.10",
+      "ref": "r 6.10",
+      "heading": "WorkSafe must register authorisations",
+      "part": "Part 6 Compliance certification > Subpart 1 Authorisation of compliance certifiers",
+      "file": "section-6-10.md"
+    },
+    {
+      "label": "6.11",
+      "ref": "r 6.11",
+      "heading": "Compliance certifier must notify WorkSafe of changes",
+      "part": "Part 6 Compliance certification > Subpart 1 Authorisation of compliance certifiers",
+      "file": "section-6-11.md"
+    },
+    {
+      "label": "6.12",
+      "ref": "r 6.12",
+      "heading": "Register of compliance certifiers",
+      "part": "Part 6 Compliance certification > Subpart 1 Authorisation of compliance certifiers",
+      "file": "section-6-12.md"
+    },
+    {
+      "label": "6.13",
+      "ref": "r 6.13",
+      "heading": "Compliance certifier may apply for variation of authorisation",
+      "part": "Part 6 Compliance certification > Subpart 1 Authorisation of compliance certifiers",
+      "file": "section-6-13.md"
+    },
+    {
+      "label": "6.14",
+      "ref": "r 6.14",
+      "heading": "Renewal of authorisation",
+      "part": "Part 6 Compliance certification > Subpart 1 Authorisation of compliance certifiers",
+      "file": "section-6-14.md"
+    },
+    {
+      "label": "6.15",
+      "ref": "r 6.15",
+      "heading": "WorkSafe may investigate complaints and concerns",
+      "part": "Part 6 Compliance certification > Subpart 1 Authorisation of compliance certifiers",
+      "file": "section-6-15.md"
+    },
+    {
+      "label": "6.16",
+      "ref": "r 6.16",
+      "heading": "Suspension during investigation",
+      "part": "Part 6 Compliance certification > Subpart 1 Authorisation of compliance certifiers",
+      "file": "section-6-16.md"
+    },
+    {
+      "label": "6.17",
+      "ref": "r 6.17",
+      "heading": "Time frame for completing investigation",
+      "part": "Part 6 Compliance certification > Subpart 1 Authorisation of compliance certifiers",
+      "file": "section-6-17.md"
+    },
+    {
+      "label": "6.18",
+      "ref": "r 6.18",
+      "heading": "Investigation process",
+      "part": "Part 6 Compliance certification > Subpart 1 Authorisation of compliance certifiers",
+      "file": "section-6-18.md"
+    },
+    {
+      "label": "6.19",
+      "ref": "r 6.19",
+      "heading": "Compliance certifier to be informed of draft investigation report",
+      "part": "Part 6 Compliance certification > Subpart 1 Authorisation of compliance certifiers",
+      "file": "section-6-19.md"
+    },
+    {
+      "label": "6.20",
+      "ref": "r 6.20",
+      "heading": "WorkSafe may vary, suspend, or cancel authorisation following investigation",
+      "part": "Part 6 Compliance certification > Subpart 1 Authorisation of compliance certifiers",
+      "file": "section-6-20.md"
+    },
+    {
+      "label": "6.21",
+      "ref": "r 6.21",
+      "heading": "WorkSafe may employ or engage compliance certifiers",
+      "part": "Part 6 Compliance certification > Subpart 1 Authorisation of compliance certifiers",
+      "file": "section-6-21.md"
+    },
+    {
+      "label": "6.22",
+      "ref": "r 6.22",
+      "heading": "Duties of compliance certifier",
+      "part": "Part 6 Compliance certification > Subpart 2 Issue of compliance certificates",
+      "file": "section-6-22.md"
+    },
+    {
+      "label": "6.23",
+      "ref": "r 6.23",
+      "heading": "Compliance certifier may issue compliance certificate",
+      "part": "Part 6 Compliance certification > Subpart 2 Issue of compliance certificates",
+      "file": "section-6-23.md"
+    },
+    {
+      "label": "6.24",
+      "ref": "r 6.24",
+      "heading": "Conditional compliance certificate for hazardous substance locations",
+      "part": "Part 6 Compliance certification > Subpart 2 Issue of compliance certificates",
+      "file": "section-6-24.md"
+    },
+    {
+      "label": "6.25",
+      "ref": "r 6.25",
+      "heading": "Commencement of compliance certificate",
+      "part": "Part 6 Compliance certification > Subpart 2 Issue of compliance certificates",
+      "file": "section-6-25.md"
+    },
+    {
+      "label": "6.26",
+      "ref": "r 6.26",
+      "heading": "Register of compliance certificates",
+      "part": "Part 6 Compliance certification > Subpart 2 Issue of compliance certificates",
+      "file": "section-6-26.md"
+    },
+    {
+      "label": "6.27",
+      "ref": "r 6.27",
+      "heading": "PCBU must give HSR details of relevant compliance certificates",
+      "part": "Part 6 Compliance certification > Subpart 2 Issue of compliance certificates",
+      "file": "section-6-27.md"
+    },
+    {
+      "label": "6.28",
+      "ref": "r 6.28",
+      "heading": "Compliance certifier may vary compliance certificate",
+      "part": "Part 6 Compliance certification > Subpart 2 Issue of compliance certificates",
+      "file": "section-6-28.md"
+    },
+    {
+      "label": "6.29",
+      "ref": "r 6.29",
+      "heading": "WorkSafe may investigate complaints and concerns",
+      "part": "Part 6 Compliance certification > Subpart 2 Issue of compliance certificates",
+      "file": "section-6-29.md"
+    },
+    {
+      "label": "6.30",
+      "ref": "r 6.30",
+      "heading": "Suspension of certificate during investigation",
+      "part": "Part 6 Compliance certification > Subpart 2 Issue of compliance certificates",
+      "file": "section-6-30.md"
+    },
+    {
+      "label": "6.31",
+      "ref": "r 6.31",
+      "heading": "Investigation process",
+      "part": "Part 6 Compliance certification > Subpart 2 Issue of compliance certificates",
+      "file": "section-6-31.md"
+    },
+    {
+      "label": "6.32",
+      "ref": "r 6.32",
+      "heading": "Certificate holder to be informed of draft investigation report",
+      "part": "Part 6 Compliance certification > Subpart 2 Issue of compliance certificates",
+      "file": "section-6-32.md"
+    },
+    {
+      "label": "6.33",
+      "ref": "r 6.33",
+      "heading": "WorkSafe may cancel compliance certificate after investigation",
+      "part": "Part 6 Compliance certification > Subpart 2 Issue of compliance certificates",
+      "file": "section-6-33.md"
+    },
+    {
+      "label": "6.34",
+      "ref": "r 6.34",
+      "heading": "Prescribed requirements for exemption from requirement to obtain compliance certificate",
+      "part": "Part 6 Compliance certification > Subpart 2 Issue of compliance certificates",
+      "file": "section-6-34.md"
+    },
+    {
+      "label": "6.35",
+      "ref": "r 6.35",
+      "heading": "Right to appeal against certain decisions",
+      "part": "Part 6 Compliance certification > Subpart 2 Issue of compliance certificates",
+      "file": "section-6-35.md"
+    },
+    {
+      "label": "6.36",
+      "ref": "r 6.36",
+      "heading": "Purpose of this subpart",
+      "part": "Part 6 Compliance certification > Subpart 3 Audit of compliance certifiers and performance standards",
+      "file": "section-6-36.md"
+    },
+    {
+      "label": "6.37",
+      "ref": "r 6.37",
+      "heading": "Requirement for compliance certifiers to be audited",
+      "part": "Part 6 Compliance certification > Subpart 3 Audit of compliance certifiers and performance standards",
+      "file": "section-6-37.md"
+    },
+    {
+      "label": "6.38",
+      "ref": "r 6.38",
+      "heading": "WorkSafe may engage auditors",
+      "part": "Part 6 Compliance certification > Subpart 3 Audit of compliance certifiers and performance standards",
+      "file": "section-6-38.md"
+    },
+    {
+      "label": "6.39",
+      "ref": "r 6.39",
+      "heading": "Audit report",
+      "part": "Part 6 Compliance certification > Subpart 3 Audit of compliance certifiers and performance standards",
+      "file": "section-6-39.md"
+    },
+    {
+      "label": "6.40",
+      "ref": "r 6.40",
+      "heading": "Power of auditor to require production of documents",
+      "part": "Part 6 Compliance certification > Subpart 3 Audit of compliance certifiers and performance standards",
+      "file": "section-6-40.md"
+    },
+    {
+      "label": "6.41",
+      "ref": "r 6.41",
+      "heading": "Cost of audit",
+      "part": "Part 6 Compliance certification > Subpart 3 Audit of compliance certifiers and performance standards",
+      "file": "section-6-41.md"
+    },
+    {
+      "label": "6.42",
+      "ref": "r 6.42",
+      "heading": "Duty of compliance certifiers to comply with performance standards",
+      "part": "Part 6 Compliance certification > Subpart 3 Audit of compliance certifiers and performance standards",
+      "file": "section-6-42.md"
+    },
+    {
+      "label": "6.43",
+      "ref": "r 6.43",
+      "heading": "WorkSafe may issue, amend, or revoke performance standard",
+      "part": "Part 6 Compliance certification > Subpart 3 Audit of compliance certifiers and performance standards",
+      "file": "section-6-43.md"
+    },
+    {
+      "label": "6.44",
+      "ref": "r 6.44",
+      "heading": "Process to be adopted before performance standard is issued or amended",
+      "part": "Part 6 Compliance certification > Subpart 3 Audit of compliance certifiers and performance standards",
+      "file": "section-6-44.md"
+    },
+    {
+      "label": "6.45",
+      "ref": "r 6.45",
+      "heading": "Publication of performance standards",
+      "part": "Part 6 Compliance certification > Subpart 3 Audit of compliance certifiers and performance standards",
+      "file": "section-6-45.md"
+    },
+    {
+      "label": "7.1",
+      "ref": "r 7.1",
+      "heading": "Application for controlled substance licence",
+      "part": "Part 7 Controlled substance licences",
+      "file": "section-7-1.md"
+    },
+    {
+      "label": "7.2",
+      "ref": "r 7.2",
+      "heading": "Criteria for fit and proper person",
+      "part": "Part 7 Controlled substance licences",
+      "file": "section-7-2.md"
+    },
+    {
+      "label": "7.3",
+      "ref": "r 7.3",
+      "heading": "Expiry of controlled substance licence",
+      "part": "Part 7 Controlled substance licences",
+      "file": "section-7-3.md"
+    },
+    {
+      "label": "7.4",
+      "ref": "r 7.4",
+      "heading": "Suspension of compliance certificate under Part 6",
+      "part": "Part 7 Controlled substance licences",
+      "file": "section-7-4.md"
+    },
+    {
+      "label": "7.5",
+      "ref": "r 7.5",
+      "heading": "Suspension of controlled substance licence",
+      "part": "Part 7 Controlled substance licences",
+      "file": "section-7-5.md"
+    },
+    {
+      "label": "7.6",
+      "ref": "r 7.6",
+      "heading": "Investigation process",
+      "part": "Part 7 Controlled substance licences",
+      "file": "section-7-6.md"
+    },
+    {
+      "label": "7.7",
+      "ref": "r 7.7",
+      "heading": "Licence holder to be informed of draft investigation report",
+      "part": "Part 7 Controlled substance licences",
+      "file": "section-7-7.md"
+    },
+    {
+      "label": "7.8",
+      "ref": "r 7.8",
+      "heading": "Cancellation of controlled substance licence",
+      "part": "Part 7 Controlled substance licences",
+      "file": "section-7-8.md"
+    },
+    {
+      "label": "7.9",
+      "ref": "r 7.9",
+      "heading": "Exemption from requirement to hold controlled substance licence",
+      "part": "Part 7 Controlled substance licences",
+      "file": "section-7-9.md"
+    },
+    {
+      "label": "7.10",
+      "ref": "r 7.10",
+      "heading": "Right to appeal against certain decisions",
+      "part": "Part 7 Controlled substance licences",
+      "file": "section-7-10.md"
+    },
+    {
+      "label": "7.11",
+      "ref": "r 7.11",
+      "heading": "Replacement licence document",
+      "part": "Part 7 Controlled substance licences",
+      "file": "section-7-11.md"
+    },
+    {
+      "label": "7.12",
+      "ref": "r 7.12",
+      "heading": "WorkSafe must enter controlled substance licence on register",
+      "part": "Part 7 Controlled substance licences",
+      "file": "section-7-12.md"
+    },
+    {
+      "label": "7.13",
+      "ref": "r 7.13",
+      "heading": "Register of controlled substance licence holders",
+      "part": "Part 7 Controlled substance licences",
+      "file": "section-7-13.md"
+    },
+    {
+      "label": "8.1",
+      "ref": "r 8.1",
+      "heading": "Compliance certification",
+      "part": "Part 8 Controls applying to all class 1 to 5 substances",
+      "file": "section-8-1.md"
+    },
+    {
+      "label": "8.2",
+      "ref": "r 8.2",
+      "heading": "Extension of renewal period of compliance certificate",
+      "part": "Part 8 Controls applying to all class 1 to 5 substances",
+      "file": "section-8-2.md"
+    },
+    {
+      "label": "8.3",
+      "ref": "r 8.3",
+      "heading": "Public transportation of class 1 to 5 substances (except LPG)",
+      "part": "Part 8 Controls applying to all class 1 to 5 substances",
+      "file": "section-8-3.md"
+    },
+    {
+      "label": "8.4",
+      "ref": "r 8.4",
+      "heading": "Public transportation of LPG",
+      "part": "Part 8 Controls applying to all class 1 to 5 substances",
+      "file": "section-8-4.md"
+    },
+    {
+      "label": "8.5",
+      "ref": "r 8.5",
+      "heading": "Tactical policing",
+      "part": "Part 8 Controls applying to all class 1 to 5 substances",
+      "file": "section-8-5.md"
+    },
+    {
+      "label": "8.6",
+      "ref": "r 8.6",
+      "heading": "Training explosives detector dogs",
+      "part": "Part 8 Controls applying to all class 1 to 5 substances",
+      "file": "section-8-6.md"
+    },
+    {
+      "label": "8.7",
+      "ref": "r 8.7",
+      "heading": "Ethanol dilutions",
+      "part": "Part 8 Controls applying to all class 1 to 5 substances",
+      "file": "section-8-7.md"
+    },
+    {
+      "label": "9.1",
+      "ref": "r 9.1",
+      "heading": "Overview",
+      "part": "Part 9 Class 1 substances",
+      "file": "section-9-1.md"
+    },
+    {
+      "label": "9.2",
+      "ref": "r 9.2",
+      "heading": "Interpretation",
+      "part": "Part 9 Class 1 substances",
+      "file": "section-9-2.md"
+    },
+    {
+      "label": "9.3",
+      "ref": "r 9.3",
+      "heading": "Class 1 substances generally to be under control of certified handlers",
+      "part": "Part 9 Class 1 substances > Subpart 1 Controls on class 1 substances",
+      "file": "section-9-3.md"
+    },
+    {
+      "label": "9.4",
+      "ref": "r 9.4",
+      "heading": "Safe work instrument may amend table 1 or 2 in Schedule 7",
+      "part": "Part 9 Class 1 substances > Subpart 1 Controls on class 1 substances",
+      "file": "section-9-4.md"
+    },
+    {
+      "label": "9.5",
+      "ref": "r 9.5",
+      "heading": "Controlled substance licence generally required for class 1 substances",
+      "part": "Part 9 Class 1 substances > Subpart 1 Controls on class 1 substances",
+      "file": "section-9-5.md"
+    },
+    {
+      "label": "9.6",
+      "ref": "r 9.6",
+      "heading": "Licence required for possession of smokeless powders and certain other propellants",
+      "part": "Part 9 Class 1 substances > Subpart 1 Controls on class 1 substances",
+      "file": "section-9-6.md"
+    },
+    {
+      "label": "9.7",
+      "ref": "r 9.7",
+      "heading": "Exceptions to requirement to have licence for transportation of certain class 1 substances",
+      "part": "Part 9 Class 1 substances > Subpart 1 Controls on class 1 substances",
+      "file": "section-9-7.md"
+    },
+    {
+      "label": "9.8",
+      "ref": "r 9.8",
+      "heading": "Requirement to have controlled substance licence for supply",
+      "part": "Part 9 Class 1 substances > Subpart 1 Controls on class 1 substances",
+      "file": "section-9-8.md"
+    },
+    {
+      "label": "9.9",
+      "ref": "r 9.9",
+      "heading": "Prohibition on display of class 1 substance for sale",
+      "part": "Part 9 Class 1 substances > Subpart 1 Controls on class 1 substances",
+      "file": "section-9-9.md"
+    },
+    {
+      "label": "9.10",
+      "ref": "r 9.10",
+      "heading": "General restrictions on location of class 1 substances",
+      "part": "Part 9 Class 1 substances > Subpart 1 Controls on class 1 substances",
+      "file": "section-9-10.md"
+    },
+    {
+      "label": "9.11",
+      "ref": "r 9.11",
+      "heading": "Limits on impact or pressure shock",
+      "part": "Part 9 Class 1 substances > Subpart 1 Controls on class 1 substances",
+      "file": "section-9-11.md"
+    },
+    {
+      "label": "9.12",
+      "ref": "r 9.12",
+      "heading": "Limits on spark energy",
+      "part": "Part 9 Class 1 substances > Subpart 1 Controls on class 1 substances",
+      "file": "section-9-12.md"
+    },
+    {
+      "label": "9.13",
+      "ref": "r 9.13",
+      "heading": "Limits on heat and fire",
+      "part": "Part 9 Class 1 substances > Subpart 1 Controls on class 1 substances",
+      "file": "section-9-13.md"
+    },
+    {
+      "label": "9.14",
+      "ref": "r 9.14",
+      "heading": "Limits on static electricity in relation to equipment",
+      "part": "Part 9 Class 1 substances > Subpart 1 Controls on class 1 substances",
+      "file": "section-9-14.md"
+    },
+    {
+      "label": "9.15",
+      "ref": "r 9.15",
+      "heading": "Protection from stray electrical currents",
+      "part": "Part 9 Class 1 substances > Subpart 1 Controls on class 1 substances",
+      "file": "section-9-15.md"
+    },
+    {
+      "label": "9.16",
+      "ref": "r 9.16",
+      "heading": "Protection from electromagnetic radiation",
+      "part": "Part 9 Class 1 substances > Subpart 1 Controls on class 1 substances",
+      "file": "section-9-16.md"
+    },
+    {
+      "label": "9.17",
+      "ref": "r 9.17",
+      "heading": "Requirement to segregate incompatible substances and materials",
+      "part": "Part 9 Class 1 substances > Subpart 1 Controls on class 1 substances",
+      "file": "section-9-17.md"
+    },
+    {
+      "label": "9.18",
+      "ref": "r 9.18",
+      "heading": "Requirement to secure class 1 substances",
+      "part": "Part 9 Class 1 substances > Subpart 1 Controls on class 1 substances",
+      "file": "section-9-18.md"
+    },
+    {
+      "label": "9.19",
+      "ref": "r 9.19",
+      "heading": "Requirements for containers",
+      "part": "Part 9 Class 1 substances > Subpart 1 Controls on class 1 substances",
+      "file": "section-9-19.md"
+    },
+    {
+      "label": "9.20",
+      "ref": "r 9.20",
+      "heading": "Design and certification of containers",
+      "part": "Part 9 Class 1 substances > Subpart 1 Controls on class 1 substances",
+      "file": "section-9-20.md"
+    },
+    {
+      "label": "9.21",
+      "ref": "r 9.21",
+      "heading": "Requirements for containers securing fireworks",
+      "part": "Part 9 Class 1 substances > Subpart 1 Controls on class 1 substances",
+      "file": "section-9-21.md"
+    },
+    {
+      "label": "9.22",
+      "ref": "r 9.22",
+      "heading": "PCBU to establish hazardous substance location",
+      "part": "Part 9 Class 1 substances > Subpart 2 Hazardous substance locations",
+      "file": "section-9-22.md"
+    },
+    {
+      "label": "9.23",
+      "ref": "r 9.23",
+      "heading": "PCBU to reduce likelihood of unintended initiation",
+      "part": "Part 9 Class 1 substances > Subpart 2 Hazardous substance locations",
+      "file": "section-9-23.md"
+    },
+    {
+      "label": "9.24",
+      "ref": "r 9.24",
+      "heading": "Protection from lightning strike",
+      "part": "Part 9 Class 1 substances > Subpart 2 Hazardous substance locations",
+      "file": "section-9-24.md"
+    },
+    {
+      "label": "9.25",
+      "ref": "r 9.25",
+      "heading": "Lightning interceptors",
+      "part": "Part 9 Class 1 substances > Subpart 2 Hazardous substance locations",
+      "file": "section-9-25.md"
+    },
+    {
+      "label": "9.26",
+      "ref": "r 9.26",
+      "heading": "Compliance certificate for hazardous substance location",
+      "part": "Part 9 Class 1 substances > Subpart 2 Hazardous substance locations",
+      "file": "section-9-26.md"
+    },
+    {
+      "label": "9.27",
+      "ref": "r 9.27",
+      "heading": "PCBU to control adverse effects of unintended initiation",
+      "part": "Part 9 Class 1 substances > Subpart 2 Hazardous substance locations",
+      "file": "section-9-27.md"
+    },
+    {
+      "label": "9.28",
+      "ref": "r 9.28",
+      "heading": "Duty of PCBU who directs detonation or deflagration",
+      "part": "Part 9 Class 1 substances > Subpart 3 Intended detonation and deflagration of class 1 substances",
+      "file": "section-9-28.md"
+    },
+    {
+      "label": "9.29",
+      "ref": "r 9.29",
+      "heading": "Additional duties of PCBU who directs detonation or deflagration of class 1 substance",
+      "part": "Part 9 Class 1 substances > Subpart 3 Intended detonation and deflagration of class 1 substances",
+      "file": "section-9-29.md"
+    },
+    {
+      "label": "9.30",
+      "ref": "r 9.30",
+      "heading": "Duty of PCBU to control adverse effects of intended detonation or deflagration",
+      "part": "Part 9 Class 1 substances > Subpart 3 Intended detonation and deflagration of class 1 substances",
+      "file": "section-9-30.md"
+    },
+    {
+      "label": "9.31",
+      "ref": "r 9.31",
+      "heading": "PCBU who directs outdoor pyrotechnic display to ensure certifier handler in control of pyrotechnics",
+      "part": "Part 9 Class 1 substances > Subpart 4 Controls on indoor and outdoor pyrotechnic displays",
+      "file": "section-9-31.md"
+    },
+    {
+      "label": "9.32",
+      "ref": "r 9.32",
+      "heading": "PCBU to establish discharge area and exclusion zone for outdoor pyrotechnic display",
+      "part": "Part 9 Class 1 substances > Subpart 4 Controls on indoor and outdoor pyrotechnic displays",
+      "file": "section-9-32.md"
+    },
+    {
+      "label": "9.33",
+      "ref": "r 9.33",
+      "heading": "Requirements for discharge area",
+      "part": "Part 9 Class 1 substances > Subpart 4 Controls on indoor and outdoor pyrotechnic displays",
+      "file": "section-9-33.md"
+    },
+    {
+      "label": "9.34",
+      "ref": "r 9.34",
+      "heading": "Requirements for exclusion zone",
+      "part": "Part 9 Class 1 substances > Subpart 4 Controls on indoor and outdoor pyrotechnic displays",
+      "file": "section-9-34.md"
+    },
+    {
+      "label": "9.35",
+      "ref": "r 9.35",
+      "heading": "Notification and recording of outdoor pyrotechnic displays",
+      "part": "Part 9 Class 1 substances > Subpart 4 Controls on indoor and outdoor pyrotechnic displays",
+      "file": "section-9-35.md"
+    },
+    {
+      "label": "9.36",
+      "ref": "r 9.36",
+      "heading": "Compliance certificate for outdoor pyrotechnic displays",
+      "part": "Part 9 Class 1 substances > Subpart 4 Controls on indoor and outdoor pyrotechnic displays",
+      "file": "section-9-36.md"
+    },
+    {
+      "label": "9.37",
+      "ref": "r 9.37",
+      "heading": "Duties of PCBU within discharge area",
+      "part": "Part 9 Class 1 substances > Subpart 4 Controls on indoor and outdoor pyrotechnic displays",
+      "file": "section-9-37.md"
+    },
+    {
+      "label": "9.38",
+      "ref": "r 9.38",
+      "heading": "Additional duties of PCBU who directs carrying out of outdoor pyrotechnic display",
+      "part": "Part 9 Class 1 substances > Subpart 4 Controls on indoor and outdoor pyrotechnic displays",
+      "file": "section-9-38.md"
+    },
+    {
+      "label": "9.39",
+      "ref": "r 9.39",
+      "heading": "Additional duties of PCBU if display involves firing to heights over 60 m",
+      "part": "Part 9 Class 1 substances > Subpart 4 Controls on indoor and outdoor pyrotechnic displays",
+      "file": "section-9-39.md"
+    },
+    {
+      "label": "9.40",
+      "ref": "r 9.40",
+      "heading": "Outdoor pyrotechnic display using only indoor pyrotechnics",
+      "part": "Part 9 Class 1 substances > Subpart 4 Controls on indoor and outdoor pyrotechnic displays",
+      "file": "section-9-40.md"
+    },
+    {
+      "label": "9.41",
+      "ref": "r 9.41",
+      "heading": "Outdoor pyrotechnic display using both indoor pyrotechnics and outdoor pyrotechnics",
+      "part": "Part 9 Class 1 substances > Subpart 4 Controls on indoor and outdoor pyrotechnic displays",
+      "file": "section-9-41.md"
+    },
+    {
+      "label": "9.42",
+      "ref": "r 9.42",
+      "heading": "Duty of PCBU who directs carrying out of indoor pyrotechnic displays using class 1 category G substances",
+      "part": "Part 9 Class 1 substances > Subpart 4 Controls on indoor and outdoor pyrotechnic displays",
+      "file": "section-9-42.md"
+    },
+    {
+      "label": "9.43",
+      "ref": "r 9.43",
+      "heading": "Duty of PCBU who directs carrying out of indoor pyrotechnic display using class 1 category G substances",
+      "part": "Part 9 Class 1 substances > Subpart 4 Controls on indoor and outdoor pyrotechnic displays",
+      "file": "section-9-43.md"
+    },
+    {
+      "label": "9.44",
+      "ref": "r 9.44",
+      "heading": "PCBU who directs transfer from one type of transport to another to establish designated transfer zone",
+      "part": "Part 9 Class 1 substances > Subpart 5 Transfer and transportation of class 1 substances",
+      "file": "section-9-44.md"
+    },
+    {
+      "label": "9.45",
+      "ref": "r 9.45",
+      "heading": "PCBU who directs transfer to ensure emergency management",
+      "part": "Part 9 Class 1 substances > Subpart 5 Transfer and transportation of class 1 substances",
+      "file": "section-9-45.md"
+    },
+    {
+      "label": "9.46",
+      "ref": "r 9.46",
+      "heading": "Duties of PCBU with management or control of class 1 substances at designated transfer zone",
+      "part": "Part 9 Class 1 substances > Subpart 5 Transfer and transportation of class 1 substances",
+      "file": "section-9-46.md"
+    },
+    {
+      "label": "9.47",
+      "ref": "r 9.47",
+      "heading": "Requirements for substance quantity limits within designated transfer zones",
+      "part": "Part 9 Class 1 substances > Subpart 5 Transfer and transportation of class 1 substances",
+      "file": "section-9-47.md"
+    },
+    {
+      "label": "9.48",
+      "ref": "r 9.48",
+      "heading": "Requirements for transportation by road or rail of class 1 substances",
+      "part": "Part 9 Class 1 substances > Subpart 5 Transfer and transportation of class 1 substances",
+      "file": "section-9-48.md"
+    },
+    {
+      "label": "9.49",
+      "ref": "r 9.49",
+      "heading": "Sufficient compliance with regulation 9.48(1)﻿(b)",
+      "part": "Part 9 Class 1 substances > Subpart 5 Transfer and transportation of class 1 substances",
+      "file": "section-9-49.md"
+    },
+    {
+      "label": "9.50",
+      "ref": "r 9.50",
+      "heading": "Requirements to be met during interruptions of transportation",
+      "part": "Part 9 Class 1 substances > Subpart 5 Transfer and transportation of class 1 substances",
+      "file": "section-9-50.md"
+    },
+    {
+      "label": "9.51",
+      "ref": "r 9.51",
+      "heading": "Exemptions from transportation requirements for certain substances",
+      "part": "Part 9 Class 1 substances > Subpart 5 Transfer and transportation of class 1 substances",
+      "file": "section-9-51.md"
+    },
+    {
+      "label": "10.1",
+      "ref": "r 10.1",
+      "heading": "Interpretation",
+      "part": "Part 10 Class 2, 3, and 4 substances",
+      "file": "section-10-1.md"
+    },
+    {
+      "label": "10.2",
+      "ref": "r 10.2",
+      "heading": "Anhydrous ammonia",
+      "part": "Part 10 Class 2, 3, and 4 substances",
+      "file": "section-10-2.md"
+    },
+    {
+      "label": "10.3",
+      "ref": "r 10.3",
+      "heading": "General controls on class 2, 3, and 4 substances",
+      "part": "Part 10 Class 2, 3, and 4 substances",
+      "file": "section-10-3.md"
+    },
+    {
+      "label": "10.4",
+      "ref": "r 10.4",
+      "heading": "Substances that must be secured",
+      "part": "Part 10 Class 2, 3, and 4 substances",
+      "file": "section-10-4.md"
+    },
+    {
+      "label": "10.5",
+      "ref": "r 10.5",
+      "heading": "Requirement to segregate class 2, 3, and 4 substances",
+      "part": "Part 10 Class 2, 3, and 4 substances",
+      "file": "section-10-5.md"
+    },
+    {
+      "label": "10.6",
+      "ref": "r 10.6",
+      "heading": "Duty of PCBU to establish hazardous area",
+      "part": "Part 10 Class 2, 3, and 4 substances > Subpart 1 Controls on class 2.1.1, 2.1.2, and 3.1 substances",
+      "file": "section-10-6.md"
+    },
+    {
+      "label": "10.7",
+      "ref": "r 10.7",
+      "heading": "Application of other legislation to electrical systems located in hazardous areas",
+      "part": "Part 10 Class 2, 3, and 4 substances > Subpart 1 Controls on class 2.1.1, 2.1.2, and 3.1 substances",
+      "file": "section-10-7.md"
+    },
+    {
+      "label": "10.8",
+      "ref": "r 10.8",
+      "heading": "Duty of PCBU to reduce likelihood of unintended ignition of class 2.1.1, 2.1.2, and 3.1 substances",
+      "part": "Part 10 Class 2, 3, and 4 substances > Subpart 1 Controls on class 2.1.1, 2.1.2, and 3.1 substances",
+      "file": "section-10-8.md"
+    },
+    {
+      "label": "10.9",
+      "ref": "r 10.9",
+      "heading": "Requirement to use odorant or alternative means of leak detection",
+      "part": "Part 10 Class 2, 3, and 4 substances > Subpart 1 Controls on class 2.1.1, 2.1.2, and 3.1 substances",
+      "file": "section-10-9.md"
+    },
+    {
+      "label": "10.10",
+      "ref": "r 10.10",
+      "heading": "Requirements for refrigeration systems containing flammable gas refrigerant",
+      "part": "Part 10 Class 2, 3, and 4 substances > Subpart 1 Controls on class 2.1.1, 2.1.2, and 3.1 substances",
+      "file": "section-10-10.md"
+    },
+    {
+      "label": "10.11",
+      "ref": "r 10.11",
+      "heading": "Circumstances involving control of ignition sources available to class 2.1.1, 2.1.2, and 3.1 substances",
+      "part": "Part 10 Class 2, 3, and 4 substances > Subpart 1 Controls on class 2.1.1, 2.1.2, and 3.1 substances",
+      "file": "section-10-11.md"
+    },
+    {
+      "label": "10.12",
+      "ref": "r 10.12",
+      "heading": "Methods of complying with regulation 10.11",
+      "part": "Part 10 Class 2, 3, and 4 substances > Subpart 1 Controls on class 2.1.1, 2.1.2, and 3.1 substances",
+      "file": "section-10-12.md"
+    },
+    {
+      "label": "10.13",
+      "ref": "r 10.13",
+      "heading": "Circumstances involving control of both proportion of vapour or gas to air and amount of energy available",
+      "part": "Part 10 Class 2, 3, and 4 substances > Subpart 1 Controls on class 2.1.1, 2.1.2, and 3.1 substances",
+      "file": "section-10-13.md"
+    },
+    {
+      "label": "10.14",
+      "ref": "r 10.14",
+      "heading": "Methods of complying with regulation 10.13",
+      "part": "Part 10 Class 2, 3, and 4 substances > Subpart 1 Controls on class 2.1.1, 2.1.2, and 3.1 substances",
+      "file": "section-10-14.md"
+    },
+    {
+      "label": "10.15",
+      "ref": "r 10.15",
+      "heading": "Circumstances involving control of proportion of vapour or gas to air, but not level of energy",
+      "part": "Part 10 Class 2, 3, and 4 substances > Subpart 1 Controls on class 2.1.1, 2.1.2, and 3.1 substances",
+      "file": "section-10-15.md"
+    },
+    {
+      "label": "10.16",
+      "ref": "r 10.16",
+      "heading": "Methods of complying with regulation 10.15",
+      "part": "Part 10 Class 2, 3, and 4 substances > Subpart 1 Controls on class 2.1.1, 2.1.2, and 3.1 substances",
+      "file": "section-10-16.md"
+    },
+    {
+      "label": "10.17",
+      "ref": "r 10.17",
+      "heading": "Circumstances where flammable vapour or gas is present in atmosphere and proportion of oxygen in atmosphere (by volume) is more than 20.9%",
+      "part": "Part 10 Class 2, 3, and 4 substances > Subpart 1 Controls on class 2.1.1, 2.1.2, and 3.1 substances",
+      "file": "section-10-17.md"
+    },
+    {
+      "label": "10.18",
+      "ref": "r 10.18",
+      "heading": "Methods of complying with regulation 10.17",
+      "part": "Part 10 Class 2, 3, and 4 substances > Subpart 1 Controls on class 2.1.1, 2.1.2, and 3.1 substances",
+      "file": "section-10-18.md"
+    },
+    {
+      "label": "10.19",
+      "ref": "r 10.19",
+      "heading": "Circumstances where flammable vapour or flammable gas may be present and proportion of oxygen in atmosphere (by volume) controlled so as to be less than 20.9%",
+      "part": "Part 10 Class 2, 3, and 4 substances > Subpart 1 Controls on class 2.1.1, 2.1.2, and 3.1 substances",
+      "file": "section-10-19.md"
+    },
+    {
+      "label": "10.20",
+      "ref": "r 10.20",
+      "heading": "Methods of complying with regulation 10.19",
+      "part": "Part 10 Class 2, 3, and 4 substances > Subpart 1 Controls on class 2.1.1, 2.1.2, and 3.1 substances",
+      "file": "section-10-20.md"
+    },
+    {
+      "label": "10.21",
+      "ref": "r 10.21",
+      "heading": "Limits on ignition sources",
+      "part": "Part 10 Class 2, 3, and 4 substances > Subpart 2 Controls on class 3.2 and 4 substances",
+      "file": "section-10-21.md"
+    },
+    {
+      "label": "10.22",
+      "ref": "r 10.22",
+      "heading": "Specific limits on temperature",
+      "part": "Part 10 Class 2, 3, and 4 substances > Subpart 2 Controls on class 3.2 and 4 substances",
+      "file": "section-10-22.md"
+    },
+    {
+      "label": "10.23",
+      "ref": "r 10.23",
+      "heading": "Requirements to reduce likelihood of unintended ignition of class 4.1.1 substances that may cause fire through friction",
+      "part": "Part 10 Class 2, 3, and 4 substances > Subpart 2 Controls on class 3.2 and 4 substances",
+      "file": "section-10-23.md"
+    },
+    {
+      "label": "10.24",
+      "ref": "r 10.24",
+      "heading": "Duty to reduce likelihood of unintended ignition of class 4.1.2 substances",
+      "part": "Part 10 Class 2, 3, and 4 substances > Subpart 2 Controls on class 3.2 and 4 substances",
+      "file": "section-10-24.md"
+    },
+    {
+      "label": "10.25",
+      "ref": "r 10.25",
+      "heading": "Duty to reduce likelihood of unintended ignition of class 3.2 or 4.1.3 substances",
+      "part": "Part 10 Class 2, 3, and 4 substances > Subpart 2 Controls on class 3.2 and 4 substances",
+      "file": "section-10-25.md"
+    },
+    {
+      "label": "10.26",
+      "ref": "r 10.26",
+      "heading": "Duty of PCBU to establish hazardous substance location",
+      "part": "Part 10 Class 2, 3, and 4 substances > Subpart 3 Controls on hazardous substance locations and transit depots where class 2, 3, or 4 substances present",
+      "file": "section-10-26.md"
+    },
+    {
+      "label": "10.27",
+      "ref": "r 10.27",
+      "heading": "Duty of PCBU to reduce likelihood of unintended ignition of class 3.2 or 4 substances present at hazardous substance location",
+      "part": "Part 10 Class 2, 3, and 4 substances > Subpart 3 Controls on hazardous substance locations and transit depots where class 2, 3, or 4 substances present",
+      "file": "section-10-27.md"
+    },
+    {
+      "label": "10.28",
+      "ref": "r 10.28",
+      "heading": "Duty of PCBU to control adverse effects of unintended ignition of class 3.2 or 4 substances present at hazardous substance location",
+      "part": "Part 10 Class 2, 3, and 4 substances > Subpart 3 Controls on hazardous substance locations and transit depots where class 2, 3, or 4 substances present",
+      "file": "section-10-28.md"
+    },
+    {
+      "label": "10.29",
+      "ref": "r 10.29",
+      "heading": "Method of complying with regulation 10.28",
+      "part": "Part 10 Class 2, 3, and 4 substances > Subpart 3 Controls on hazardous substance locations and transit depots where class 2, 3, or 4 substances present",
+      "file": "section-10-29.md"
+    },
+    {
+      "label": "10.30",
+      "ref": "r 10.30",
+      "heading": "Requirement to have secondary containment system for pooling substances",
+      "part": "Part 10 Class 2, 3, and 4 substances > Subpart 3 Controls on hazardous substance locations and transit depots where class 2, 3, or 4 substances present",
+      "file": "section-10-30.md"
+    },
+    {
+      "label": "10.31",
+      "ref": "r 10.31",
+      "heading": "Requirements for surface containers of up to 60 L",
+      "part": "Part 10 Class 2, 3, and 4 substances > Subpart 3 Controls on hazardous substance locations and transit depots where class 2, 3, or 4 substances present",
+      "file": "section-10-31.md"
+    },
+    {
+      "label": "10.32",
+      "ref": "r 10.32",
+      "heading": "Requirements for surface containers of more than 60 L and up to 450 L",
+      "part": "Part 10 Class 2, 3, and 4 substances > Subpart 3 Controls on hazardous substance locations and transit depots where class 2, 3, or 4 substances present",
+      "file": "section-10-32.md"
+    },
+    {
+      "label": "10.33",
+      "ref": "r 10.33",
+      "heading": "Requirements for surface containers of more than 450 L",
+      "part": "Part 10 Class 2, 3, and 4 substances > Subpart 3 Controls on hazardous substance locations and transit depots where class 2, 3, or 4 substances present",
+      "file": "section-10-33.md"
+    },
+    {
+      "label": "10.34",
+      "ref": "r 10.34",
+      "heading": "Requirement to have compliance certificate if class 2.1.1, 2.1.2, or 3.1 substance present at hazardous substance location",
+      "part": "Part 10 Class 2, 3, and 4 substances > Subpart 3 Controls on hazardous substance locations and transit depots where class 2, 3, or 4 substances present",
+      "file": "section-10-34.md"
+    },
+    {
+      "label": "10.35",
+      "ref": "r 10.35",
+      "heading": "Alternative compliance certification requirements if more than 100 kg but less than 300 kg of LPG, propane, butane, or isobutane present at hazardous substance location",
+      "part": "Part 10 Class 2, 3, and 4 substances > Subpart 3 Controls on hazardous substance locations and transit depots where class 2, 3, or 4 substances present",
+      "file": "section-10-35.md"
+    },
+    {
+      "label": "10.36",
+      "ref": "r 10.36",
+      "heading": "Requirement to have compliance certificate if class 3.2 or 4 substance present at hazardous substance location",
+      "part": "Part 10 Class 2, 3, and 4 substances > Subpart 3 Controls on hazardous substance locations and transit depots where class 2, 3, or 4 substances present",
+      "file": "section-10-36.md"
+    },
+    {
+      "label": "10.37",
+      "ref": "r 10.37",
+      "heading": "Requirement for transit depot",
+      "part": "Part 10 Class 2, 3, and 4 substances > Subpart 3 Controls on hazardous substance locations and transit depots where class 2, 3, or 4 substances present",
+      "file": "section-10-37.md"
+    },
+    {
+      "label": "11.1",
+      "ref": "r 11.1",
+      "heading": "Interpretation",
+      "part": "Part 11 Controls relating to adverse effects of unintended ignition of class 2 and 3.1 substances",
+      "file": "section-11-1.md"
+    },
+    {
+      "label": "11.2",
+      "ref": "r 11.2",
+      "heading": "Anhydrous ammonia",
+      "part": "Part 11 Controls relating to adverse effects of unintended ignition of class 2 and 3.1 substances",
+      "file": "section-11-2.md"
+    },
+    {
+      "label": "11.3",
+      "ref": "r 11.3",
+      "heading": "Duty of PCBU to ensure that adverse effects of unintended ignition are controlled",
+      "part": "Part 11 Controls relating to adverse effects of unintended ignition of class 2 and 3.1 substances",
+      "file": "section-11-3.md"
+    },
+    {
+      "label": "11.4",
+      "ref": "r 11.4",
+      "heading": "Application of subpart 1",
+      "part": "Part 11 Controls relating to adverse effects of unintended ignition of class 2 and 3.1 substances > Subpart 1 Separation requirements for class 2.1.1, 2.1.2, and 3.1 substances not located at hazardous substance location",
+      "file": "section-11-4.md"
+    },
+    {
+      "label": "11.5",
+      "ref": "r 11.5",
+      "heading": "Duty of PCBU to separate class 2.1.1 permanent gases from protected places and public places",
+      "part": "Part 11 Controls relating to adverse effects of unintended ignition of class 2 and 3.1 substances > Subpart 1 Separation requirements for class 2.1.1, 2.1.2, and 3.1 substances not located at hazardous substance location",
+      "file": "section-11-5.md"
+    },
+    {
+      "label": "11.6",
+      "ref": "r 11.6",
+      "heading": "Duty of PCBU to separate cylinders containing class 2.1.1 liquefiable gases from protected places and public places",
+      "part": "Part 11 Controls relating to adverse effects of unintended ignition of class 2 and 3.1 substances > Subpart 1 Separation requirements for class 2.1.1, 2.1.2, and 3.1 substances not located at hazardous substance location",
+      "file": "section-11-6.md"
+    },
+    {
+      "label": "11.7",
+      "ref": "r 11.7",
+      "heading": "Duty of PCBU to separate above ground stationary tank, transportable container, tank wagon, and tank fill transfer point for class 2.1.1 liquefiable gas from protected places and public places",
+      "part": "Part 11 Controls relating to adverse effects of unintended ignition of class 2 and 3.1 substances > Subpart 1 Separation requirements for class 2.1.1, 2.1.2, and 3.1 substances not located at hazardous substance location",
+      "file": "section-11-7.md"
+    },
+    {
+      "label": "11.8",
+      "ref": "r 11.8",
+      "heading": "Duty of PCBU to separate building holding class 2.1.2 flammable aerosols and threaded or self-sealing gas cartridges of LPG from a protected place",
+      "part": "Part 11 Controls relating to adverse effects of unintended ignition of class 2 and 3.1 substances > Subpart 1 Separation requirements for class 2.1.1, 2.1.2, and 3.1 substances not located at hazardous substance location",
+      "file": "section-11-8.md"
+    },
+    {
+      "label": "11.9",
+      "ref": "r 11.9",
+      "heading": "Duty of PCBU to separate above ground stationary tank, transportable container, or tank wagon containing class 3.1 substance from protected places and public places",
+      "part": "Part 11 Controls relating to adverse effects of unintended ignition of class 2 and 3.1 substances > Subpart 1 Separation requirements for class 2.1.1, 2.1.2, and 3.1 substances not located at hazardous substance location",
+      "file": "section-11-9.md"
+    },
+    {
+      "label": "11.10",
+      "ref": "r 11.10",
+      "heading": "Repairs and servicing of tank wagons",
+      "part": "Part 11 Controls relating to adverse effects of unintended ignition of class 2 and 3.1 substances > Subpart 1 Separation requirements for class 2.1.1, 2.1.2, and 3.1 substances not located at hazardous substance location",
+      "file": "section-11-10.md"
+    },
+    {
+      "label": "11.11",
+      "ref": "r 11.11",
+      "heading": "Duty to hold certain packages or transportable containers of class 3.1 substance in building or external storage area of certain type",
+      "part": "Part 11 Controls relating to adverse effects of unintended ignition of class 2 and 3.1 substances > Subpart 1 Separation requirements for class 2.1.1, 2.1.2, and 3.1 substances not located at hazardous substance location",
+      "file": "section-11-11.md"
+    },
+    {
+      "label": "11.12",
+      "ref": "r 11.12",
+      "heading": "Duty of PCBU to separate building or external storage area holding packages up to 60 L of class 3.1A or 3.1B substances or packages of any amount of class 3.1C substance from protected places",
+      "part": "Part 11 Controls relating to adverse effects of unintended ignition of class 2 and 3.1 substances > Subpart 1 Separation requirements for class 2.1.1, 2.1.2, and 3.1 substances not located at hazardous substance location",
+      "file": "section-11-12.md"
+    },
+    {
+      "label": "11.13",
+      "ref": "r 11.13",
+      "heading": "Storage of packages holding class 3.1 substance in a store in a building",
+      "part": "Part 11 Controls relating to adverse effects of unintended ignition of class 2 and 3.1 substances > Subpart 1 Separation requirements for class 2.1.1, 2.1.2, and 3.1 substances not located at hazardous substance location",
+      "file": "section-11-13.md"
+    },
+    {
+      "label": "11.14",
+      "ref": "r 11.14",
+      "heading": "Duty of PCBU to separate building or external storage area holding transportable containers or packages of more than 60 L of class 3.1A, 3.1B, or 3.1C substances from protected places",
+      "part": "Part 11 Controls relating to adverse effects of unintended ignition of class 2 and 3.1 substances > Subpart 1 Separation requirements for class 2.1.1, 2.1.2, and 3.1 substances not located at hazardous substance location",
+      "file": "section-11-14.md"
+    },
+    {
+      "label": "11.15",
+      "ref": "r 11.15",
+      "heading": "Duty of PCBU to separate tank fill transfer point for class 3.1 substance from protected places",
+      "part": "Part 11 Controls relating to adverse effects of unintended ignition of class 2 and 3.1 substances > Subpart 1 Separation requirements for class 2.1.1, 2.1.2, and 3.1 substances not located at hazardous substance location",
+      "file": "section-11-15.md"
+    },
+    {
+      "label": "11.16",
+      "ref": "r 11.16",
+      "heading": "Class 3.1 substance being used or in open package or container to be held in building of certain type",
+      "part": "Part 11 Controls relating to adverse effects of unintended ignition of class 2 and 3.1 substances > Subpart 1 Separation requirements for class 2.1.1, 2.1.2, and 3.1 substances not located at hazardous substance location",
+      "file": "section-11-16.md"
+    },
+    {
+      "label": "11.17",
+      "ref": "r 11.17",
+      "heading": "Class 3.1 substance used or stored in package or container in building",
+      "part": "Part 11 Controls relating to adverse effects of unintended ignition of class 2 and 3.1 substances > Subpart 1 Separation requirements for class 2.1.1, 2.1.2, and 3.1 substances not located at hazardous substance location",
+      "file": "section-11-17.md"
+    },
+    {
+      "label": "11.18",
+      "ref": "r 11.18",
+      "heading": "Application of subpart 2",
+      "part": "Part 11 Controls relating to adverse effects of unintended ignition of class 2 and 3.1 substances > Subpart 2 Separation requirements for class 2.1.1, 2.1.2, and 3.1 substances located at hazardous substance location",
+      "file": "section-11-18.md"
+    },
+    {
+      "label": "11.19",
+      "ref": "r 11.19",
+      "heading": "Separation of class 2.1.1 permanent gas from protected places and public places",
+      "part": "Part 11 Controls relating to adverse effects of unintended ignition of class 2 and 3.1 substances > Subpart 2 Separation requirements for class 2.1.1, 2.1.2, and 3.1 substances located at hazardous substance location",
+      "file": "section-11-19.md"
+    },
+    {
+      "label": "11.20",
+      "ref": "r 11.20",
+      "heading": "Duty to separate cylinders containing class 2.1.1 liquefiable gas from protected places and public places",
+      "part": "Part 11 Controls relating to adverse effects of unintended ignition of class 2 and 3.1 substances > Subpart 2 Separation requirements for class 2.1.1, 2.1.2, and 3.1 substances located at hazardous substance location",
+      "file": "section-11-20.md"
+    },
+    {
+      "label": "11.21",
+      "ref": "r 11.21",
+      "heading": "Duty to separate above ground stationary tank, transportable container, or tank wagon and tank fill transfer point for class 2.1.1 liquefiable gas from protected places and public places",
+      "part": "Part 11 Controls relating to adverse effects of unintended ignition of class 2 and 3.1 substances > Subpart 2 Separation requirements for class 2.1.1, 2.1.2, and 3.1 substances located at hazardous substance location",
+      "file": "section-11-21.md"
+    },
+    {
+      "label": "11.22",
+      "ref": "r 11.22",
+      "heading": "Duty to separate cylinder filling stations for class 2.1.1A liquefiable gas from protected places or public places",
+      "part": "Part 11 Controls relating to adverse effects of unintended ignition of class 2 and 3.1 substances > Subpart 2 Separation requirements for class 2.1.1, 2.1.2, and 3.1 substances located at hazardous substance location",
+      "file": "section-11-22.md"
+    },
+    {
+      "label": "11.23",
+      "ref": "r 11.23",
+      "heading": "Duty to separate building holding class 2.1.2 flammable aerosols and threaded or self-sealing gas cartridges of LPG from protected place",
+      "part": "Part 11 Controls relating to adverse effects of unintended ignition of class 2 and 3.1 substances > Subpart 2 Separation requirements for class 2.1.1, 2.1.2, and 3.1 substances located at hazardous substance location",
+      "file": "section-11-23.md"
+    },
+    {
+      "label": "11.24",
+      "ref": "r 11.24",
+      "heading": "Hazardous substance location holding not more than 10 000 L aggregate water capacity of flammable aerosols",
+      "part": "Part 11 Controls relating to adverse effects of unintended ignition of class 2 and 3.1 substances > Subpart 2 Separation requirements for class 2.1.1, 2.1.2, and 3.1 substances located at hazardous substance location",
+      "file": "section-11-24.md"
+    },
+    {
+      "label": "11.25",
+      "ref": "r 11.25",
+      "heading": "Hazardous substance location holding more than 10 000 L but not more than 100 000 L aggregate water capacity of flammable aerosols",
+      "part": "Part 11 Controls relating to adverse effects of unintended ignition of class 2 and 3.1 substances > Subpart 2 Separation requirements for class 2.1.1, 2.1.2, and 3.1 substances located at hazardous substance location",
+      "file": "section-11-25.md"
+    },
+    {
+      "label": "11.26",
+      "ref": "r 11.26",
+      "heading": "Hazardous substance location holding more than 100 000 L aggregate water capacity of flammable aerosols",
+      "part": "Part 11 Controls relating to adverse effects of unintended ignition of class 2 and 3.1 substances > Subpart 2 Separation requirements for class 2.1.1, 2.1.2, and 3.1 substances located at hazardous substance location",
+      "file": "section-11-26.md"
+    },
+    {
+      "label": "11.27",
+      "ref": "r 11.27",
+      "heading": "Previous approval under Dangerous Goods (Class 2—Gases) Regulations 1980",
+      "part": "Part 11 Controls relating to adverse effects of unintended ignition of class 2 and 3.1 substances > Subpart 2 Separation requirements for class 2.1.1, 2.1.2, and 3.1 substances located at hazardous substance location",
+      "file": "section-11-27.md"
+    },
+    {
+      "label": "11.28",
+      "ref": "r 11.28",
+      "heading": "Separation of above ground stationary tank, transportable container, or tank wagon containing class 3.1 substance from protected places and public places",
+      "part": "Part 11 Controls relating to adverse effects of unintended ignition of class 2 and 3.1 substances > Subpart 2 Separation requirements for class 2.1.1, 2.1.2, and 3.1 substances located at hazardous substance location",
+      "file": "section-11-28.md"
+    },
+    {
+      "label": "11.29",
+      "ref": "r 11.29",
+      "heading": "Duty to hold certain packages or transportable containers of class 3.1 substance in building or external storage area of certain type",
+      "part": "Part 11 Controls relating to adverse effects of unintended ignition of class 2 and 3.1 substances > Subpart 2 Separation requirements for class 2.1.1, 2.1.2, and 3.1 substances located at hazardous substance location",
+      "file": "section-11-29.md"
+    },
+    {
+      "label": "11.30",
+      "ref": "r 11.30",
+      "heading": "Duty to separate building or external storage area holding packages up to 60 L of class 3.1A or 3.1B substances or packages of any amount of class 3.1C substance from protected places",
+      "part": "Part 11 Controls relating to adverse effects of unintended ignition of class 2 and 3.1 substances > Subpart 2 Separation requirements for class 2.1.1, 2.1.2, and 3.1 substances located at hazardous substance location",
+      "file": "section-11-30.md"
+    },
+    {
+      "label": "11.31",
+      "ref": "r 11.31",
+      "heading": "Storage of packages holding class 3.1 substances in store inside building",
+      "part": "Part 11 Controls relating to adverse effects of unintended ignition of class 2 and 3.1 substances > Subpart 2 Separation requirements for class 2.1.1, 2.1.2, and 3.1 substances located at hazardous substance location",
+      "file": "section-11-31.md"
+    },
+    {
+      "label": "11.32",
+      "ref": "r 11.32",
+      "heading": "Storage of class 3.1 substances in retail shops",
+      "part": "Part 11 Controls relating to adverse effects of unintended ignition of class 2 and 3.1 substances > Subpart 2 Separation requirements for class 2.1.1, 2.1.2, and 3.1 substances located at hazardous substance location",
+      "file": "section-11-32.md"
+    },
+    {
+      "label": "11.33",
+      "ref": "r 11.33",
+      "heading": "Storage of class 3.1B and 3.1C flammable liquids in retail shops",
+      "part": "Part 11 Controls relating to adverse effects of unintended ignition of class 2 and 3.1 substances > Subpart 2 Separation requirements for class 2.1.1, 2.1.2, and 3.1 substances located at hazardous substance location",
+      "file": "section-11-33.md"
+    },
+    {
+      "label": "11.34",
+      "ref": "r 11.34",
+      "heading": "Duty to separate building or external storage area holding transportable containers or packages of more than 60 L containing class 3.1A, 3.1B, or 3.1C substances from protected places",
+      "part": "Part 11 Controls relating to adverse effects of unintended ignition of class 2 and 3.1 substances > Subpart 2 Separation requirements for class 2.1.1, 2.1.2, and 3.1 substances located at hazardous substance location",
+      "file": "section-11-34.md"
+    },
+    {
+      "label": "11.35",
+      "ref": "r 11.35",
+      "heading": "Duty to separate tank fill transfer point for class 3.1 substance from protected place",
+      "part": "Part 11 Controls relating to adverse effects of unintended ignition of class 2 and 3.1 substances > Subpart 2 Separation requirements for class 2.1.1, 2.1.2, and 3.1 substances located at hazardous substance location",
+      "file": "section-11-35.md"
+    },
+    {
+      "label": "11.36",
+      "ref": "r 11.36",
+      "heading": "Class 3.1 substance being used or in open package or container to be held in building of certain type",
+      "part": "Part 11 Controls relating to adverse effects of unintended ignition of class 2 and 3.1 substances > Subpart 2 Separation requirements for class 2.1.1, 2.1.2, and 3.1 substances located at hazardous substance location",
+      "file": "section-11-36.md"
+    },
+    {
+      "label": "11.37",
+      "ref": "r 11.37",
+      "heading": "Class 3.1 substance used or stored in package or container in building",
+      "part": "Part 11 Controls relating to adverse effects of unintended ignition of class 2 and 3.1 substances > Subpart 2 Separation requirements for class 2.1.1, 2.1.2, and 3.1 substances located at hazardous substance location",
+      "file": "section-11-37.md"
+    },
+    {
+      "label": "11.38",
+      "ref": "r 11.38",
+      "heading": "Calculation of separation distances for intermediate capacities or intermediate quantities",
+      "part": "Part 11 Controls relating to adverse effects of unintended ignition of class 2 and 3.1 substances > Subpart 3 Calculation of separation distances",
+      "file": "section-11-38.md"
+    },
+    {
+      "label": "11.39",
+      "ref": "r 11.39",
+      "heading": "Additional and modified separation distances or other matters in subparts 1 and 2",
+      "part": "Part 11 Controls relating to adverse effects of unintended ignition of class 2 and 3.1 substances > Subpart 3 Calculation of separation distances",
+      "file": "section-11-39.md"
+    },
+    {
+      "label": "11.40",
+      "ref": "r 11.40",
+      "heading": "Prescribed requirements relating to exemption from required separation distances or other matters in subparts 1 and 2",
+      "part": "Part 11 Controls relating to adverse effects of unintended ignition of class 2 and 3.1 substances > Subpart 3 Calculation of separation distances",
+      "file": "section-11-40.md"
+    },
+    {
+      "label": "11.41",
+      "ref": "r 11.41",
+      "heading": "Restrictions on delivery of LPG, propane, butane, or isobutane",
+      "part": "Part 11 Controls relating to adverse effects of unintended ignition of class 2 and 3.1 substances > Subpart 4 Additional controls for LPG, propane, butane, and isobutane",
+      "file": "section-11-41.md"
+    },
+    {
+      "label": "11.42",
+      "ref": "r 11.42",
+      "heading": "Maximum quantities of LPG, propane, butane, or isobutane for indoor storage and use",
+      "part": "Part 11 Controls relating to adverse effects of unintended ignition of class 2 and 3.1 substances > Subpart 4 Additional controls for LPG, propane, butane, and isobutane",
+      "file": "section-11-42.md"
+    },
+    {
+      "label": "11.43",
+      "ref": "r 11.43",
+      "heading": "Compliance checking and validation of controls required for LPG, propane, butane, or isobutane at hazardous substance location",
+      "part": "Part 11 Controls relating to adverse effects of unintended ignition of class 2 and 3.1 substances > Subpart 4 Additional controls for LPG, propane, butane, and isobutane",
+      "file": "section-11-43.md"
+    },
+    {
+      "label": "12.1",
+      "ref": "r 12.1",
+      "heading": "Interpretation",
+      "part": "Part 12 Class 5 substances",
+      "file": "section-12-1.md"
+    },
+    {
+      "label": "12.2",
+      "ref": "r 12.2",
+      "heading": "General limits on class 5.1.1 and 5.1.2 substances",
+      "part": "Part 12 Class 5 substances > Subpart 1 Controls on class 5.1.1 and 5.1.2 substances",
+      "file": "section-12-2.md"
+    },
+    {
+      "label": "12.3",
+      "ref": "r 12.3",
+      "heading": "Substances that must be secured",
+      "part": "Part 12 Class 5 substances > Subpart 1 Controls on class 5.1.1 and 5.1.2 substances",
+      "file": "section-12-3.md"
+    },
+    {
+      "label": "12.4",
+      "ref": "r 12.4",
+      "heading": "Methods by which certain requirements may be met",
+      "part": "Part 12 Class 5 substances > Subpart 1 Controls on class 5.1.1 and 5.1.2 substances",
+      "file": "section-12-4.md"
+    },
+    {
+      "label": "12.5",
+      "ref": "r 12.5",
+      "heading": "Requirements to reduce likelihood of unintended combustion or explosion of class 5.1.1 or 5.1.2 substance",
+      "part": "Part 12 Class 5 substances > Subpart 1 Controls on class 5.1.1 and 5.1.2 substances",
+      "file": "section-12-5.md"
+    },
+    {
+      "label": "12.6",
+      "ref": "r 12.6",
+      "heading": "Duty of PCBU to ensure personal protective equipment used",
+      "part": "Part 12 Class 5 substances > Subpart 1 Controls on class 5.1.1 and 5.1.2 substances",
+      "file": "section-12-6.md"
+    },
+    {
+      "label": "12.7",
+      "ref": "r 12.7",
+      "heading": "Requirements to control adverse effects of spills or failure of containers",
+      "part": "Part 12 Class 5 substances > Subpart 1 Controls on class 5.1.1 and 5.1.2 substances",
+      "file": "section-12-7.md"
+    },
+    {
+      "label": "12.8",
+      "ref": "r 12.8",
+      "heading": "Duty of PCBU to establish hazardous substance location where class 5.1.1 and 5.1.2 substances present",
+      "part": "Part 12 Class 5 substances > Subpart 2 Controls on workplace where class 5.1.1 and 5.1.2 substances present",
+      "file": "section-12-8.md"
+    },
+    {
+      "label": "12.9",
+      "ref": "r 12.9",
+      "heading": "Duty of PCBU to reduce likelihood of unintended ignition where class 5.1.1 and 5.1.2 substances present at hazardous substance location",
+      "part": "Part 12 Class 5 substances > Subpart 2 Controls on workplace where class 5.1.1 and 5.1.2 substances present",
+      "file": "section-12-9.md"
+    },
+    {
+      "label": "12.10",
+      "ref": "r 12.10",
+      "heading": "Additional duties of PCBU relating to hazardous substance location where class 5.1.1 or 5.1.2 substance are manufactured or used",
+      "part": "Part 12 Class 5 substances > Subpart 2 Controls on workplace where class 5.1.1 and 5.1.2 substances present",
+      "file": "section-12-10.md"
+    },
+    {
+      "label": "12.11",
+      "ref": "r 12.11",
+      "heading": "Requirements where combustion intended or contact with incompatible substances, ignition sources, or exposure to temperature anticipated",
+      "part": "Part 12 Class 5 substances > Subpart 2 Controls on workplace where class 5.1.1 and 5.1.2 substances present",
+      "file": "section-12-11.md"
+    },
+    {
+      "label": "12.12",
+      "ref": "r 12.12",
+      "heading": "Duty of PCBU to control adverse effects of unintended combustion or explosion",
+      "part": "Part 12 Class 5 substances > Subpart 2 Controls on workplace where class 5.1.1 and 5.1.2 substances present",
+      "file": "section-12-12.md"
+    },
+    {
+      "label": "12.13",
+      "ref": "r 12.13",
+      "heading": "Requirement to have secondary containment system for pooling substances",
+      "part": "Part 12 Class 5 substances > Subpart 2 Controls on workplace where class 5.1.1 and 5.1.2 substances present",
+      "file": "section-12-13.md"
+    },
+    {
+      "label": "12.14",
+      "ref": "r 12.14",
+      "heading": "Requirements for surface containers of up to 60 L",
+      "part": "Part 12 Class 5 substances > Subpart 2 Controls on workplace where class 5.1.1 and 5.1.2 substances present",
+      "file": "section-12-14.md"
+    },
+    {
+      "label": "12.15",
+      "ref": "r 12.15",
+      "heading": "Requirements for surface containers of more than 60 L and up to 450 L",
+      "part": "Part 12 Class 5 substances > Subpart 2 Controls on workplace where class 5.1.1 and 5.1.2 substances present",
+      "file": "section-12-15.md"
+    },
+    {
+      "label": "12.16",
+      "ref": "r 12.16",
+      "heading": "Requirements for surface containers of more than 450 L",
+      "part": "Part 12 Class 5 substances > Subpart 2 Controls on workplace where class 5.1.1 and 5.1.2 substances present",
+      "file": "section-12-16.md"
+    },
+    {
+      "label": "12.17",
+      "ref": "r 12.17",
+      "heading": "Requirement to have compliance certificate for hazardous substance location",
+      "part": "Part 12 Class 5 substances > Subpart 2 Controls on workplace where class 5.1.1 and 5.1.2 substances present",
+      "file": "section-12-17.md"
+    },
+    {
+      "label": "12.18",
+      "ref": "r 12.18",
+      "heading": "Matters to be certified for hazardous substance location where containers kept closed at all times or containers designed to be vented",
+      "part": "Part 12 Class 5 substances > Subpart 2 Controls on workplace where class 5.1.1 and 5.1.2 substances present",
+      "file": "section-12-18.md"
+    },
+    {
+      "label": "12.19",
+      "ref": "r 12.19",
+      "heading": "Matters to be certified for hazardous substance location where class 5.1.1 or 5.1.2 substances manufactured or used",
+      "part": "Part 12 Class 5 substances > Subpart 2 Controls on workplace where class 5.1.1 and 5.1.2 substances present",
+      "file": "section-12-19.md"
+    },
+    {
+      "label": "12.20",
+      "ref": "r 12.20",
+      "heading": "Duty of PCBU relating to transit depot where class 5.1.1 or 5.1.2 substances present",
+      "part": "Part 12 Class 5 substances > Subpart 2 Controls on workplace where class 5.1.1 and 5.1.2 substances present",
+      "file": "section-12-20.md"
+    },
+    {
+      "label": "12.21",
+      "ref": "r 12.21",
+      "heading": "Overview of subpart 3",
+      "part": "Part 12 Class 5 substances > Subpart 3 Controls on class 5.2 substances",
+      "file": "section-12-21.md"
+    },
+    {
+      "label": "12.22",
+      "ref": "r 12.22",
+      "heading": "Interpretation",
+      "part": "Part 12 Class 5 substances > Subpart 3 Controls on class 5.2 substances",
+      "file": "section-12-22.md"
+    },
+    {
+      "label": "12.23",
+      "ref": "r 12.23",
+      "heading": "General limits on class 5.2 substances",
+      "part": "Part 12 Class 5 substances > Subpart 3 Controls on class 5.2 substances",
+      "file": "section-12-23.md"
+    },
+    {
+      "label": "12.24",
+      "ref": "r 12.24",
+      "heading": "Substances that must be secured",
+      "part": "Part 12 Class 5 substances > Subpart 3 Controls on class 5.2 substances",
+      "file": "section-12-24.md"
+    },
+    {
+      "label": "12.25",
+      "ref": "r 12.25",
+      "heading": "Methods by which certain requirements may be met",
+      "part": "Part 12 Class 5 substances > Subpart 3 Controls on class 5.2 substances",
+      "file": "section-12-25.md"
+    },
+    {
+      "label": "12.26",
+      "ref": "r 12.26",
+      "heading": "Requirements to reduce likelihood of unintended combustion or explosion of class 5.2 substances",
+      "part": "Part 12 Class 5 substances > Subpart 3 Controls on class 5.2 substances",
+      "file": "section-12-26.md"
+    },
+    {
+      "label": "12.27",
+      "ref": "r 12.27",
+      "heading": "Limits on temperature",
+      "part": "Part 12 Class 5 substances > Subpart 3 Controls on class 5.2 substances",
+      "file": "section-12-27.md"
+    },
+    {
+      "label": "12.28",
+      "ref": "r 12.28",
+      "heading": "Limits on impact or pressure shock",
+      "part": "Part 12 Class 5 substances > Subpart 3 Controls on class 5.2 substances",
+      "file": "section-12-28.md"
+    },
+    {
+      "label": "12.29",
+      "ref": "r 12.29",
+      "heading": "Duty of PCBU to ensure personal protective equipment used",
+      "part": "Part 12 Class 5 substances > Subpart 3 Controls on class 5.2 substances",
+      "file": "section-12-29.md"
+    },
+    {
+      "label": "12.30",
+      "ref": "r 12.30",
+      "heading": "Requirements where contact with incompatible substances or ignition, impact, or pressure shock sources intended or anticipated",
+      "part": "Part 12 Class 5 substances > Subpart 3 Controls on class 5.2 substances",
+      "file": "section-12-30.md"
+    },
+    {
+      "label": "12.31",
+      "ref": "r 12.31",
+      "heading": "Requirement to control adverse effects of spillage or failure of containers",
+      "part": "Part 12 Class 5 substances > Subpart 3 Controls on class 5.2 substances",
+      "file": "section-12-31.md"
+    },
+    {
+      "label": "12.32",
+      "ref": "r 12.32",
+      "heading": "Controls on class 5.2A substances",
+      "part": "Part 12 Class 5 substances > Subpart 3 Controls on class 5.2 substances",
+      "file": "section-12-32.md"
+    },
+    {
+      "label": "12.33",
+      "ref": "r 12.33",
+      "heading": "Controls on class 5.2B, 5.2C, 5.2D, 5.2E, or 5.2F substances",
+      "part": "Part 12 Class 5 substances > Subpart 3 Controls on class 5.2 substances",
+      "file": "section-12-33.md"
+    },
+    {
+      "label": "12.34",
+      "ref": "r 12.34",
+      "heading": "Duty of PCBU to establish hazardous substance location where class 5.2 substance present",
+      "part": "Part 12 Class 5 substances > Subpart 3 Controls on class 5.2 substances",
+      "file": "section-12-34.md"
+    },
+    {
+      "label": "12.35",
+      "ref": "r 12.35",
+      "heading": "Duty of PCBU to reduce likelihood of unintended combustion or explosion where class 5.2 substance present at hazardous substance location",
+      "part": "Part 12 Class 5 substances > Subpart 3 Controls on class 5.2 substances",
+      "file": "section-12-35.md"
+    },
+    {
+      "label": "12.36",
+      "ref": "r 12.36",
+      "heading": "Additional duties of PCBU relating to hazardous substance location where class 5.2 substances are manufactured or used",
+      "part": "Part 12 Class 5 substances > Subpart 3 Controls on class 5.2 substances",
+      "file": "section-12-36.md"
+    },
+    {
+      "label": "12.37",
+      "ref": "r 12.37",
+      "heading": "Duty of PCBU to control adverse effects of unintended combustion or explosion",
+      "part": "Part 12 Class 5 substances > Subpart 3 Controls on class 5.2 substances",
+      "file": "section-12-37.md"
+    },
+    {
+      "label": "12.38",
+      "ref": "r 12.38",
+      "heading": "Requirement to have secondary containment system for pooling substances",
+      "part": "Part 12 Class 5 substances > Subpart 3 Controls on class 5.2 substances",
+      "file": "section-12-38.md"
+    },
+    {
+      "label": "12.39",
+      "ref": "r 12.39",
+      "heading": "Requirements for surface containers of up to 60 L",
+      "part": "Part 12 Class 5 substances > Subpart 3 Controls on class 5.2 substances",
+      "file": "section-12-39.md"
+    },
+    {
+      "label": "12.40",
+      "ref": "r 12.40",
+      "heading": "Requirements for surface containers of more than 60 L and up to 450 L",
+      "part": "Part 12 Class 5 substances > Subpart 3 Controls on class 5.2 substances",
+      "file": "section-12-40.md"
+    },
+    {
+      "label": "12.41",
+      "ref": "r 12.41",
+      "heading": "Requirements for surface containers of more than 450 L",
+      "part": "Part 12 Class 5 substances > Subpart 3 Controls on class 5.2 substances",
+      "file": "section-12-41.md"
+    },
+    {
+      "label": "12.42",
+      "ref": "r 12.42",
+      "heading": "Requirement to have compliance certificate for hazardous substance location",
+      "part": "Part 12 Class 5 substances > Subpart 3 Controls on class 5.2 substances",
+      "file": "section-12-42.md"
+    },
+    {
+      "label": "12.43",
+      "ref": "r 12.43",
+      "heading": "Matters to be certified for hazardous substance location where containers kept closed at all times or containers designed to be vented",
+      "part": "Part 12 Class 5 substances > Subpart 3 Controls on class 5.2 substances",
+      "file": "section-12-43.md"
+    },
+    {
+      "label": "12.44",
+      "ref": "r 12.44",
+      "heading": "Matters to be certified for hazardous substance location where class 5.2 substances manufactured or used",
+      "part": "Part 12 Class 5 substances > Subpart 3 Controls on class 5.2 substances",
+      "file": "section-12-44.md"
+    },
+    {
+      "label": "12.45",
+      "ref": "r 12.45",
+      "heading": "Requirements for securing class 5.2 substance",
+      "part": "Part 12 Class 5 substances > Subpart 3 Controls on class 5.2 substances",
+      "file": "section-12-45.md"
+    },
+    {
+      "label": "12.46",
+      "ref": "r 12.46",
+      "heading": "Requirements for transit depot",
+      "part": "Part 12 Class 5 substances > Subpart 3 Controls on class 5.2 substances",
+      "file": "section-12-46.md"
+    },
+    {
+      "label": "13.1",
+      "ref": "r 13.1",
+      "heading": "Interpretation",
+      "part": "Part 13 Class 6 and 8 substances",
+      "file": "section-13-1.md"
+    },
+    {
+      "label": "13.2",
+      "ref": "r 13.2",
+      "heading": "Exemption of anhydrous ammonia",
+      "part": "Part 13 Class 6 and 8 substances",
+      "file": "section-13-2.md"
+    },
+    {
+      "label": "13.3",
+      "ref": "r 13.3",
+      "heading": "Duty of PCBU to keep record of application of certain class 6 and 8 substances",
+      "part": "Part 13 Class 6 and 8 substances",
+      "file": "section-13-3.md"
+    },
+    {
+      "label": "13.4",
+      "ref": "r 13.4",
+      "heading": "Matters to be included in record kept by PCBU",
+      "part": "Part 13 Class 6 and 8 substances",
+      "file": "section-13-4.md"
+    },
+    {
+      "label": "13.5",
+      "ref": "r 13.5",
+      "heading": "Additional recording and notification requirements when sodium fluoroacetate present",
+      "part": "Part 13 Class 6 and 8 substances",
+      "file": "section-13-5.md"
+    },
+    {
+      "label": "13.6",
+      "ref": "r 13.6",
+      "heading": "Importation of sodium fluoroacetate",
+      "part": "Part 13 Class 6 and 8 substances",
+      "file": "section-13-6.md"
+    },
+    {
+      "label": "13.7",
+      "ref": "r 13.7",
+      "heading": "Duty of PCBU to ensure equipment is appropriate",
+      "part": "Part 13 Class 6 and 8 substances",
+      "file": "section-13-7.md"
+    },
+    {
+      "label": "13.8",
+      "ref": "r 13.8",
+      "heading": "Use of personal protective equipment when working with class 6 or 8 substances",
+      "part": "Part 13 Class 6 and 8 substances",
+      "file": "section-13-8.md"
+    },
+    {
+      "label": "13.9",
+      "ref": "r 13.9",
+      "heading": "Certain substances to be under personal control of certified handler or secured",
+      "part": "Part 13 Class 6 and 8 substances",
+      "file": "section-13-9.md"
+    },
+    {
+      "label": "13.10",
+      "ref": "r 13.10",
+      "heading": "Substances not requiring a certified handler to be secured",
+      "part": "Part 13 Class 6 and 8 substances",
+      "file": "section-13-10.md"
+    },
+    {
+      "label": "13.11",
+      "ref": "r 13.11",
+      "heading": "Exception for transportation of packaged substances",
+      "part": "Part 13 Class 6 and 8 substances",
+      "file": "section-13-11.md"
+    },
+    {
+      "label": "13.12",
+      "ref": "r 13.12",
+      "heading": "Licence required for possession of certain class 6 substances",
+      "part": "Part 13 Class 6 and 8 substances",
+      "file": "section-13-12.md"
+    },
+    {
+      "label": "13.13",
+      "ref": "r 13.13",
+      "heading": "Licence required for supply and acquisition of certain class 6 substances",
+      "part": "Part 13 Class 6 and 8 substances",
+      "file": "section-13-13.md"
+    },
+    {
+      "label": "13.14",
+      "ref": "r 13.14",
+      "heading": "Carriage of certain class 6 and 8 substances on passenger service vehicles",
+      "part": "Part 13 Class 6 and 8 substances",
+      "file": "section-13-14.md"
+    },
+    {
+      "label": "13.15",
+      "ref": "r 13.15",
+      "heading": "Additional restrictions relating to transport of pesticide",
+      "part": "Part 13 Class 6 and 8 substances",
+      "file": "section-13-15.md"
+    },
+    {
+      "label": "13.16",
+      "ref": "r 13.16",
+      "heading": "Additional restrictions relating to transport of certain vertebrate toxic agents and fumigants",
+      "part": "Part 13 Class 6 and 8 substances",
+      "file": "section-13-16.md"
+    },
+    {
+      "label": "13.17",
+      "ref": "r 13.17",
+      "heading": "Prohibition on use of class 6 substance in excess of tolerable exposure limit",
+      "part": "Part 13 Class 6 and 8 substances",
+      "file": "section-13-17.md"
+    },
+    {
+      "label": "13.18",
+      "ref": "r 13.18",
+      "heading": "Duty of PCBU to ensure prescribed exposure standards for class 6 substances not exceeded",
+      "part": "Part 13 Class 6 and 8 substances",
+      "file": "section-13-18.md"
+    },
+    {
+      "label": "13.19",
+      "ref": "r 13.19",
+      "heading": "Signage requirements for vertebrate toxic agents",
+      "part": "Part 13 Class 6 and 8 substances",
+      "file": "section-13-19.md"
+    },
+    {
+      "label": "13.20",
+      "ref": "r 13.20",
+      "heading": "Requirements for aircraft carrying out aerial application of vertebrate toxic agents",
+      "part": "Part 13 Class 6 and 8 substances",
+      "file": "section-13-20.md"
+    },
+    {
+      "label": "13.21",
+      "ref": "r 13.21",
+      "heading": "Restricted access to vicinity in which certain vertebrate toxic agents applied",
+      "part": "Part 13 Class 6 and 8 substances",
+      "file": "section-13-21.md"
+    },
+    {
+      "label": "13.22",
+      "ref": "r 13.22",
+      "heading": "Duties of PCBU with management or control of work using antifouling paints",
+      "part": "Part 13 Class 6 and 8 substances",
+      "file": "section-13-22.md"
+    },
+    {
+      "label": "13.23",
+      "ref": "r 13.23",
+      "heading": "WorkSafe may set restricted entry intervals for pesticide",
+      "part": "Part 13 Class 6 and 8 substances",
+      "file": "section-13-23.md"
+    },
+    {
+      "label": "13.24",
+      "ref": "r 13.24",
+      "heading": "Duty of PCBU to ensure restricted entry intervals complied with",
+      "part": "Part 13 Class 6 and 8 substances",
+      "file": "section-13-24.md"
+    },
+    {
+      "label": "13.25",
+      "ref": "r 13.25",
+      "heading": "Duty of PCBU relating to signage for pesticide applied in indoor environment",
+      "part": "Part 13 Class 6 and 8 substances",
+      "file": "section-13-25.md"
+    },
+    {
+      "label": "13.26",
+      "ref": "r 13.26",
+      "heading": "Storage of certain class 6 and 8 substances not located at hazardous substance location",
+      "part": "Part 13 Class 6 and 8 substances",
+      "file": "section-13-26.md"
+    },
+    {
+      "label": "13.27",
+      "ref": "r 13.27",
+      "heading": "Requirements applicable to farms",
+      "part": "Part 13 Class 6 and 8 substances",
+      "file": "section-13-27.md"
+    },
+    {
+      "label": "13.28",
+      "ref": "r 13.28",
+      "heading": "Controls on transit depots where class 6 or 8 substances present",
+      "part": "Part 13 Class 6 and 8 substances",
+      "file": "section-13-28.md"
+    },
+    {
+      "label": "13.29",
+      "ref": "r 13.29",
+      "heading": "Duty of PCBU relating to segregation of class 6 and 8 substances",
+      "part": "Part 13 Class 6 and 8 substances",
+      "file": "section-13-29.md"
+    },
+    {
+      "label": "13.30",
+      "ref": "r 13.30",
+      "heading": "Requirement to have secondary containment system for pooling substances",
+      "part": "Part 13 Class 6 and 8 substances",
+      "file": "section-13-30.md"
+    },
+    {
+      "label": "13.31",
+      "ref": "r 13.31",
+      "heading": "Requirements for surface containers of up to 60 L",
+      "part": "Part 13 Class 6 and 8 substances",
+      "file": "section-13-31.md"
+    },
+    {
+      "label": "13.32",
+      "ref": "r 13.32",
+      "heading": "Requirements for surface containers of more than 60 L and up to 450 L",
+      "part": "Part 13 Class 6 and 8 substances",
+      "file": "section-13-32.md"
+    },
+    {
+      "label": "13.33",
+      "ref": "r 13.33",
+      "heading": "Requirements for surface containers of more than 450 L",
+      "part": "Part 13 Class 6 and 8 substances",
+      "file": "section-13-33.md"
+    },
+    {
+      "label": "13.34",
+      "ref": "r 13.34",
+      "heading": "Duty of PCBU to establish hazardous substance location where certain class 6 or 8 substances present",
+      "part": "Part 13 Class 6 and 8 substances",
+      "file": "section-13-34.md"
+    },
+    {
+      "label": "13.35",
+      "ref": "r 13.35",
+      "heading": "Requirements for stores other than indoor storage cabinets",
+      "part": "Part 13 Class 6 and 8 substances",
+      "file": "section-13-35.md"
+    },
+    {
+      "label": "13.36",
+      "ref": "r 13.36",
+      "heading": "Requirements for indoor storage cabinets for class 6 substances",
+      "part": "Part 13 Class 6 and 8 substances",
+      "file": "section-13-36.md"
+    },
+    {
+      "label": "13.37",
+      "ref": "r 13.37",
+      "heading": "Requirements for indoor storage cabinets for class 8 substances",
+      "part": "Part 13 Class 6 and 8 substances",
+      "file": "section-13-37.md"
+    },
+    {
+      "label": "13.38",
+      "ref": "r 13.38",
+      "heading": "Compliance certificate required for hazardous substance location",
+      "part": "Part 13 Class 6 and 8 substances",
+      "file": "section-13-38.md"
+    },
+    {
+      "label": "13.39",
+      "ref": "r 13.39",
+      "heading": "Matters to be certified for hazardous substance location where class 6 or 8 substances are present",
+      "part": "Part 13 Class 6 and 8 substances",
+      "file": "section-13-39.md"
+    },
+    {
+      "label": "13.40",
+      "ref": "r 13.40",
+      "heading": "Measurement of separation distance",
+      "part": "Part 13 Class 6 and 8 substances",
+      "file": "section-13-40.md"
+    },
+    {
+      "label": "13.41",
+      "ref": "r 13.41",
+      "heading": "Minimum separation between protected places and hazardous substance locations containing packaged class 6.1 substances",
+      "part": "Part 13 Class 6 and 8 substances",
+      "file": "section-13-41.md"
+    },
+    {
+      "label": "13.42",
+      "ref": "r 13.42",
+      "heading": "Minimum separation between public places and hazardous substance locations containing packaged class 6.1 substances",
+      "part": "Part 13 Class 6 and 8 substances",
+      "file": "section-13-42.md"
+    },
+    {
+      "label": "13.43",
+      "ref": "r 13.43",
+      "heading": "Minimum separation between protected places and hazardous substance locations containing packaged class 8.2A or 8.2B substances",
+      "part": "Part 13 Class 6 and 8 substances",
+      "file": "section-13-43.md"
+    },
+    {
+      "label": "13.43A",
+      "ref": "r 13.43A",
+      "heading": "Reduction of separation distances required by regulations 13.41 and 13.43",
+      "part": "Part 13 Class 6 and 8 substances",
+      "file": "section-13-43a.md"
+    },
+    {
+      "label": "13.44",
+      "ref": "r 13.44",
+      "heading": "Application for exemption from certain requirements",
+      "part": "Part 13 Class 6 and 8 substances",
+      "file": "section-13-44.md"
+    },
+    {
+      "label": "13.45",
+      "ref": "r 13.45",
+      "heading": "Additional emergency management requirements",
+      "part": "Part 13 Class 6 and 8 substances",
+      "file": "section-13-45.md"
+    },
+    {
+      "label": "13.46",
+      "ref": "r 13.46",
+      "heading": "Additional and modified requirements in safe work instrument",
+      "part": "Part 13 Class 6 and 8 substances",
+      "file": "section-13-46.md"
+    },
+    {
+      "label": "14.1",
+      "ref": "r 14.1",
+      "heading": "Additional controls for fumigants",
+      "part": "Part 14 Fumigants",
+      "file": "section-14-1.md"
+    },
+    {
+      "label": "14.2",
+      "ref": "r 14.2",
+      "heading": "Interpretation",
+      "part": "Part 14 Fumigants",
+      "file": "section-14-2.md"
+    },
+    {
+      "label": "14.3",
+      "ref": "r 14.3",
+      "heading": "Fumigants under personal control of certified handler",
+      "part": "Part 14 Fumigants > Subpart 1 Certified handler and controlled substance licence requirements",
+      "file": "section-14-3.md"
+    },
+    {
+      "label": "14.4",
+      "ref": "r 14.4",
+      "heading": "Additional fumigants under personal control of certified handler",
+      "part": "Part 14 Fumigants > Subpart 1 Certified handler and controlled substance licence requirements",
+      "file": "section-14-4.md"
+    },
+    {
+      "label": "14.5",
+      "ref": "r 14.5",
+      "heading": "Exception for transportation of packaged fumigants",
+      "part": "Part 14 Fumigants > Subpart 1 Certified handler and controlled substance licence requirements",
+      "file": "section-14-5.md"
+    },
+    {
+      "label": "14.6",
+      "ref": "r 14.6",
+      "heading": "Licence required for possession of fumigant",
+      "part": "Part 14 Fumigants > Subpart 1 Certified handler and controlled substance licence requirements",
+      "file": "section-14-6.md"
+    },
+    {
+      "label": "14.7",
+      "ref": "r 14.7",
+      "heading": "Notification of intended fumigation",
+      "part": "Part 14 Fumigants > Subpart 2 Notification and signage",
+      "file": "section-14-7.md"
+    },
+    {
+      "label": "14.8",
+      "ref": "r 14.8",
+      "heading": "Timing of notification of intended fumigation",
+      "part": "Part 14 Fumigants > Subpart 2 Notification and signage",
+      "file": "section-14-8.md"
+    },
+    {
+      "label": "14.9",
+      "ref": "r 14.9",
+      "heading": "Application of regulation 14.10",
+      "part": "Part 14 Fumigants > Subpart 2 Notification and signage",
+      "file": "section-14-9.md"
+    },
+    {
+      "label": "14.10",
+      "ref": "r 14.10",
+      "heading": "PCBU must erect signs",
+      "part": "Part 14 Fumigants > Subpart 2 Notification and signage",
+      "file": "section-14-10.md"
+    },
+    {
+      "label": "14.11",
+      "ref": "r 14.11",
+      "heading": "Shipping container under fumigation must not be moved",
+      "part": "Part 14 Fumigants > Subpart 3 Operational requirements",
+      "file": "section-14-11.md"
+    },
+    {
+      "label": "14.12",
+      "ref": "r 14.12",
+      "heading": "Restriction on fumigation of shipping containers",
+      "part": "Part 14 Fumigants > Subpart 3 Operational requirements",
+      "file": "section-14-12.md"
+    },
+    {
+      "label": "14.13",
+      "ref": "r 14.13",
+      "heading": "Shipping container must not leak fumigants",
+      "part": "Part 14 Fumigants > Subpart 3 Operational requirements",
+      "file": "section-14-13.md"
+    },
+    {
+      "label": "14.14",
+      "ref": "r 14.14",
+      "heading": "Fumigation cells must not leak fumigants",
+      "part": "Part 14 Fumigants > Subpart 3 Operational requirements",
+      "file": "section-14-14.md"
+    },
+    {
+      "label": "14.15",
+      "ref": "r 14.15",
+      "heading": "Supervision of fumigation",
+      "part": "Part 14 Fumigants > Subpart 3 Operational requirements",
+      "file": "section-14-15.md"
+    },
+    {
+      "label": "14.16",
+      "ref": "r 14.16",
+      "heading": "Ventilation of fumigation area and safety of risk area",
+      "part": "Part 14 Fumigants > Subpart 3 Operational requirements",
+      "file": "section-14-16.md"
+    },
+    {
+      "label": "14.17",
+      "ref": "r 14.17",
+      "heading": "Completion of fumigation and notice of completion",
+      "part": "Part 14 Fumigants > Subpart 3 Operational requirements",
+      "file": "section-14-17.md"
+    },
+    {
+      "label": "14.18",
+      "ref": "r 14.18",
+      "heading": "Requirement to keep record of application",
+      "part": "Part 14 Fumigants > Subpart 4 Record-keeping requirements",
+      "file": "section-14-18.md"
+    },
+    {
+      "label": "14.19",
+      "ref": "r 14.19",
+      "heading": "Additional matters to be included in record if certain fumigants from Ripper range are applied",
+      "part": "Part 14 Fumigants > Subpart 4 Record-keeping requirements",
+      "file": "section-14-19.md"
+    },
+    {
+      "label": "14.20",
+      "ref": "r 14.20",
+      "heading": "Size of application block",
+      "part": "Part 14 Fumigants > Subpart 5 Additional requirements for application of specific fumigants to soil",
+      "file": "section-14-20.md"
+    },
+    {
+      "label": "14.21",
+      "ref": "r 14.21",
+      "heading": "Entry restriction for application block",
+      "part": "Part 14 Fumigants > Subpart 5 Additional requirements for application of specific fumigants to soil",
+      "file": "section-14-21.md"
+    },
+    {
+      "label": "14.22",
+      "ref": "r 14.22",
+      "heading": "PCBU to set buffer zones",
+      "part": "Part 14 Fumigants > Subpart 5 Additional requirements for application of specific fumigants to soil",
+      "file": "section-14-22.md"
+    },
+    {
+      "label": "14.23",
+      "ref": "r 14.23",
+      "heading": "Restrictions on application of fumigant to soil",
+      "part": "Part 14 Fumigants > Subpart 5 Additional requirements for application of specific fumigants to soil",
+      "file": "section-14-23.md"
+    },
+    {
+      "label": "14.24",
+      "ref": "r 14.24",
+      "heading": "Entry restriction for buffer zone",
+      "part": "Part 14 Fumigants > Subpart 5 Additional requirements for application of specific fumigants to soil",
+      "file": "section-14-24.md"
+    },
+    {
+      "label": "14.25",
+      "ref": "r 14.25",
+      "heading": "Application timing and conditions",
+      "part": "Part 14 Fumigants > Subpart 5 Additional requirements for application of specific fumigants to soil",
+      "file": "section-14-25.md"
+    },
+    {
+      "label": "14.26",
+      "ref": "r 14.26",
+      "heading": "Measures required to restrict fumigant emission from treated soil",
+      "part": "Part 14 Fumigants > Subpart 5 Additional requirements for application of specific fumigants to soil",
+      "file": "section-14-26.md"
+    },
+    {
+      "label": "14.27",
+      "ref": "r 14.27",
+      "heading": "Sealing soil after fumigation: Tri-Form 60 and new fumigants",
+      "part": "Part 14 Fumigants > Subpart 5 Additional requirements for application of specific fumigants to soil",
+      "file": "section-14-27.md"
+    },
+    {
+      "label": "14.28",
+      "ref": "r 14.28",
+      "heading": "Sealing soil after fumigation: Ripper range",
+      "part": "Part 14 Fumigants > Subpart 5 Additional requirements for application of specific fumigants to soil",
+      "file": "section-14-28.md"
+    },
+    {
+      "label": "14.29",
+      "ref": "r 14.29",
+      "heading": "Disposal of plastic sheets used for fumigation under sheets",
+      "part": "Part 14 Fumigants > Subpart 5 Additional requirements for application of specific fumigants to soil",
+      "file": "section-14-29.md"
+    },
+    {
+      "label": "14.30",
+      "ref": "r 14.30",
+      "heading": "Fumigation using CytecGas01",
+      "part": "Part 14 Fumigants > Subpart 5 Additional requirements for application of specific fumigants to soil",
+      "file": "section-14-30.md"
+    },
+    {
+      "label": "14.31",
+      "ref": "r 14.31",
+      "heading": "PCBU to develop fumigation management plan",
+      "part": "Part 14 Fumigants > Subpart 5 Additional requirements for application of specific fumigants to soil",
+      "file": "section-14-31.md"
+    },
+    {
+      "label": "14.32",
+      "ref": "r 14.32",
+      "heading": "Interpretation",
+      "part": "Part 14 Fumigants > Subpart 6 Further requirements for uses of methyl bromide",
+      "file": "section-14-32.md"
+    },
+    {
+      "label": "14.33",
+      "ref": "r 14.33",
+      "heading": "Restriction on fumigation",
+      "part": "Part 14 Fumigants > Subpart 6 Further requirements for uses of methyl bromide",
+      "file": "section-14-33.md"
+    },
+    {
+      "label": "14.34",
+      "ref": "r 14.34",
+      "heading": "Requirement to secure place where fumigation carried out",
+      "part": "Part 14 Fumigants > Subpart 6 Further requirements for uses of methyl bromide",
+      "file": "section-14-34.md"
+    },
+    {
+      "label": "14.35",
+      "ref": "r 14.35",
+      "heading": "Requirement to keep records",
+      "part": "Part 14 Fumigants > Subpart 6 Further requirements for uses of methyl bromide",
+      "file": "section-14-35.md"
+    },
+    {
+      "label": "14.36",
+      "ref": "r 14.36",
+      "heading": "Record of 1-hour and 24-hour exposure levels",
+      "part": "Part 14 Fumigants > Subpart 6 Further requirements for uses of methyl bromide",
+      "file": "section-14-36.md"
+    },
+    {
+      "label": "14.37",
+      "ref": "r 14.37",
+      "heading": "Annual monitoring report",
+      "part": "Part 14 Fumigants > Subpart 6 Further requirements for uses of methyl bromide",
+      "file": "section-14-37.md"
+    },
+    {
+      "label": "14.38",
+      "ref": "r 14.38",
+      "heading": "Minimum buffer zone",
+      "part": "Part 14 Fumigants > Subpart 6 Further requirements for uses of methyl bromide",
+      "file": "section-14-38.md"
+    },
+    {
+      "label": "14.39",
+      "ref": "r 14.39",
+      "heading": "Prohibition on use of methyl bromide in excess of tolerable exposure limit",
+      "part": "Part 14 Fumigants > Subpart 6 Further requirements for uses of methyl bromide",
+      "file": "section-14-39.md"
+    },
+    {
+      "label": "14.40",
+      "ref": "r 14.40",
+      "heading": "Requirements for sheets",
+      "part": "Part 14 Fumigants > Subpart 6 Further requirements for uses of methyl bromide",
+      "file": "section-14-40.md"
+    },
+    {
+      "label": "14.41",
+      "ref": "r 14.41",
+      "heading": "Application of methyl bromide by authorised person only",
+      "part": "Part 14 Fumigants > Subpart 6 Further requirements for uses of methyl bromide",
+      "file": "section-14-41.md"
+    },
+    {
+      "label": "14.42",
+      "ref": "r 14.42",
+      "heading": "Duty of PCBU to use sheets for soil fumigation for potato wart",
+      "part": "Part 14 Fumigants > Subpart 6 Further requirements for uses of methyl bromide",
+      "file": "section-14-42.md"
+    },
+    {
+      "label": "14.43",
+      "ref": "r 14.43",
+      "heading": "Duty of PCBU in relation to evacuation and access to site fumigated for potato wart",
+      "part": "Part 14 Fumigants > Subpart 6 Further requirements for uses of methyl bromide",
+      "file": "section-14-43.md"
+    },
+    {
+      "label": "15.1",
+      "ref": "r 15.1",
+      "heading": "Interpretation",
+      "part": "Part 15 Gases under pressure",
+      "file": "section-15-1.md"
+    },
+    {
+      "label": "15.2",
+      "ref": "r 15.2",
+      "heading": "Application of this Part to certain pressure equipment",
+      "part": "Part 15 Gases under pressure",
+      "file": "section-15-2.md"
+    },
+    {
+      "label": "15.3",
+      "ref": "r 15.3",
+      "heading": "Application of this Part to UN Model Regulations cylinders",
+      "part": "Part 15 Gases under pressure",
+      "file": "section-15-3.md"
+    },
+    {
+      "label": "15.4",
+      "ref": "r 15.4",
+      "heading": "Design to withstand maximum developed pressure",
+      "part": "Part 15 Gases under pressure > Subpart 1 Reference temperatures and compatibility",
+      "file": "section-15-4.md"
+    },
+    {
+      "label": "15.4A",
+      "ref": "r 15.4A",
+      "heading": "Alteration of design of gas container",
+      "part": "Part 15 Gases under pressure > Subpart 1 Reference temperatures and compatibility",
+      "file": "section-15-4a.md"
+    },
+    {
+      "label": "15.5",
+      "ref": "r 15.5",
+      "heading": "Compatibility",
+      "part": "Part 15 Gases under pressure > Subpart 1 Reference temperatures and compatibility",
+      "file": "section-15-5.md"
+    },
+    {
+      "label": "15.6",
+      "ref": "r 15.6",
+      "heading": "Application of subpart 2",
+      "part": "Part 15 Gases under pressure > Subpart 2 Refillable cylinders",
+      "file": "section-15-6.md"
+    },
+    {
+      "label": "15.7",
+      "ref": "r 15.7",
+      "heading": "Use and supply of cylinders",
+      "part": "Part 15 Gases under pressure > Subpart 2 Refillable cylinders",
+      "file": "section-15-7.md"
+    },
+    {
+      "label": "15.8",
+      "ref": "r 15.8",
+      "heading": "Design standards for cylinders",
+      "part": "Part 15 Gases under pressure > Subpart 2 Refillable cylinders",
+      "file": "section-15-8.md"
+    },
+    {
+      "label": "15.9",
+      "ref": "r 15.9",
+      "heading": "Design standards for refillable high-pressure fire extinguishers",
+      "part": "Part 15 Gases under pressure > Subpart 2 Refillable cylinders",
+      "file": "section-15-9.md"
+    },
+    {
+      "label": "15.10",
+      "ref": "r 15.10",
+      "heading": "Design standards for cylinder neck threads",
+      "part": "Part 15 Gases under pressure > Subpart 2 Refillable cylinders",
+      "file": "section-15-10.md"
+    },
+    {
+      "label": "15.11",
+      "ref": "r 15.11",
+      "heading": "Materials used for cylinders",
+      "part": "Part 15 Gases under pressure > Subpart 2 Refillable cylinders",
+      "file": "section-15-11.md"
+    },
+    {
+      "label": "15.12",
+      "ref": "r 15.12",
+      "heading": "Cylinders for gases held at cryogenic temperatures",
+      "part": "Part 15 Gases under pressure > Subpart 2 Refillable cylinders",
+      "file": "section-15-12.md"
+    },
+    {
+      "label": "15.13",
+      "ref": "r 15.13",
+      "heading": "Design verification of cylinders",
+      "part": "Part 15 Gases under pressure > Subpart 2 Refillable cylinders",
+      "file": "section-15-13.md"
+    },
+    {
+      "label": "15.14",
+      "ref": "r 15.14",
+      "heading": "Cylinder not to be used beyond specified cylinder life",
+      "part": "Part 15 Gases under pressure > Subpart 2 Refillable cylinders",
+      "file": "section-15-14.md"
+    },
+    {
+      "label": "15.15",
+      "ref": "r 15.15",
+      "heading": "Requirements on manufacture of cylinders",
+      "part": "Part 15 Gases under pressure > Subpart 2 Refillable cylinders",
+      "file": "section-15-15.md"
+    },
+    {
+      "label": "15.16",
+      "ref": "r 15.16",
+      "heading": "Restrictions on, and compliance certificates for, imported cylinders",
+      "part": "Part 15 Gases under pressure > Subpart 2 Refillable cylinders",
+      "file": "section-15-16.md"
+    },
+    {
+      "label": "15.17",
+      "ref": "r 15.17",
+      "heading": "Requirement for pre-commissioning certificate",
+      "part": "Part 15 Gases under pressure > Subpart 2 Refillable cylinders",
+      "file": "section-15-17.md"
+    },
+    {
+      "label": "15.18",
+      "ref": "r 15.18",
+      "heading": "Prescribed requirements for exemption from requirement to obtain certain certificates",
+      "part": "Part 15 Gases under pressure > Subpart 2 Refillable cylinders",
+      "file": "section-15-18.md"
+    },
+    {
+      "label": "15.19",
+      "ref": "r 15.19",
+      "heading": "Issue of pre-commissioning certificate",
+      "part": "Part 15 Gases under pressure > Subpart 2 Refillable cylinders",
+      "file": "section-15-19.md"
+    },
+    {
+      "label": "15.20",
+      "ref": "r 15.20",
+      "heading": "Declining to issue pre-commissioning certificate",
+      "part": "Part 15 Gases under pressure > Subpart 2 Refillable cylinders",
+      "file": "section-15-20.md"
+    },
+    {
+      "label": "15.21",
+      "ref": "r 15.21",
+      "heading": "Application of subpart 3",
+      "part": "Part 15 Gases under pressure > Subpart 3 Low-pressure fire extinguishers",
+      "file": "section-15-21.md"
+    },
+    {
+      "label": "15.22",
+      "ref": "r 15.22",
+      "heading": "Fire extinguisher registration number",
+      "part": "Part 15 Gases under pressure > Subpart 3 Low-pressure fire extinguishers",
+      "file": "section-15-22.md"
+    },
+    {
+      "label": "15.23",
+      "ref": "r 15.23",
+      "heading": "Standards for low-pressure fire extinguishers",
+      "part": "Part 15 Gases under pressure > Subpart 3 Low-pressure fire extinguishers",
+      "file": "section-15-23.md"
+    },
+    {
+      "label": "15.24",
+      "ref": "r 15.24",
+      "heading": "Manufacture of low-pressure fire extinguishers",
+      "part": "Part 15 Gases under pressure > Subpart 3 Low-pressure fire extinguishers",
+      "file": "section-15-24.md"
+    },
+    {
+      "label": "15.25",
+      "ref": "r 15.25",
+      "heading": "Restrictions on import, manufacture, and supply of aerosols",
+      "part": "Part 15 Gases under pressure > Subpart 4 Aerosol dispensers and other non-refillable gas containers",
+      "file": "section-15-25.md"
+    },
+    {
+      "label": "15.26",
+      "ref": "r 15.26",
+      "heading": "Restrictions on import, manufacture, and supply of non-refillable gas containers",
+      "part": "Part 15 Gases under pressure > Subpart 4 Aerosol dispensers and other non-refillable gas containers",
+      "file": "section-15-26.md"
+    },
+    {
+      "label": "15.27",
+      "ref": "r 15.27",
+      "heading": "Restriction on import, manufacture, or supply of cylinder fittings",
+      "part": "Part 15 Gases under pressure > Subpart 5 Cylinder fittings",
+      "file": "section-15-27.md"
+    },
+    {
+      "label": "15.28",
+      "ref": "r 15.28",
+      "heading": "Cylinder valves",
+      "part": "Part 15 Gases under pressure > Subpart 5 Cylinder fittings",
+      "file": "section-15-28.md"
+    },
+    {
+      "label": "15.29",
+      "ref": "r 15.29",
+      "heading": "Outlet connection for cylinder valves",
+      "part": "Part 15 Gases under pressure > Subpart 5 Cylinder fittings",
+      "file": "section-15-29.md"
+    },
+    {
+      "label": "15.30",
+      "ref": "r 15.30",
+      "heading": "Cylinder valve design for particular gases",
+      "part": "Part 15 Gases under pressure > Subpart 5 Cylinder fittings",
+      "file": "section-15-30.md"
+    },
+    {
+      "label": "15.31",
+      "ref": "r 15.31",
+      "heading": "Cylinder overpressure protection for particular gases",
+      "part": "Part 15 Gases under pressure > Subpart 5 Cylinder fittings",
+      "file": "section-15-31.md"
+    },
+    {
+      "label": "15.32",
+      "ref": "r 15.32",
+      "heading": "Gas regulators",
+      "part": "Part 15 Gases under pressure > Subpart 5 Cylinder fittings",
+      "file": "section-15-32.md"
+    },
+    {
+      "label": "15.33",
+      "ref": "r 15.33",
+      "heading": "LPG regulator or LPG automatic changeover device",
+      "part": "Part 15 Gases under pressure > Subpart 5 Cylinder fittings",
+      "file": "section-15-33.md"
+    },
+    {
+      "label": "15.34",
+      "ref": "r 15.34",
+      "heading": "Overfill protection device for LPG cylinders",
+      "part": "Part 15 Gases under pressure > Subpart 5 Cylinder fittings",
+      "file": "section-15-34.md"
+    },
+    {
+      "label": "15.35",
+      "ref": "r 15.35",
+      "heading": "LPG valve outlet adaptors",
+      "part": "Part 15 Gases under pressure > Subpart 5 Cylinder fittings",
+      "file": "section-15-35.md"
+    },
+    {
+      "label": "15.36",
+      "ref": "r 15.36",
+      "heading": "Restrictions on imported and manufactured LPG fittings",
+      "part": "Part 15 Gases under pressure > Subpart 5 Cylinder fittings",
+      "file": "section-15-36.md"
+    },
+    {
+      "label": "15.37",
+      "ref": "r 15.37",
+      "heading": "Compliance certificate for imported and manufactured fittings",
+      "part": "Part 15 Gases under pressure > Subpart 5 Cylinder fittings",
+      "file": "section-15-37.md"
+    },
+    {
+      "label": "15.38",
+      "ref": "r 15.38",
+      "heading": "Duty of compliance certifier in relation to non-compliant fittings",
+      "part": "Part 15 Gases under pressure > Subpart 5 Cylinder fittings",
+      "file": "section-15-38.md"
+    },
+    {
+      "label": "15.39",
+      "ref": "r 15.39",
+      "heading": "Prescribed requirements relating to exemption from compliance certificate for imported and manufactured fittings",
+      "part": "Part 15 Gases under pressure > Subpart 5 Cylinder fittings",
+      "file": "section-15-39.md"
+    },
+    {
+      "label": "15.40",
+      "ref": "r 15.40",
+      "heading": "Markings for cylinders and fire extinguishers",
+      "part": "Part 15 Gases under pressure > Subpart 6 Labelling and marking",
+      "file": "section-15-40.md"
+    },
+    {
+      "label": "15.41",
+      "ref": "r 15.41",
+      "heading": "Additional markings for cylinders containing dry gas",
+      "part": "Part 15 Gases under pressure > Subpart 6 Labelling and marking",
+      "file": "section-15-41.md"
+    },
+    {
+      "label": "15.42",
+      "ref": "r 15.42",
+      "heading": "Additional markings for cylinders containing toxic gas",
+      "part": "Part 15 Gases under pressure > Subpart 6 Labelling and marking",
+      "file": "section-15-42.md"
+    },
+    {
+      "label": "15.43",
+      "ref": "r 15.43",
+      "heading": "Marking size requirements",
+      "part": "Part 15 Gases under pressure > Subpart 6 Labelling and marking",
+      "file": "section-15-43.md"
+    },
+    {
+      "label": "15.44",
+      "ref": "r 15.44",
+      "heading": "Tampering etc with markings on cylinder, cylinder fittings, or fire extinguisher",
+      "part": "Part 15 Gases under pressure > Subpart 6 Labelling and marking",
+      "file": "section-15-44.md"
+    },
+    {
+      "label": "15.45",
+      "ref": "r 15.45",
+      "heading": "Cylinder valve markings",
+      "part": "Part 15 Gases under pressure > Subpart 6 Labelling and marking",
+      "file": "section-15-45.md"
+    },
+    {
+      "label": "15.46",
+      "ref": "r 15.46",
+      "heading": "Cylinder regulator markings",
+      "part": "Part 15 Gases under pressure > Subpart 6 Labelling and marking",
+      "file": "section-15-46.md"
+    },
+    {
+      "label": "15.47",
+      "ref": "r 15.47",
+      "heading": "Cylinder adaptor markings",
+      "part": "Part 15 Gases under pressure > Subpart 6 Labelling and marking",
+      "file": "section-15-47.md"
+    },
+    {
+      "label": "15.48",
+      "ref": "r 15.48",
+      "heading": "Markings for LPG automatic changeover devices",
+      "part": "Part 15 Gases under pressure > Subpart 6 Labelling and marking",
+      "file": "section-15-48.md"
+    },
+    {
+      "label": "15.49",
+      "ref": "r 15.49",
+      "heading": "Marking of fittings",
+      "part": "Part 15 Gases under pressure > Subpart 6 Labelling and marking",
+      "file": "section-15-49.md"
+    },
+    {
+      "label": "15.50",
+      "ref": "r 15.50",
+      "heading": "Marking of aerosols",
+      "part": "Part 15 Gases under pressure > Subpart 6 Labelling and marking",
+      "file": "section-15-50.md"
+    },
+    {
+      "label": "15.51",
+      "ref": "r 15.51",
+      "heading": "Marking of non-refillable gas containers",
+      "part": "Part 15 Gases under pressure > Subpart 6 Labelling and marking",
+      "file": "section-15-51.md"
+    },
+    {
+      "label": "15.52",
+      "ref": "r 15.52",
+      "heading": "Authorisation of test stations",
+      "part": "Part 15 Gases under pressure > Subpart 7 Testing of cylinders and fittings",
+      "file": "section-15-52.md"
+    },
+    {
+      "label": "15.53",
+      "ref": "r 15.53",
+      "heading": "Register of test stations",
+      "part": "Part 15 Gases under pressure > Subpart 7 Testing of cylinders and fittings",
+      "file": "section-15-53.md"
+    },
+    {
+      "label": "15.54",
+      "ref": "r 15.54",
+      "heading": "Suspension of test station authorisation",
+      "part": "Part 15 Gases under pressure > Subpart 7 Testing of cylinders and fittings",
+      "file": "section-15-54.md"
+    },
+    {
+      "label": "15.55",
+      "ref": "r 15.55",
+      "heading": "Cancellation of test station authorisation",
+      "part": "Part 15 Gases under pressure > Subpart 7 Testing of cylinders and fittings",
+      "file": "section-15-55.md"
+    },
+    {
+      "label": "15.56",
+      "ref": "r 15.56",
+      "heading": "Periodic tests",
+      "part": "Part 15 Gases under pressure > Subpart 7 Testing of cylinders and fittings",
+      "file": "section-15-56.md"
+    },
+    {
+      "label": "15.57",
+      "ref": "r 15.57",
+      "heading": "Other requirements of test stations",
+      "part": "Part 15 Gases under pressure > Subpart 7 Testing of cylinders and fittings",
+      "file": "section-15-57.md"
+    },
+    {
+      "label": "15.58",
+      "ref": "r 15.58",
+      "heading": "Consequences of test failure",
+      "part": "Part 15 Gases under pressure > Subpart 7 Testing of cylinders and fittings",
+      "file": "section-15-58.md"
+    },
+    {
+      "label": "15.59",
+      "ref": "r 15.59",
+      "heading": "Periodic testing of LPG valve and pressure relief device",
+      "part": "Part 15 Gases under pressure > Subpart 7 Testing of cylinders and fittings",
+      "file": "section-15-59.md"
+    },
+    {
+      "label": "15.60",
+      "ref": "r 15.60",
+      "heading": "Test station may mark cylinder to make it compliant",
+      "part": "Part 15 Gases under pressure > Subpart 7 Testing of cylinders and fittings",
+      "file": "section-15-60.md"
+    },
+    {
+      "label": "15.61",
+      "ref": "r 15.61",
+      "heading": "Restrictions on charging cylinders",
+      "part": "Part 15 Gases under pressure > Subpart 8 Charging gas containers and tank wagons, and cylinder repairs",
+      "file": "section-15-61.md"
+    },
+    {
+      "label": "15.62",
+      "ref": "r 15.62",
+      "heading": "Restriction on charging aerosol containers",
+      "part": "Part 15 Gases under pressure > Subpart 8 Charging gas containers and tank wagons, and cylinder repairs",
+      "file": "section-15-62.md"
+    },
+    {
+      "label": "15.63",
+      "ref": "r 15.63",
+      "heading": "Restriction on charging non-refillable gas containers with certain gases",
+      "part": "Part 15 Gases under pressure > Subpart 8 Charging gas containers and tank wagons, and cylinder repairs",
+      "file": "section-15-63.md"
+    },
+    {
+      "label": "15.64",
+      "ref": "r 15.64",
+      "heading": "Restriction on persons who may charge gas containers",
+      "part": "Part 15 Gases under pressure > Subpart 8 Charging gas containers and tank wagons, and cylinder repairs",
+      "file": "section-15-64.md"
+    },
+    {
+      "label": "15.65",
+      "ref": "r 15.65",
+      "heading": "Approved fillers",
+      "part": "Part 15 Gases under pressure > Subpart 8 Charging gas containers and tank wagons, and cylinder repairs",
+      "file": "section-15-65.md"
+    },
+    {
+      "label": "15.66",
+      "ref": "r 15.66",
+      "heading": "Compliance certificate for approved fillers",
+      "part": "Part 15 Gases under pressure > Subpart 8 Charging gas containers and tank wagons, and cylinder repairs",
+      "file": "section-15-66.md"
+    },
+    {
+      "label": "15.67",
+      "ref": "r 15.67",
+      "heading": "Maximum filling ratio for cylinders and stationary tanks",
+      "part": "Part 15 Gases under pressure > Subpart 8 Charging gas containers and tank wagons, and cylinder repairs",
+      "file": "section-15-67.md"
+    },
+    {
+      "label": "15.68",
+      "ref": "r 15.68",
+      "heading": "Air in self-contained breathing apparatus",
+      "part": "Part 15 Gases under pressure > Subpart 8 Charging gas containers and tank wagons, and cylinder repairs",
+      "file": "section-15-68.md"
+    },
+    {
+      "label": "15.69",
+      "ref": "r 15.69",
+      "heading": "Charging cylinders and stationary tanks with liquefied gases",
+      "part": "Part 15 Gases under pressure > Subpart 8 Charging gas containers and tank wagons, and cylinder repairs",
+      "file": "section-15-69.md"
+    },
+    {
+      "label": "15.70",
+      "ref": "r 15.70",
+      "heading": "Cylinder charging for supply of LPG: connection requirements",
+      "part": "Part 15 Gases under pressure > Subpart 8 Charging gas containers and tank wagons, and cylinder repairs",
+      "file": "section-15-70.md"
+    },
+    {
+      "label": "15.71",
+      "ref": "r 15.71",
+      "heading": "Cylinder location for supply of LPG",
+      "part": "Part 15 Gases under pressure > Subpart 8 Charging gas containers and tank wagons, and cylinder repairs",
+      "file": "section-15-71.md"
+    },
+    {
+      "label": "15.72",
+      "ref": "r 15.72",
+      "heading": "Cylinder charging requirements",
+      "part": "Part 15 Gases under pressure > Subpart 8 Charging gas containers and tank wagons, and cylinder repairs",
+      "file": "section-15-72.md"
+    },
+    {
+      "label": "15.73",
+      "ref": "r 15.73",
+      "heading": "Tank wagon location requirements",
+      "part": "Part 15 Gases under pressure > Subpart 8 Charging gas containers and tank wagons, and cylinder repairs",
+      "file": "section-15-73.md"
+    },
+    {
+      "label": "15.74",
+      "ref": "r 15.74",
+      "heading": "Tank wagon size restrictions",
+      "part": "Part 15 Gases under pressure > Subpart 8 Charging gas containers and tank wagons, and cylinder repairs",
+      "file": "section-15-74.md"
+    },
+    {
+      "label": "15.75",
+      "ref": "r 15.75",
+      "heading": "Charging cryogenic containers",
+      "part": "Part 15 Gases under pressure > Subpart 8 Charging gas containers and tank wagons, and cylinder repairs",
+      "file": "section-15-75.md"
+    },
+    {
+      "label": "15.76",
+      "ref": "r 15.76",
+      "heading": "Developed pressure for permanent gases",
+      "part": "Part 15 Gases under pressure > Subpart 8 Charging gas containers and tank wagons, and cylinder repairs",
+      "file": "section-15-76.md"
+    },
+    {
+      "label": "15.77",
+      "ref": "r 15.77",
+      "heading": "Restriction on cylinders previously used for class 6.1 gases",
+      "part": "Part 15 Gases under pressure > Subpart 8 Charging gas containers and tank wagons, and cylinder repairs",
+      "file": "section-15-77.md"
+    },
+    {
+      "label": "15.78",
+      "ref": "r 15.78",
+      "heading": "Recharging cylinders",
+      "part": "Part 15 Gases under pressure > Subpart 8 Charging gas containers and tank wagons, and cylinder repairs",
+      "file": "section-15-78.md"
+    },
+    {
+      "label": "15.79",
+      "ref": "r 15.79",
+      "heading": "Charging cylinder or tank with carbon dioxide",
+      "part": "Part 15 Gases under pressure > Subpart 8 Charging gas containers and tank wagons, and cylinder repairs",
+      "file": "section-15-79.md"
+    },
+    {
+      "label": "15.80",
+      "ref": "r 15.80",
+      "heading": "Repair of cylinders",
+      "part": "Part 15 Gases under pressure > Subpart 8 Charging gas containers and tank wagons, and cylinder repairs",
+      "file": "section-15-80.md"
+    },
+    {
+      "label": "15.81",
+      "ref": "r 15.81",
+      "heading": "Cylinder records",
+      "part": "Part 15 Gases under pressure > Subpart 9 Records, recalls, withdrawals, and modifying list of design standards",
+      "file": "section-15-81.md"
+    },
+    {
+      "label": "15.82",
+      "ref": "r 15.82",
+      "heading": "Special record for cylinders",
+      "part": "Part 15 Gases under pressure > Subpart 9 Records, recalls, withdrawals, and modifying list of design standards",
+      "file": "section-15-82.md"
+    },
+    {
+      "label": "15.83",
+      "ref": "r 15.83",
+      "heading": "Cylinder fittings record",
+      "part": "Part 15 Gases under pressure > Subpart 9 Records, recalls, withdrawals, and modifying list of design standards",
+      "file": "section-15-83.md"
+    },
+    {
+      "label": "15.84",
+      "ref": "r 15.84",
+      "heading": "Special record for cylinder fittings",
+      "part": "Part 15 Gases under pressure > Subpart 9 Records, recalls, withdrawals, and modifying list of design standards",
+      "file": "section-15-84.md"
+    },
+    {
+      "label": "15.85",
+      "ref": "r 15.85",
+      "heading": "Recalls and withdrawals",
+      "part": "Part 15 Gases under pressure > Subpart 9 Records, recalls, withdrawals, and modifying list of design standards",
+      "file": "section-15-85.md"
+    },
+    {
+      "label": "15.86",
+      "ref": "r 15.86",
+      "heading": "Modifying list of design standards for gas containers",
+      "part": "Part 15 Gases under pressure > Subpart 9 Records, recalls, withdrawals, and modifying list of design standards",
+      "file": "section-15-86.md"
+    },
+    {
+      "label": "16.1",
+      "ref": "r 16.1",
+      "heading": "Interpretation",
+      "part": "Part 16 Tank wagons and transportable containers",
+      "file": "section-16-1.md"
+    },
+    {
+      "label": "16.2",
+      "ref": "r 16.2",
+      "heading": "Application of Part 16",
+      "part": "Part 16 Tank wagons and transportable containers",
+      "file": "section-16-2.md"
+    },
+    {
+      "label": "16.3",
+      "ref": "r 16.3",
+      "heading": "Application of subpart 1",
+      "part": "Part 16 Tank wagons and transportable containers > Subpart 1 General requirements for tank wagons",
+      "file": "section-16-3.md"
+    },
+    {
+      "label": "16.4",
+      "ref": "r 16.4",
+      "heading": "Compatibility",
+      "part": "Part 16 Tank wagons and transportable containers > Subpart 1 General requirements for tank wagons",
+      "file": "section-16-4.md"
+    },
+    {
+      "label": "16.5",
+      "ref": "r 16.5",
+      "heading": "Markings",
+      "part": "Part 16 Tank wagons and transportable containers > Subpart 1 General requirements for tank wagons",
+      "file": "section-16-5.md"
+    },
+    {
+      "label": "16.6",
+      "ref": "r 16.6",
+      "heading": "Application of subpart 2",
+      "part": "Part 16 Tank wagons and transportable containers > Subpart 2 Design, construction, and installation requirements for large tank wagons with capacity of at least 2 000 L",
+      "file": "section-16-6.md"
+    },
+    {
+      "label": "16.7",
+      "ref": "r 16.7",
+      "heading": "Ability to withstand stress of load",
+      "part": "Part 16 Tank wagons and transportable containers > Subpart 2 Design, construction, and installation requirements for large tank wagons with capacity of at least 2 000 L",
+      "file": "section-16-7.md"
+    },
+    {
+      "label": "16.8",
+      "ref": "r 16.8",
+      "heading": "Pressure resistance",
+      "part": "Part 16 Tank wagons and transportable containers > Subpart 2 Design, construction, and installation requirements for large tank wagons with capacity of at least 2 000 L",
+      "file": "section-16-8.md"
+    },
+    {
+      "label": "16.9",
+      "ref": "r 16.9",
+      "heading": "Fatigue resistance",
+      "part": "Part 16 Tank wagons and transportable containers > Subpart 2 Design, construction, and installation requirements for large tank wagons with capacity of at least 2 000 L",
+      "file": "section-16-9.md"
+    },
+    {
+      "label": "16.10",
+      "ref": "r 16.10",
+      "heading": "Corrosion resistance",
+      "part": "Part 16 Tank wagons and transportable containers > Subpart 2 Design, construction, and installation requirements for large tank wagons with capacity of at least 2 000 L",
+      "file": "section-16-10.md"
+    },
+    {
+      "label": "16.11",
+      "ref": "r 16.11",
+      "heading": "Tank impact resistance",
+      "part": "Part 16 Tank wagons and transportable containers > Subpart 2 Design, construction, and installation requirements for large tank wagons with capacity of at least 2 000 L",
+      "file": "section-16-11.md"
+    },
+    {
+      "label": "16.12",
+      "ref": "r 16.12",
+      "heading": "Fittings impact resistance",
+      "part": "Part 16 Tank wagons and transportable containers > Subpart 2 Design, construction, and installation requirements for large tank wagons with capacity of at least 2 000 L",
+      "file": "section-16-12.md"
+    },
+    {
+      "label": "16.13",
+      "ref": "r 16.13",
+      "heading": "Maximum compartment size",
+      "part": "Part 16 Tank wagons and transportable containers > Subpart 2 Design, construction, and installation requirements for large tank wagons with capacity of at least 2 000 L",
+      "file": "section-16-13.md"
+    },
+    {
+      "label": "16.14",
+      "ref": "r 16.14",
+      "heading": "Emergency preparedness",
+      "part": "Part 16 Tank wagons and transportable containers > Subpart 2 Design, construction, and installation requirements for large tank wagons with capacity of at least 2 000 L",
+      "file": "section-16-14.md"
+    },
+    {
+      "label": "16.15",
+      "ref": "r 16.15",
+      "heading": "Loss minimisation while transferring liquids or gases",
+      "part": "Part 16 Tank wagons and transportable containers > Subpart 2 Design, construction, and installation requirements for large tank wagons with capacity of at least 2 000 L",
+      "file": "section-16-15.md"
+    },
+    {
+      "label": "16.16",
+      "ref": "r 16.16",
+      "heading": "Attachment of tank to chassis",
+      "part": "Part 16 Tank wagons and transportable containers > Subpart 2 Design, construction, and installation requirements for large tank wagons with capacity of at least 2 000 L",
+      "file": "section-16-16.md"
+    },
+    {
+      "label": "16.17",
+      "ref": "r 16.17",
+      "heading": "Minimising risk of possible ignition",
+      "part": "Part 16 Tank wagons and transportable containers > Subpart 2 Design, construction, and installation requirements for large tank wagons with capacity of at least 2 000 L",
+      "file": "section-16-17.md"
+    },
+    {
+      "label": "16.18",
+      "ref": "r 16.18",
+      "heading": "Application of subpart 3",
+      "part": "Part 16 Tank wagons and transportable containers > Subpart 3 Requirements for large road tank wagons with capacity of at least 2 000 L",
+      "file": "section-16-18.md"
+    },
+    {
+      "label": "16.19",
+      "ref": "r 16.19",
+      "heading": "Fuel tank requirements",
+      "part": "Part 16 Tank wagons and transportable containers > Subpart 3 Requirements for large road tank wagons with capacity of at least 2 000 L",
+      "file": "section-16-19.md"
+    },
+    {
+      "label": "16.20",
+      "ref": "r 16.20",
+      "heading": "Stability and manoeuvrability",
+      "part": "Part 16 Tank wagons and transportable containers > Subpart 3 Requirements for large road tank wagons with capacity of at least 2 000 L",
+      "file": "section-16-20.md"
+    },
+    {
+      "label": "16.21",
+      "ref": "r 16.21",
+      "heading": "Longitudinal surging",
+      "part": "Part 16 Tank wagons and transportable containers > Subpart 3 Requirements for large road tank wagons with capacity of at least 2 000 L",
+      "file": "section-16-21.md"
+    },
+    {
+      "label": "16.22",
+      "ref": "r 16.22",
+      "heading": "Rear-end collision protection",
+      "part": "Part 16 Tank wagons and transportable containers > Subpart 3 Requirements for large road tank wagons with capacity of at least 2 000 L",
+      "file": "section-16-22.md"
+    },
+    {
+      "label": "16.23",
+      "ref": "r 16.23",
+      "heading": "Rear run-under by small vehicle",
+      "part": "Part 16 Tank wagons and transportable containers > Subpart 3 Requirements for large road tank wagons with capacity of at least 2 000 L",
+      "file": "section-16-23.md"
+    },
+    {
+      "label": "16.24",
+      "ref": "r 16.24",
+      "heading": "Application of subpart 4",
+      "part": "Part 16 Tank wagons and transportable containers > Subpart 4 Requirements for smaller road tank trailers with capacity of less than 2 000 L that carry liquids",
+      "file": "section-16-24.md"
+    },
+    {
+      "label": "16.25",
+      "ref": "r 16.25",
+      "heading": "Design, construction, installation, and operation requirements",
+      "part": "Part 16 Tank wagons and transportable containers > Subpart 4 Requirements for smaller road tank trailers with capacity of less than 2 000 L that carry liquids",
+      "file": "section-16-25.md"
+    },
+    {
+      "label": "16.26",
+      "ref": "r 16.26",
+      "heading": "Road tank trailer impact resistance",
+      "part": "Part 16 Tank wagons and transportable containers > Subpart 4 Requirements for smaller road tank trailers with capacity of less than 2 000 L that carry liquids",
+      "file": "section-16-26.md"
+    },
+    {
+      "label": "16.27",
+      "ref": "r 16.27",
+      "heading": "Fittings impact resistance",
+      "part": "Part 16 Tank wagons and transportable containers > Subpart 4 Requirements for smaller road tank trailers with capacity of less than 2 000 L that carry liquids",
+      "file": "section-16-27.md"
+    },
+    {
+      "label": "16.28",
+      "ref": "r 16.28",
+      "heading": "Rear run-under",
+      "part": "Part 16 Tank wagons and transportable containers > Subpart 4 Requirements for smaller road tank trailers with capacity of less than 2 000 L that carry liquids",
+      "file": "section-16-28.md"
+    },
+    {
+      "label": "16.29",
+      "ref": "r 16.29",
+      "heading": "Application of subpart 5",
+      "part": "Part 16 Tank wagons and transportable containers > Subpart 5 Transportable containers",
+      "file": "section-16-29.md"
+    },
+    {
+      "label": "16.30",
+      "ref": "r 16.30",
+      "heading": "Requirements for UN approved containers",
+      "part": "Part 16 Tank wagons and transportable containers > Subpart 5 Transportable containers",
+      "file": "section-16-30.md"
+    },
+    {
+      "label": "16.31",
+      "ref": "r 16.31",
+      "heading": "Requirements for issue of design compliance certificates",
+      "part": "Part 16 Tank wagons and transportable containers > Subpart 6 Compliance certification",
+      "file": "section-16-31.md"
+    },
+    {
+      "label": "16.32",
+      "ref": "r 16.32",
+      "heading": "Requirements relating to design compliance certificates",
+      "part": "Part 16 Tank wagons and transportable containers > Subpart 6 Compliance certification",
+      "file": "section-16-32.md"
+    },
+    {
+      "label": "16.33",
+      "ref": "r 16.33",
+      "heading": "Record of designs",
+      "part": "Part 16 Tank wagons and transportable containers > Subpart 6 Compliance certification",
+      "file": "section-16-33.md"
+    },
+    {
+      "label": "16.34",
+      "ref": "r 16.34",
+      "heading": "Requirements for issue of pre-commissioning compliance certificates",
+      "part": "Part 16 Tank wagons and transportable containers > Subpart 6 Compliance certification",
+      "file": "section-16-34.md"
+    },
+    {
+      "label": "16.35",
+      "ref": "r 16.35",
+      "heading": "WorkSafe may approve tank wagon fabricators",
+      "part": "Part 16 Tank wagons and transportable containers > Subpart 6 Compliance certification",
+      "file": "section-16-35.md"
+    },
+    {
+      "label": "16.36",
+      "ref": "r 16.36",
+      "heading": "Requirements for issue and renewal of in-service compliance certificates",
+      "part": "Part 16 Tank wagons and transportable containers > Subpart 6 Compliance certification",
+      "file": "section-16-36.md"
+    },
+    {
+      "label": "16.37",
+      "ref": "r 16.37",
+      "heading": "Additional in-service compliance certificates",
+      "part": "Part 16 Tank wagons and transportable containers > Subpart 6 Compliance certification",
+      "file": "section-16-37.md"
+    },
+    {
+      "label": "16.38",
+      "ref": "r 16.38",
+      "heading": "Compatibility of hazardous substances carried",
+      "part": "Part 16 Tank wagons and transportable containers > Subpart 7 Operating requirements",
+      "file": "section-16-38.md"
+    },
+    {
+      "label": "16.39",
+      "ref": "r 16.39",
+      "heading": "Filling tank wagons",
+      "part": "Part 16 Tank wagons and transportable containers > Subpart 7 Operating requirements",
+      "file": "section-16-39.md"
+    },
+    {
+      "label": "16.40",
+      "ref": "r 16.40",
+      "heading": "Transfer of liquid or gas",
+      "part": "Part 16 Tank wagons and transportable containers > Subpart 7 Operating requirements",
+      "file": "section-16-40.md"
+    },
+    {
+      "label": "16.41",
+      "ref": "r 16.41",
+      "heading": "When tank wagon may be left unattended",
+      "part": "Part 16 Tank wagons and transportable containers > Subpart 7 Operating requirements",
+      "file": "section-16-41.md"
+    },
+    {
+      "label": "16.42",
+      "ref": "r 16.42",
+      "heading": "Requirements for fire extinguishers for road tank wagons with capacity of at least 2 000 L",
+      "part": "Part 16 Tank wagons and transportable containers > Subpart 7 Operating requirements",
+      "file": "section-16-42.md"
+    },
+    {
+      "label": "16.43",
+      "ref": "r 16.43",
+      "heading": "Requirements for fire-fighting facilities and equipment for tank wagons containing LPG, propane, butane, or isobutane with capacity of at least 12 000 L",
+      "part": "Part 16 Tank wagons and transportable containers > Subpart 7 Operating requirements",
+      "file": "section-16-43.md"
+    },
+    {
+      "label": "16.44",
+      "ref": "r 16.44",
+      "heading": "Prescribed requirements relating to exemption from fire-fighting facilities and equipment for tank wagons with capacity of at least 12 000 L",
+      "part": "Part 16 Tank wagons and transportable containers > Subpart 7 Operating requirements",
+      "file": "section-16-44.md"
+    },
+    {
+      "label": "16.45",
+      "ref": "r 16.45",
+      "heading": "Persons with access",
+      "part": "Part 16 Tank wagons and transportable containers > Subpart 7 Operating requirements",
+      "file": "section-16-45.md"
+    },
+    {
+      "label": "16.46",
+      "ref": "r 16.46",
+      "heading": "Additional and modified requirements for tank wagons",
+      "part": "Part 16 Tank wagons and transportable containers > Subpart 8 Additional and modified requirements",
+      "file": "section-16-46.md"
+    },
+    {
+      "label": "17.1",
+      "ref": "r 17.1",
+      "heading": "Application of Part 17",
+      "part": "Part 17 Stationary container systems",
+      "file": "section-17-1.md"
+    },
+    {
+      "label": "17.2",
+      "ref": "r 17.2",
+      "heading": "Interpretation",
+      "part": "Part 17 Stationary container systems",
+      "file": "section-17-2.md"
+    },
+    {
+      "label": "17.3",
+      "ref": "r 17.3",
+      "heading": "Accepted engineering principles and practice to be applied",
+      "part": "Part 17 Stationary container systems",
+      "file": "section-17-3.md"
+    },
+    {
+      "label": "17.4",
+      "ref": "r 17.4",
+      "heading": "General performance requirements for stationary container systems",
+      "part": "Part 17 Stationary container systems > Subpart 1 General requirements for stationary container systems",
+      "file": "section-17-4.md"
+    },
+    {
+      "label": "17.5",
+      "ref": "r 17.5",
+      "heading": "Requirements when contained hazardous substances change",
+      "part": "Part 17 Stationary container systems > Subpart 1 General requirements for stationary container systems",
+      "file": "section-17-5.md"
+    },
+    {
+      "label": "17.6",
+      "ref": "r 17.6",
+      "heading": "Design, construction, and installation of above ground stationary tanks for hazardous liquids",
+      "part": "Part 17 Stationary container systems > Subpart 1 General requirements for stationary container systems",
+      "file": "section-17-6.md"
+    },
+    {
+      "label": "17.7",
+      "ref": "r 17.7",
+      "heading": "Design, construction, installation, and operation of above ground stationary tank for hazardous liquids for pressure management",
+      "part": "Part 17 Stationary container systems > Subpart 1 General requirements for stationary container systems",
+      "file": "section-17-7.md"
+    },
+    {
+      "label": "17.8",
+      "ref": "r 17.8",
+      "heading": "Emergency pressure management for above ground stationary tank for flammable and oxidising liquids",
+      "part": "Part 17 Stationary container systems > Subpart 1 General requirements for stationary container systems",
+      "file": "section-17-8.md"
+    },
+    {
+      "label": "17.9",
+      "ref": "r 17.9",
+      "heading": "Lightning protection for above ground stationary tank for flammable liquids",
+      "part": "Part 17 Stationary container systems > Subpart 1 General requirements for stationary container systems",
+      "file": "section-17-9.md"
+    },
+    {
+      "label": "17.10",
+      "ref": "r 17.10",
+      "heading": "Earthing and bonding for above ground stationary tank for flammable liquids",
+      "part": "Part 17 Stationary container systems > Subpart 1 General requirements for stationary container systems",
+      "file": "section-17-10.md"
+    },
+    {
+      "label": "17.11",
+      "ref": "r 17.11",
+      "heading": "Filling above ground stationary tank with hazardous liquids",
+      "part": "Part 17 Stationary container systems > Subpart 1 General requirements for stationary container systems",
+      "file": "section-17-11.md"
+    },
+    {
+      "label": "17.12",
+      "ref": "r 17.12",
+      "heading": "Liquid level indicator required for above ground stationary tank for hazardous liquids",
+      "part": "Part 17 Stationary container systems > Subpart 1 General requirements for stationary container systems",
+      "file": "section-17-12.md"
+    },
+    {
+      "label": "17.13",
+      "ref": "r 17.13",
+      "heading": "Design, construction, and installation of above ground stationary tank for gases",
+      "part": "Part 17 Stationary container systems > Subpart 2 Above ground stationary tanks for gases",
+      "file": "section-17-13.md"
+    },
+    {
+      "label": "17.14",
+      "ref": "r 17.14",
+      "heading": "Above ground stationary tank for class 2.1.1 liquefied gas not to be in compound",
+      "part": "Part 17 Stationary container systems > Subpart 2 Above ground stationary tanks for gases",
+      "file": "section-17-14.md"
+    },
+    {
+      "label": "17.15",
+      "ref": "r 17.15",
+      "heading": "Design, construction, installation, and operation of above ground stationary tank for gases for pressure management",
+      "part": "Part 17 Stationary container systems > Subpart 2 Above ground stationary tanks for gases",
+      "file": "section-17-15.md"
+    },
+    {
+      "label": "17.16",
+      "ref": "r 17.16",
+      "heading": "Emergency pressure management for above ground stationary tank for gases",
+      "part": "Part 17 Stationary container systems > Subpart 2 Above ground stationary tanks for gases",
+      "file": "section-17-16.md"
+    },
+    {
+      "label": "17.17",
+      "ref": "r 17.17",
+      "heading": "Tanks containing class 2.1.1 substances",
+      "part": "Part 17 Stationary container systems > Subpart 3 Separation of above ground stationary tanks",
+      "file": "section-17-17.md"
+    },
+    {
+      "label": "17.18",
+      "ref": "r 17.18",
+      "heading": "Tanks containing class 3 substances",
+      "part": "Part 17 Stationary container systems > Subpart 3 Separation of above ground stationary tanks",
+      "file": "section-17-18.md"
+    },
+    {
+      "label": "17.19",
+      "ref": "r 17.19",
+      "heading": "Separation between tanks designed and constructed to certain specifications",
+      "part": "Part 17 Stationary container systems > Subpart 3 Separation of above ground stationary tanks",
+      "file": "section-17-19.md"
+    },
+    {
+      "label": "17.20",
+      "ref": "r 17.20",
+      "heading": "Tanks containing class 5, 6, or 8 substances",
+      "part": "Part 17 Stationary container systems > Subpart 3 Separation of above ground stationary tanks",
+      "file": "section-17-20.md"
+    },
+    {
+      "label": "17.21",
+      "ref": "r 17.21",
+      "heading": "Tanks containing class 2.1.1 substance",
+      "part": "Part 17 Stationary container systems > Subpart 3 Separation of above ground stationary tanks",
+      "file": "section-17-21.md"
+    },
+    {
+      "label": "17.22",
+      "ref": "r 17.22",
+      "heading": "Tanks containing class 3 substance",
+      "part": "Part 17 Stationary container systems > Subpart 3 Separation of above ground stationary tanks",
+      "file": "section-17-22.md"
+    },
+    {
+      "label": "17.23",
+      "ref": "r 17.23",
+      "heading": "Tanks containing class 6 or 8 substance",
+      "part": "Part 17 Stationary container systems > Subpart 3 Separation of above ground stationary tanks",
+      "file": "section-17-23.md"
+    },
+    {
+      "label": "17.24",
+      "ref": "r 17.24",
+      "heading": "Above ground stationary tanks containing chemically incompatible substances to have separate secondary containment systems",
+      "part": "Part 17 Stationary container systems > Subpart 3 Separation of above ground stationary tanks",
+      "file": "section-17-24.md"
+    },
+    {
+      "label": "17.25",
+      "ref": "r 17.25",
+      "heading": "Separation between transfer point and above ground stationary tank containing class 2.1.1 or 3 substance",
+      "part": "Part 17 Stationary container systems > Subpart 3 Separation of above ground stationary tanks",
+      "file": "section-17-25.md"
+    },
+    {
+      "label": "17.26",
+      "ref": "r 17.26",
+      "heading": "Separation between transfer points",
+      "part": "Part 17 Stationary container systems > Subpart 3 Separation of above ground stationary tanks",
+      "file": "section-17-26.md"
+    },
+    {
+      "label": "17.27",
+      "ref": "r 17.27",
+      "heading": "Tank wagon and above ground stationary tank containing class 2.1.1 substances",
+      "part": "Part 17 Stationary container systems > Subpart 3 Separation of above ground stationary tanks",
+      "file": "section-17-27.md"
+    },
+    {
+      "label": "17.28",
+      "ref": "r 17.28",
+      "heading": "Location of tank containing class 6 substance",
+      "part": "Part 17 Stationary container systems > Subpart 3 Separation of above ground stationary tanks",
+      "file": "section-17-28.md"
+    },
+    {
+      "label": "17.29",
+      "ref": "r 17.29",
+      "heading": "Location of tank containing class 8 substance",
+      "part": "Part 17 Stationary container systems > Subpart 3 Separation of above ground stationary tanks",
+      "file": "section-17-29.md"
+    },
+    {
+      "label": "17.30",
+      "ref": "r 17.30",
+      "heading": "Design and construction of below ground stationary tank for hazardous liquids",
+      "part": "Part 17 Stationary container systems > Subpart 4 Below ground stationary tanks for hazardous liquids",
+      "file": "section-17-30.md"
+    },
+    {
+      "label": "17.31",
+      "ref": "r 17.31",
+      "heading": "Installation of below ground stationary tank for hazardous liquids",
+      "part": "Part 17 Stationary container systems > Subpart 4 Below ground stationary tanks for hazardous liquids",
+      "file": "section-17-31.md"
+    },
+    {
+      "label": "17.32",
+      "ref": "r 17.32",
+      "heading": "Design, construction, installation, and operation of below ground stationary tank for hazardous liquids for pressure management",
+      "part": "Part 17 Stationary container systems > Subpart 4 Below ground stationary tanks for hazardous liquids",
+      "file": "section-17-32.md"
+    },
+    {
+      "label": "17.33",
+      "ref": "r 17.33",
+      "heading": "Filling a below ground stationary tank with hazardous liquid",
+      "part": "Part 17 Stationary container systems > Subpart 4 Below ground stationary tanks for hazardous liquids",
+      "file": "section-17-33.md"
+    },
+    {
+      "label": "17.34",
+      "ref": "r 17.34",
+      "heading": "Filling below ground stationary tank from tank wagon",
+      "part": "Part 17 Stationary container systems > Subpart 4 Below ground stationary tanks for hazardous liquids",
+      "file": "section-17-34.md"
+    },
+    {
+      "label": "17.35",
+      "ref": "r 17.35",
+      "heading": "Liquid level indicator requirements for below ground stationary tank for hazardous liquids",
+      "part": "Part 17 Stationary container systems > Subpart 4 Below ground stationary tanks for hazardous liquids",
+      "file": "section-17-35.md"
+    },
+    {
+      "label": "17.36",
+      "ref": "r 17.36",
+      "heading": "Design, construction, and installation of tank",
+      "part": "Part 17 Stationary container systems > Subpart 5 Below ground stationary tanks for gases",
+      "file": "section-17-36.md"
+    },
+    {
+      "label": "17.37",
+      "ref": "r 17.37",
+      "heading": "Design, construction, installation, and operation of tank for pressure management",
+      "part": "Part 17 Stationary container systems > Subpart 5 Below ground stationary tanks for gases",
+      "file": "section-17-37.md"
+    },
+    {
+      "label": "17.38",
+      "ref": "r 17.38",
+      "heading": "Emergency pressure management",
+      "part": "Part 17 Stationary container systems > Subpart 5 Below ground stationary tanks for gases",
+      "file": "section-17-38.md"
+    },
+    {
+      "label": "17.39",
+      "ref": "r 17.39",
+      "heading": "Disused tanks",
+      "part": "Part 17 Stationary container systems > Subpart 6 Disused below ground stationary tanks",
+      "file": "section-17-39.md"
+    },
+    {
+      "label": "17.40",
+      "ref": "r 17.40",
+      "heading": "Fire-fighting equipment and facilities must be available",
+      "part": "Part 17 Stationary container systems > Subpart 7 Fire-fighting equipment and facilities",
+      "file": "section-17-40.md"
+    },
+    {
+      "label": "17.41",
+      "ref": "r 17.41",
+      "heading": "Exemption from fire-fighting equipment and facilities requirements",
+      "part": "Part 17 Stationary container systems > Subpart 7 Fire-fighting equipment and facilities",
+      "file": "section-17-41.md"
+    },
+    {
+      "label": "17.42",
+      "ref": "r 17.42",
+      "heading": "Testing of fire fighting equipment and facilities",
+      "part": "Part 17 Stationary container systems > Subpart 7 Fire-fighting equipment and facilities",
+      "file": "section-17-42.md"
+    },
+    {
+      "label": "17.43",
+      "ref": "r 17.43",
+      "heading": "Material for process containers and equipment",
+      "part": "Part 17 Stationary container systems > Subpart 8 Process containers and equipment",
+      "file": "section-17-43.md"
+    },
+    {
+      "label": "17.44",
+      "ref": "r 17.44",
+      "heading": "Liquid level indicators for process containers or equipment",
+      "part": "Part 17 Stationary container systems > Subpart 8 Process containers and equipment",
+      "file": "section-17-44.md"
+    },
+    {
+      "label": "17.45",
+      "ref": "r 17.45",
+      "heading": "Filling open process container",
+      "part": "Part 17 Stationary container systems > Subpart 8 Process containers and equipment",
+      "file": "section-17-45.md"
+    },
+    {
+      "label": "17.46",
+      "ref": "r 17.46",
+      "heading": "Overflow provision",
+      "part": "Part 17 Stationary container systems > Subpart 8 Process containers and equipment",
+      "file": "section-17-46.md"
+    },
+    {
+      "label": "17.47",
+      "ref": "r 17.47",
+      "heading": "Dispensers must be of approved type",
+      "part": "Part 17 Stationary container systems > Subpart 9 Dispensers for retail sale of class 2.1.1, 3.1A, 3.1B, and 3.1C substances",
+      "file": "section-17-47.md"
+    },
+    {
+      "label": "17.48",
+      "ref": "r 17.48",
+      "heading": "Approval of types of dispenser",
+      "part": "Part 17 Stationary container systems > Subpart 9 Dispensers for retail sale of class 2.1.1, 3.1A, 3.1B, and 3.1C substances",
+      "file": "section-17-48.md"
+    },
+    {
+      "label": "17.49",
+      "ref": "r 17.49",
+      "heading": "Record of approved type of dispenser",
+      "part": "Part 17 Stationary container systems > Subpart 9 Dispensers for retail sale of class 2.1.1, 3.1A, 3.1B, and 3.1C substances",
+      "file": "section-17-49.md"
+    },
+    {
+      "label": "17.50",
+      "ref": "r 17.50",
+      "heading": "Removal of approved type of dispenser from record",
+      "part": "Part 17 Stationary container systems > Subpart 9 Dispensers for retail sale of class 2.1.1, 3.1A, 3.1B, and 3.1C substances",
+      "file": "section-17-50.md"
+    },
+    {
+      "label": "17.51",
+      "ref": "r 17.51",
+      "heading": "Shutdown of dispenser",
+      "part": "Part 17 Stationary container systems > Subpart 9 Dispensers for retail sale of class 2.1.1, 3.1A, 3.1B, and 3.1C substances",
+      "file": "section-17-51.md"
+    },
+    {
+      "label": "17.52",
+      "ref": "r 17.52",
+      "heading": "Vapourisers must be of approved type",
+      "part": "Part 17 Stationary container systems > Subpart 10 Vapourisers",
+      "file": "section-17-52.md"
+    },
+    {
+      "label": "17.53",
+      "ref": "r 17.53",
+      "heading": "WorkSafe may approve types of vapouriser",
+      "part": "Part 17 Stationary container systems > Subpart 10 Vapourisers",
+      "file": "section-17-53.md"
+    },
+    {
+      "label": "17.54",
+      "ref": "r 17.54",
+      "heading": "Record of approved type of vapouriser",
+      "part": "Part 17 Stationary container systems > Subpart 10 Vapourisers",
+      "file": "section-17-54.md"
+    },
+    {
+      "label": "17.55",
+      "ref": "r 17.55",
+      "heading": "Removal of approved type of vapouriser from record",
+      "part": "Part 17 Stationary container systems > Subpart 10 Vapourisers",
+      "file": "section-17-55.md"
+    },
+    {
+      "label": "17.56",
+      "ref": "r 17.56",
+      "heading": "Other requirements for vapourisers",
+      "part": "Part 17 Stationary container systems > Subpart 10 Vapourisers",
+      "file": "section-17-56.md"
+    },
+    {
+      "label": "17.57",
+      "ref": "r 17.57",
+      "heading": "Installation of stationary container system",
+      "part": "Part 17 Stationary container systems > Subpart 11 Installations for burning class 3.1 substance or substance approved by EPA",
+      "file": "section-17-57.md"
+    },
+    {
+      "label": "17.58",
+      "ref": "r 17.58",
+      "heading": "System to have automatic cut-off",
+      "part": "Part 17 Stationary container systems > Subpart 11 Installations for burning class 3.1 substance or substance approved by EPA",
+      "file": "section-17-58.md"
+    },
+    {
+      "label": "17.59",
+      "ref": "r 17.59",
+      "heading": "Requirements for pipework of stationary container system",
+      "part": "Part 17 Stationary container systems > Subpart 11 Installations for burning class 3.1 substance or substance approved by EPA",
+      "file": "section-17-59.md"
+    },
+    {
+      "label": "17.60",
+      "ref": "r 17.60",
+      "heading": "Requirements for heaters to transfer heat to hazardous substance",
+      "part": "Part 17 Stationary container systems > Subpart 11 Installations for burning class 3.1 substance or substance approved by EPA",
+      "file": "section-17-60.md"
+    },
+    {
+      "label": "17.61",
+      "ref": "r 17.61",
+      "heading": "Heater for combustion of substance in stationary container system",
+      "part": "Part 17 Stationary container systems > Subpart 11 Installations for burning class 3.1 substance or substance approved by EPA",
+      "file": "section-17-61.md"
+    },
+    {
+      "label": "17.62",
+      "ref": "r 17.62",
+      "heading": "Stationary tank for class 3.1A or 3.1B substances",
+      "part": "Part 17 Stationary container systems > Subpart 11 Installations for burning class 3.1 substance or substance approved by EPA",
+      "file": "section-17-62.md"
+    },
+    {
+      "label": "17.63",
+      "ref": "r 17.63",
+      "heading": "Stationary tank for certain class 3.1C and 3.1D substances",
+      "part": "Part 17 Stationary container systems > Subpart 11 Installations for burning class 3.1 substance or substance approved by EPA",
+      "file": "section-17-63.md"
+    },
+    {
+      "label": "17.64",
+      "ref": "r 17.64",
+      "heading": "Service tank in stationary container system",
+      "part": "Part 17 Stationary container systems > Subpart 11 Installations for burning class 3.1 substance or substance approved by EPA",
+      "file": "section-17-64.md"
+    },
+    {
+      "label": "17.65",
+      "ref": "r 17.65",
+      "heading": "Stationary container system operational requirements",
+      "part": "Part 17 Stationary container systems > Subpart 11 Installations for burning class 3.1 substance or substance approved by EPA",
+      "file": "section-17-65.md"
+    },
+    {
+      "label": "17.66",
+      "ref": "r 17.66",
+      "heading": "Record of burners not permitted for use",
+      "part": "Part 17 Stationary container systems > Subpart 12 Burners",
+      "file": "section-17-66.md"
+    },
+    {
+      "label": "17.67",
+      "ref": "r 17.67",
+      "heading": "Approval of type of burner",
+      "part": "Part 17 Stationary container systems > Subpart 12 Burners",
+      "file": "section-17-67.md"
+    },
+    {
+      "label": "17.68",
+      "ref": "r 17.68",
+      "heading": "Record of approved type of burner",
+      "part": "Part 17 Stationary container systems > Subpart 12 Burners",
+      "file": "section-17-68.md"
+    },
+    {
+      "label": "17.69",
+      "ref": "r 17.69",
+      "heading": "Removal of approved type of burner from record",
+      "part": "Part 17 Stationary container systems > Subpart 12 Burners",
+      "file": "section-17-69.md"
+    },
+    {
+      "label": "17.70",
+      "ref": "r 17.70",
+      "heading": "Installation requirements for burners",
+      "part": "Part 17 Stationary container systems > Subpart 12 Burners",
+      "file": "section-17-70.md"
+    },
+    {
+      "label": "17.71",
+      "ref": "r 17.71",
+      "heading": "Operating instructions for burners",
+      "part": "Part 17 Stationary container systems > Subpart 12 Burners",
+      "file": "section-17-71.md"
+    },
+    {
+      "label": "17.72",
+      "ref": "r 17.72",
+      "heading": "Requirements for pipework",
+      "part": "Part 17 Stationary container systems > Subpart 13 Pipework",
+      "file": "section-17-72.md"
+    },
+    {
+      "label": "17.73",
+      "ref": "r 17.73",
+      "heading": "Installation of non-return valve for class 3.1 substance",
+      "part": "Part 17 Stationary container systems > Subpart 13 Pipework",
+      "file": "section-17-73.md"
+    },
+    {
+      "label": "17.74",
+      "ref": "r 17.74",
+      "heading": "Installation of transfer line between ship and stationary tank",
+      "part": "Part 17 Stationary container systems > Subpart 13 Pipework",
+      "file": "section-17-74.md"
+    },
+    {
+      "label": "17.75",
+      "ref": "r 17.75",
+      "heading": "Valve for stationary tank containing hazardous substance",
+      "part": "Part 17 Stationary container systems > Subpart 14 Fittings",
+      "file": "section-17-75.md"
+    },
+    {
+      "label": "17.76",
+      "ref": "r 17.76",
+      "heading": "Marking of stationary tanks",
+      "part": "Part 17 Stationary container systems > Subpart 15 Marking and records",
+      "file": "section-17-76.md"
+    },
+    {
+      "label": "17.77",
+      "ref": "r 17.77",
+      "heading": "Renewal of stationary tank markings",
+      "part": "Part 17 Stationary container systems > Subpart 15 Marking and records",
+      "file": "section-17-77.md"
+    },
+    {
+      "label": "17.78",
+      "ref": "r 17.78",
+      "heading": "Markings for pipework connected to above ground stationary tank in stationary container system",
+      "part": "Part 17 Stationary container systems > Subpart 15 Marking and records",
+      "file": "section-17-78.md"
+    },
+    {
+      "label": "17.79",
+      "ref": "r 17.79",
+      "heading": "Renewal of pipework markings",
+      "part": "Part 17 Stationary container systems > Subpart 15 Marking and records",
+      "file": "section-17-79.md"
+    },
+    {
+      "label": "17.80",
+      "ref": "r 17.80",
+      "heading": "Records for stationary container systems",
+      "part": "Part 17 Stationary container systems > Subpart 15 Marking and records",
+      "file": "section-17-80.md"
+    },
+    {
+      "label": "17.81",
+      "ref": "r 17.81",
+      "heading": "Requirement to keep records for stationary container system",
+      "part": "Part 17 Stationary container systems > Subpart 15 Marking and records",
+      "file": "section-17-81.md"
+    },
+    {
+      "label": "17.81A",
+      "ref": "r 17.81A",
+      "heading": "Inspection and testing of above ground stationary tank",
+      "part": "Part 17 Stationary container systems > Subpart 16 Repairs, alterations, and maintenance",
+      "file": "section-17-81a.md"
+    },
+    {
+      "label": "17.82",
+      "ref": "r 17.82",
+      "heading": "Above ground stationary tank for storing hazardous liquids",
+      "part": "Part 17 Stationary container systems > Subpart 16 Repairs, alterations, and maintenance",
+      "file": "section-17-82.md"
+    },
+    {
+      "label": "17.83",
+      "ref": "r 17.83",
+      "heading": "Compliance certificate for above ground stationary tank can become invalid",
+      "part": "Part 17 Stationary container systems > Subpart 16 Repairs, alterations, and maintenance",
+      "file": "section-17-83.md"
+    },
+    {
+      "label": "17.84",
+      "ref": "r 17.84",
+      "heading": "Repair, alteration, testing, inspection, and maintenance of below ground stationary tank for hazardous liquids",
+      "part": "Part 17 Stationary container systems > Subpart 16 Repairs, alterations, and maintenance",
+      "file": "section-17-84.md"
+    },
+    {
+      "label": "17.85",
+      "ref": "r 17.85",
+      "heading": "Below ground stationary tank for hazardous liquids",
+      "part": "Part 17 Stationary container systems > Subpart 16 Repairs, alterations, and maintenance",
+      "file": "section-17-85.md"
+    },
+    {
+      "label": "17.86",
+      "ref": "r 17.86",
+      "heading": "Compliance certificate for below ground stationary tank can become invalid",
+      "part": "Part 17 Stationary container systems > Subpart 16 Repairs, alterations, and maintenance",
+      "file": "section-17-86.md"
+    },
+    {
+      "label": "17.87",
+      "ref": "r 17.87",
+      "heading": "Repair, maintenance, etc of equipment",
+      "part": "Part 17 Stationary container systems > Subpart 16 Repairs, alterations, and maintenance",
+      "file": "section-17-87.md"
+    },
+    {
+      "label": "17.88",
+      "ref": "r 17.88",
+      "heading": "Repair, maintenance, etc of process container",
+      "part": "Part 17 Stationary container systems > Subpart 16 Repairs, alterations, and maintenance",
+      "file": "section-17-88.md"
+    },
+    {
+      "label": "17.89",
+      "ref": "r 17.89",
+      "heading": "Compliance certificate for process container can become invalid",
+      "part": "Part 17 Stationary container systems > Subpart 16 Repairs, alterations, and maintenance",
+      "file": "section-17-89.md"
+    },
+    {
+      "label": "17.90",
+      "ref": "r 17.90",
+      "heading": "Compliance certificate required for certain installed stationary container systems",
+      "part": "Part 17 Stationary container systems > Subpart 17 Compliance certification",
+      "file": "section-17-90.md"
+    },
+    {
+      "label": "17.91",
+      "ref": "r 17.91",
+      "heading": "Requirements for compliance certificate",
+      "part": "Part 17 Stationary container systems > Subpart 17 Compliance certification",
+      "file": "section-17-91.md"
+    },
+    {
+      "label": "17.92",
+      "ref": "r 17.92",
+      "heading": "Validity of compliance certificate for stationary container system",
+      "part": "Part 17 Stationary container systems > Subpart 17 Compliance certification",
+      "file": "section-17-92.md"
+    },
+    {
+      "label": "17.93",
+      "ref": "r 17.93",
+      "heading": "Certification of designs or fabricators",
+      "part": "Part 17 Stationary container systems > Subpart 17 Compliance certification",
+      "file": "section-17-93.md"
+    },
+    {
+      "label": "17.94",
+      "ref": "r 17.94",
+      "heading": "Duration of certification for fabricators",
+      "part": "Part 17 Stationary container systems > Subpart 17 Compliance certification",
+      "file": "section-17-94.md"
+    },
+    {
+      "label": "17.95",
+      "ref": "r 17.95",
+      "heading": "Record of certified designs and fabricators",
+      "part": "Part 17 Stationary container systems > Subpart 17 Compliance certification",
+      "file": "section-17-95.md"
+    },
+    {
+      "label": "17.96",
+      "ref": "r 17.96",
+      "heading": "Investigation and removal of design or fabricator",
+      "part": "Part 17 Stationary container systems > Subpart 17 Compliance certification",
+      "file": "section-17-96.md"
+    },
+    {
+      "label": "17.97",
+      "ref": "r 17.97",
+      "heading": "Information to be shown on compliance certificate",
+      "part": "Part 17 Stationary container systems > Subpart 17 Compliance certification",
+      "file": "section-17-97.md"
+    },
+    {
+      "label": "17.98",
+      "ref": "r 17.98",
+      "heading": "Requirement for more than 1 compliance certificate",
+      "part": "Part 17 Stationary container systems > Subpart 17 Compliance certification",
+      "file": "section-17-98.md"
+    },
+    {
+      "label": "17.99",
+      "ref": "r 17.99",
+      "heading": "Requirement to have secondary containment system for pooling substances",
+      "part": "Part 17 Stationary container systems > Subpart 18 Secondary containment",
+      "file": "section-17-99.md"
+    },
+    {
+      "label": "17.100",
+      "ref": "r 17.100",
+      "heading": "Secondary containment for above ground stationary containers",
+      "part": "Part 17 Stationary container systems > Subpart 18 Secondary containment",
+      "file": "section-17-100.md"
+    },
+    {
+      "label": "17.101",
+      "ref": "r 17.101",
+      "heading": "Secondary containment for below ground stationary containers",
+      "part": "Part 17 Stationary container systems > Subpart 18 Secondary containment",
+      "file": "section-17-101.md"
+    },
+    {
+      "label": "17.102",
+      "ref": "r 17.102",
+      "heading": "Secondary containment systems for storage of class 3.1 substances in above ground stationary tank",
+      "part": "Part 17 Stationary container systems > Subpart 18 Secondary containment",
+      "file": "section-17-102.md"
+    },
+    {
+      "label": "17.103",
+      "ref": "r 17.103",
+      "heading": "WorkSafe may increase capacity of tanks in secondary containment systems",
+      "part": "Part 17 Stationary container systems > Subpart 18 Secondary containment",
+      "file": "section-17-103.md"
+    },
+    {
+      "label": "17.104",
+      "ref": "r 17.104",
+      "heading": "WorkSafe may increase aggregate capacity for groups of stationary tanks",
+      "part": "Part 17 Stationary container systems > Subpart 18 Secondary containment",
+      "file": "section-17-104.md"
+    },
+    {
+      "label": "17.105",
+      "ref": "r 17.105",
+      "heading": "Additional and modified requirements for stationary tanks",
+      "part": "Part 17 Stationary container systems > Subpart 19 Additional and modified requirements",
+      "file": "section-17-105.md"
+    },
+    {
+      "label": "18.1",
+      "ref": "r 18.1",
+      "heading": "Interpretation",
+      "part": "Part 18 Laboratories and laboratory storerooms",
+      "file": "section-18-1.md"
+    },
+    {
+      "label": "18.2",
+      "ref": "r 18.2",
+      "heading": "Application",
+      "part": "Part 18 Laboratories and laboratory storerooms",
+      "file": "section-18-2.md"
+    },
+    {
+      "label": "18.3",
+      "ref": "r 18.3",
+      "heading": "Parts of laboratory or laboratory storeroom to be impervious to hazardous substances",
+      "part": "Part 18 Laboratories and laboratory storerooms",
+      "file": "section-18-3.md"
+    },
+    {
+      "label": "18.4",
+      "ref": "r 18.4",
+      "heading": "Design of laboratory or laboratory storeroom",
+      "part": "Part 18 Laboratories and laboratory storerooms",
+      "file": "section-18-4.md"
+    },
+    {
+      "label": "18.5",
+      "ref": "r 18.5",
+      "heading": "Entry to laboratories and laboratory storerooms",
+      "part": "Part 18 Laboratories and laboratory storerooms",
+      "file": "section-18-5.md"
+    },
+    {
+      "label": "18.6",
+      "ref": "r 18.6",
+      "heading": "Recording of hazardous substances in laboratory or laboratory storeroom",
+      "part": "Part 18 Laboratories and laboratory storerooms",
+      "file": "section-18-6.md"
+    },
+    {
+      "label": "18.7",
+      "ref": "r 18.7",
+      "heading": "Additional recording and notification requirements respecting sodium fluoroacetate",
+      "part": "Part 18 Laboratories and laboratory storerooms",
+      "file": "section-18-7.md"
+    },
+    {
+      "label": "18.8",
+      "ref": "r 18.8",
+      "heading": "Requirements respecting importation of sodium fluoroacetate",
+      "part": "Part 18 Laboratories and laboratory storerooms",
+      "file": "section-18-8.md"
+    },
+    {
+      "label": "18.9",
+      "ref": "r 18.9",
+      "heading": "Handling, packaging, and storage of approved hazardous substances",
+      "part": "Part 18 Laboratories and laboratory storerooms",
+      "file": "section-18-9.md"
+    },
+    {
+      "label": "18.10",
+      "ref": "r 18.10",
+      "heading": "Handling, packaging, and storage of unapproved hazardous substances",
+      "part": "Part 18 Laboratories and laboratory storerooms",
+      "file": "section-18-10.md"
+    },
+    {
+      "label": "18.11",
+      "ref": "r 18.11",
+      "heading": "Specifications of small containers",
+      "part": "Part 18 Laboratories and laboratory storerooms",
+      "file": "section-18-11.md"
+    },
+    {
+      "label": "18.11A",
+      "ref": "r 18.11A",
+      "heading": "Risk management plan",
+      "part": "Part 18 Laboratories and laboratory storerooms",
+      "file": "section-18-11a.md"
+    },
+    {
+      "label": "18.11B",
+      "ref": "r 18.11B",
+      "heading": "Adoption of risk management plan",
+      "part": "Part 18 Laboratories and laboratory storerooms",
+      "file": "section-18-11b.md"
+    },
+    {
+      "label": "18.11C",
+      "ref": "r 18.11C",
+      "heading": "Risk identification",
+      "part": "Part 18 Laboratories and laboratory storerooms",
+      "file": "section-18-11c.md"
+    },
+    {
+      "label": "18.11D",
+      "ref": "r 18.11D",
+      "heading": "Hierarchy of control measures to manage identified risks",
+      "part": "Part 18 Laboratories and laboratory storerooms",
+      "file": "section-18-11d.md"
+    },
+    {
+      "label": "18.11E",
+      "ref": "r 18.11E",
+      "heading": "Control measures must be effective",
+      "part": "Part 18 Laboratories and laboratory storerooms",
+      "file": "section-18-11e.md"
+    },
+    {
+      "label": "18.11F",
+      "ref": "r 18.11F",
+      "heading": "Verification of ventilation systems",
+      "part": "Part 18 Laboratories and laboratory storerooms",
+      "file": "section-18-11f.md"
+    },
+    {
+      "label": "18.11G",
+      "ref": "r 18.11G",
+      "heading": "Ongoing review of control measures",
+      "part": "Part 18 Laboratories and laboratory storerooms",
+      "file": "section-18-11g.md"
+    },
+    {
+      "label": "18.11H",
+      "ref": "r 18.11H",
+      "heading": "Three-yearly review of control measures",
+      "part": "Part 18 Laboratories and laboratory storerooms",
+      "file": "section-18-11h.md"
+    },
+    {
+      "label": "18.12",
+      "ref": "r 18.12",
+      "heading": "Laboratory manager",
+      "part": "Part 18 Laboratories and laboratory storerooms",
+      "file": "section-18-12.md"
+    },
+    {
+      "label": "18.13",
+      "ref": "r 18.13",
+      "heading": "Skill and knowledge requirements for laboratory managers",
+      "part": "Part 18 Laboratories and laboratory storerooms",
+      "file": "section-18-13.md"
+    },
+    {
+      "label": "18.14",
+      "ref": "r 18.14",
+      "heading": "Knowledge requirements for persons handling hazardous substances",
+      "part": "Part 18 Laboratories and laboratory storerooms",
+      "file": "section-18-14.md"
+    },
+    {
+      "label": "18.14A",
+      "ref": "r 18.14A",
+      "heading": "Register of laboratory workers",
+      "part": "Part 18 Laboratories and laboratory storerooms",
+      "file": "section-18-14a.md"
+    },
+    {
+      "label": "18.15",
+      "ref": "r 18.15",
+      "heading": "Emergency response plan requirements",
+      "part": "Part 18 Laboratories and laboratory storerooms",
+      "file": "section-18-15.md"
+    },
+    {
+      "label": "19.1",
+      "ref": "r 19.1",
+      "heading": "Interpretation",
+      "part": "Part 19 Tracking hazardous substances",
+      "file": "section-19-1.md"
+    },
+    {
+      "label": "19.2",
+      "ref": "r 19.2",
+      "heading": "Application of Part 19",
+      "part": "Part 19 Tracking hazardous substances",
+      "file": "section-19-2.md"
+    },
+    {
+      "label": "19.3",
+      "ref": "r 19.3",
+      "heading": "Adding to list of hazardous substances that do not require tracking",
+      "part": "Part 19 Tracking hazardous substances",
+      "file": "section-19-3.md"
+    },
+    {
+      "label": "19.4",
+      "ref": "r 19.4",
+      "heading": "Tracked substances recording information",
+      "part": "Part 19 Tracking hazardous substances",
+      "file": "section-19-4.md"
+    },
+    {
+      "label": "19.5",
+      "ref": "r 19.5",
+      "heading": "Requirement to make record available",
+      "part": "Part 19 Tracking hazardous substances",
+      "file": "section-19-5.md"
+    },
+    {
+      "label": "19.6",
+      "ref": "r 19.6",
+      "heading": "Retention of records",
+      "part": "Part 19 Tracking hazardous substances",
+      "file": "section-19-6.md"
+    },
+    {
+      "label": "19.7",
+      "ref": "r 19.7",
+      "heading": "Transfer of tracked substance",
+      "part": "Part 19 Tracking hazardous substances",
+      "file": "section-19-7.md"
+    },
+    {
+      "label": "20.1",
+      "ref": "r 20.1",
+      "heading": "Consequential amendment to Health and Safety at Work (General Risk and Workplace Management) Regulations 2016",
+      "part": "Part 20 Consequential amendment to other health and safety at work regulations",
+      "file": "section-20-1.md"
+    },
+    {
+      "label": "Schedule 1",
+      "ref": "Schedule 1",
+      "heading": "Transitional, savings, and related provisions",
+      "part": "",
+      "file": "schedule-1.md"
+    },
+    {
+      "label": "Schedule 2",
+      "ref": "Schedule 2",
+      "heading": "Hazardous substances compliance fees",
+      "part": "",
+      "file": "schedule-2.md"
+    },
+    {
+      "label": "Schedule 3",
+      "ref": "Schedule 3",
+      "heading": "Quantities of hazardous substances that require signage",
+      "part": "",
+      "file": "schedule-3.md"
+    },
+    {
+      "label": "Schedule 4",
+      "ref": "Schedule 4",
+      "heading": "Quantities of hazardous substances that require fire extinguishers",
+      "part": "",
+      "file": "schedule-4.md"
+    },
+    {
+      "label": "Schedule 5",
+      "ref": "Schedule 5",
+      "heading": "Threshold quantities for emergency response plan",
+      "part": "",
+      "file": "schedule-5.md"
+    },
+    {
+      "label": "Schedule 6",
+      "ref": "Schedule 6",
+      "heading": "Maximum quantities of certain class 1 to 5 substances permitted on passenger service vehicles",
+      "part": "",
+      "file": "schedule-6.md"
+    },
+    {
+      "label": "Schedule 7",
+      "ref": "Schedule 7",
+      "heading": "Licensing requirements for class 1 substances",
+      "part": "",
+      "file": "schedule-7.md"
+    },
+    {
+      "label": "Schedule 8",
+      "ref": "Schedule 8",
+      "heading": "Matters relevant to class 1 substances",
+      "part": "",
+      "file": "schedule-8.md"
+    },
+    {
+      "label": "Schedule 9",
+      "ref": "Schedule 9",
+      "heading": "Matters relevant to class 2, 3, and 4 substances",
+      "part": "",
+      "file": "schedule-9.md"
+    },
+    {
+      "label": "Schedule 10",
+      "ref": "Schedule 10",
+      "heading": "Matters relevant to class 5.1.1 and 5.1.2 substances",
+      "part": "",
+      "file": "schedule-10.md"
+    },
+    {
+      "label": "Schedule 11",
+      "ref": "Schedule 11",
+      "heading": "Matters relevant to class 5.2 substances",
+      "part": "",
+      "file": "schedule-11.md"
+    },
+    {
+      "label": "Schedule 12",
+      "ref": "Schedule 12",
+      "heading": "Calculation of separation distances",
+      "part": "",
+      "file": "schedule-12.md"
+    },
+    {
+      "label": "Schedule 13",
+      "ref": "Schedule 13",
+      "heading": "Class 6.1 substances that require controlled substance licence",
+      "part": "",
+      "file": "schedule-13.md"
+    },
+    {
+      "label": "Schedule 14",
+      "ref": "Schedule 14",
+      "heading": "Quantities of certain class 6 and 8 substances that must be secured if left unattended",
+      "part": "",
+      "file": "schedule-14.md"
+    },
+    {
+      "label": "Schedule 15",
+      "ref": "Schedule 15",
+      "heading": "Incompatible substances",
+      "part": "",
+      "file": "schedule-15.md"
+    },
+    {
+      "label": "Schedule 16",
+      "ref": "Schedule 16",
+      "heading": "Threshold quantities for secondary containment of class 6, 8, and 9 substances",
+      "part": "",
+      "file": "schedule-16.md"
+    },
+    {
+      "label": "Schedule 17",
+      "ref": "Schedule 17",
+      "heading": "Minimum separation distances for stores of packaged class 6.1 substances",
+      "part": "",
+      "file": "schedule-17.md"
+    },
+    {
+      "label": "Schedule 18",
+      "ref": "Schedule 18",
+      "heading": "Matters relevant to fumigants",
+      "part": "",
+      "file": "schedule-18.md"
+    },
+    {
+      "label": "Schedule 19",
+      "ref": "Schedule 19",
+      "heading": "Compliance certificates for imported UN Model Regulations cylinders",
+      "part": "",
+      "file": "schedule-19.md"
+    },
+    {
+      "label": "Schedule 20",
+      "ref": "Schedule 20",
+      "heading": "Capacity of containers containing gases under pressure",
+      "part": "",
+      "file": "schedule-20.md"
+    },
+    {
+      "label": "Schedule 21",
+      "ref": "Schedule 21",
+      "heading": "Design standards for gas containers",
+      "part": "",
+      "file": "schedule-21.md"
+    },
+    {
+      "label": "Schedule 22",
+      "ref": "Schedule 22",
+      "heading": "Intervals from manufacture for periodic tests and certificates",
+      "part": "",
+      "file": "schedule-22.md"
+    },
+    {
+      "label": "Schedule 23",
+      "ref": "Schedule 23",
+      "heading": "Forces able to be resisted by attachment of tank to chassis",
+      "part": "",
+      "file": "schedule-23.md"
+    },
+    {
+      "label": "Schedule 24",
+      "ref": "Schedule 24",
+      "heading": "Requirements for design, pre-commissioning, and in-service compliance certification of tank wagon",
+      "part": "",
+      "file": "schedule-24.md"
+    },
+    {
+      "label": "Schedule 25",
+      "ref": "Schedule 25",
+      "heading": "Separation distances for above ground stationary tanks",
+      "part": "",
+      "file": "schedule-25.md"
+    },
+    {
+      "label": "Schedule 26",
+      "ref": "Schedule 26",
+      "heading": "Tracking of hazardous substances",
+      "part": "",
+      "file": "schedule-26.md"
+    },
+    {
+      "label": "Schedule 27",
+      "ref": "Schedule 27",
+      "heading": "Information to be included in record of tracked substance",
+      "part": "",
+      "file": "schedule-27.md"
+    }
+  ]
+}

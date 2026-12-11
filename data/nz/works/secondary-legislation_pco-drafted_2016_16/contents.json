@@ -1,0 +1,242 @@
+{
+  "work_id": "secondary-legislation_pco-drafted_2016_16",
+  "title": "Health and Safety at Work (Worker Engagement, Participation, and Representation) Regulations 2016",
+  "version_id": "secondary-legislation_pco-drafted_2016_16_en_2023-06-13",
+  "as_at": "2023-06-13",
+  "status": "In force",
+  "source_xml": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/16/en/latest.xml",
+  "fetched_at": "2026-12-11",
+  "sections": [
+    {
+      "label": "1",
+      "ref": "r 1",
+      "heading": "Title",
+      "part": "",
+      "file": "section-1.md"
+    },
+    {
+      "label": "2",
+      "ref": "r 2",
+      "heading": "Commencement",
+      "part": "",
+      "file": "section-2.md"
+    },
+    {
+      "label": "3",
+      "ref": "r 3",
+      "heading": "Interpretation",
+      "part": "Part 1 Preliminary provisions",
+      "file": "section-3.md"
+    },
+    {
+      "label": "4",
+      "ref": "r 4",
+      "heading": "Transitional, savings, and related provisions",
+      "part": "Part 1 Preliminary provisions",
+      "file": "section-4.md"
+    },
+    {
+      "label": "5",
+      "ref": "r 5",
+      "heading": "High-risk sectors or industries for purposes of sections 62(4)﻿(b) and 66(3)﻿(b) of Act",
+      "part": "Part 2 Worker engagement, participation, and representation > Subpart 1 High-risk sectors or industries",
+      "file": "section-5.md"
+    },
+    {
+      "label": "6",
+      "ref": "r 6",
+      "heading": "Default ratio of health and safety representatives to workers in work group",
+      "part": "Part 2 Worker engagement, participation, and representation > Subpart 2 Work groups",
+      "file": "section-6.md"
+    },
+    {
+      "label": "7",
+      "ref": "r 7",
+      "heading": "Duty in relation to determination of work groups and number of health and safety representatives if work group does not comprise all workers in business or undertaking",
+      "part": "Part 2 Worker engagement, participation, and representation > Subpart 2 Work groups",
+      "file": "section-7.md"
+    },
+    {
+      "label": "8",
+      "ref": "r 8",
+      "heading": "Withdrawal from and variation of agreements concerning multiple PCBU work group arrangements",
+      "part": "Part 2 Worker engagement, participation, and representation > Subpart 2 Work groups",
+      "file": "section-8.md"
+    },
+    {
+      "label": "9",
+      "ref": "r 9",
+      "heading": "Eligibility to nominate candidates",
+      "part": "Part 2 Worker engagement, participation, and representation > Subpart 3 Health and safety representatives",
+      "file": "section-9.md"
+    },
+    {
+      "label": "10",
+      "ref": "r 10",
+      "heading": "Eligibility to stand for election",
+      "part": "Part 2 Worker engagement, participation, and representation > Subpart 3 Health and safety representatives",
+      "file": "section-10.md"
+    },
+    {
+      "label": "11",
+      "ref": "r 11",
+      "heading": "Eligibility to vote at election",
+      "part": "Part 2 Worker engagement, participation, and representation > Subpart 3 Health and safety representatives",
+      "file": "section-11.md"
+    },
+    {
+      "label": "12",
+      "ref": "r 12",
+      "heading": "Duty in relation to timing of election requested by worker",
+      "part": "Part 2 Worker engagement, participation, and representation > Subpart 3 Health and safety representatives",
+      "file": "section-12.md"
+    },
+    {
+      "label": "13",
+      "ref": "r 13",
+      "heading": "Elections",
+      "part": "Part 2 Worker engagement, participation, and representation > Subpart 3 Health and safety representatives",
+      "file": "section-13.md"
+    },
+    {
+      "label": "14",
+      "ref": "r 14",
+      "heading": "Secret ballots",
+      "part": "Part 2 Worker engagement, participation, and representation > Subpart 3 Health and safety representatives",
+      "file": "section-14.md"
+    },
+    {
+      "label": "15",
+      "ref": "r 15",
+      "heading": "Candidates elected if nominations fewer than or equal to vacancies",
+      "part": "Part 2 Worker engagement, participation, and representation > Subpart 3 Health and safety representatives",
+      "file": "section-15.md"
+    },
+    {
+      "label": "16",
+      "ref": "r 16",
+      "heading": "Duty in relation to election",
+      "part": "Part 2 Worker engagement, participation, and representation > Subpart 3 Health and safety representatives",
+      "file": "section-16.md"
+    },
+    {
+      "label": "17",
+      "ref": "r 17",
+      "heading": "Prohibition on unreasonable delay of election and interfering with or influencing workers voting in election",
+      "part": "Part 2 Worker engagement, participation, and representation > Subpart 3 Health and safety representatives",
+      "file": "section-17.md"
+    },
+    {
+      "label": "18",
+      "ref": "r 18",
+      "heading": "Term of office for health and safety representatives",
+      "part": "Part 2 Worker engagement, participation, and representation > Subpart 3 Health and safety representatives",
+      "file": "section-18.md"
+    },
+    {
+      "label": "19",
+      "ref": "r 19",
+      "heading": "Resignation and removal from office of health and safety representatives",
+      "part": "Part 2 Worker engagement, participation, and representation > Subpart 3 Health and safety representatives",
+      "file": "section-19.md"
+    },
+    {
+      "label": "20",
+      "ref": "r 20",
+      "heading": "Duty to maintain list of health and safety representatives",
+      "part": "Part 2 Worker engagement, participation, and representation > Subpart 3 Health and safety representatives",
+      "file": "section-20.md"
+    },
+    {
+      "label": "21",
+      "ref": "r 21",
+      "heading": "Training required for purposes of sections 70(a) and 85(a) of Act",
+      "part": "Part 2 Worker engagement, participation, and representation > Subpart 3 Health and safety representatives",
+      "file": "section-21.md"
+    },
+    {
+      "label": "22",
+      "ref": "r 22",
+      "heading": "Types of health and safety representative training",
+      "part": "Part 2 Worker engagement, participation, and representation > Subpart 3 Health and safety representatives",
+      "file": "section-22.md"
+    },
+    {
+      "label": "23",
+      "ref": "r 23",
+      "heading": "Choice of training",
+      "part": "Part 2 Worker engagement, participation, and representation > Subpart 3 Health and safety representatives",
+      "file": "section-23.md"
+    },
+    {
+      "label": "24",
+      "ref": "r 24",
+      "heading": "Duty in relation to access to training for health and safety representatives",
+      "part": "Part 2 Worker engagement, participation, and representation > Subpart 3 Health and safety representatives",
+      "file": "section-24.md"
+    },
+    {
+      "label": "25",
+      "ref": "r 25",
+      "heading": "Sharing of costs for training in multiple PCBU arrangements",
+      "part": "Part 2 Worker engagement, participation, and representation > Subpart 3 Health and safety representatives",
+      "file": "section-25.md"
+    },
+    {
+      "label": "26",
+      "ref": "r 26",
+      "heading": "Duty in relation to maximum total number of days’ paid leave to be allowed to health and safety representatives for training",
+      "part": "Part 2 Worker engagement, participation, and representation > Subpart 3 Health and safety representatives",
+      "file": "section-26.md"
+    },
+    {
+      "label": "27",
+      "ref": "r 27",
+      "heading": "Duty to give notice of decision on health and safety committee",
+      "part": "Part 2 Worker engagement, participation, and representation > Subpart 4 Health and safety committees",
+      "file": "section-27.md"
+    },
+    {
+      "label": "28",
+      "ref": "r 28",
+      "heading": "Membership of health and safety committees",
+      "part": "Part 2 Worker engagement, participation, and representation > Subpart 4 Health and safety committees",
+      "file": "section-28.md"
+    },
+    {
+      "label": "29",
+      "ref": "r 29",
+      "heading": "Meeting requirements for health and safety committees",
+      "part": "Part 2 Worker engagement, participation, and representation > Subpart 4 Health and safety committees",
+      "file": "section-29.md"
+    },
+    {
+      "label": "30",
+      "ref": "r 30",
+      "heading": "Issue that inspector may decide under section 99(3) of Act",
+      "part": "Part 2 Worker engagement, participation, and representation > Subpart 5 Specified issue for purposes of section 99(3) of Act",
+      "file": "section-30.md"
+    },
+    {
+      "label": "Schedule 1",
+      "ref": "Schedule 1",
+      "heading": "Transitional, savings, and related provisions",
+      "part": "",
+      "file": "schedule-1.md"
+    },
+    {
+      "label": "Schedule 2",
+      "ref": "Schedule 2",
+      "heading": "High-risk sectors or industries",
+      "part": "",
+      "file": "schedule-2.md"
+    },
+    {
+      "label": "Schedule 3",
+      "ref": "Schedule 3",
+      "heading": "Types of work or sectors excluded from high-risk sectors or industries",
+      "part": "",
+      "file": "schedule-3.md"
+    }
+  ]
+}

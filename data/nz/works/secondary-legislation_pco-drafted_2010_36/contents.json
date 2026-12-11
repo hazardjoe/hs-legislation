@@ -1,0 +1,1299 @@
+{
+  "work_id": "secondary-legislation_pco-drafted_2010_36",
+  "title": "Electricity (Safety) Regulations 2010",
+  "version_id": "secondary-legislation_pco-drafted_2010_36_en_2026-10-02",
+  "as_at": "2026-10-02",
+  "status": "In force",
+  "source_xml": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/36/en/latest.xml",
+  "fetched_at": "2026-12-11",
+  "sections": [
+    {
+      "label": "1",
+      "ref": "r 1",
+      "heading": "Title",
+      "part": "",
+      "file": "section-1.md"
+    },
+    {
+      "label": "2",
+      "ref": "r 2",
+      "heading": "Commencement",
+      "part": "",
+      "file": "section-2.md"
+    },
+    {
+      "label": "3",
+      "ref": "r 3",
+      "heading": "Application: things these regulations do not apply to",
+      "part": "Part 1 Preliminary provisions",
+      "file": "section-3.md"
+    },
+    {
+      "label": "4",
+      "ref": "r 4",
+      "heading": "Interpretation",
+      "part": "Part 1 Preliminary provisions",
+      "file": "section-4.md"
+    },
+    {
+      "label": "5",
+      "ref": "r 5",
+      "heading": "Meanings of electrically safe and electrically unsafe",
+      "part": "Part 1 Preliminary provisions",
+      "file": "section-5.md"
+    },
+    {
+      "label": "6",
+      "ref": "r 6",
+      "heading": "Prescribed electrical work",
+      "part": "Part 1 Preliminary provisions",
+      "file": "section-6.md"
+    },
+    {
+      "label": "6A",
+      "ref": "r 6A",
+      "heading": "Meaning of low-risk, high-risk, and general prescribed electrical work",
+      "part": "Part 1 Preliminary provisions",
+      "file": "section-6a.md"
+    },
+    {
+      "label": "7",
+      "ref": "r 7",
+      "heading": "Connectable installations",
+      "part": "Part 1 Preliminary provisions",
+      "file": "section-7.md"
+    },
+    {
+      "label": "8",
+      "ref": "r 8",
+      "heading": "IEC shock current standards",
+      "part": "Part 1 Preliminary provisions",
+      "file": "section-8.md"
+    },
+    {
+      "label": "8A",
+      "ref": "r 8A",
+      "heading": "Transitional, savings, and related provisions",
+      "part": "Part 1 Preliminary provisions",
+      "file": "section-8a.md"
+    },
+    {
+      "label": "9",
+      "ref": "r 9",
+      "heading": "New Zealand ambient temperature",
+      "part": "Part 1 Preliminary provisions",
+      "file": "section-9.md"
+    },
+    {
+      "label": "10",
+      "ref": "r 10",
+      "heading": "Level 1 and level 2 penalties defined",
+      "part": "Part 1 Preliminary provisions",
+      "file": "section-10.md"
+    },
+    {
+      "label": "11",
+      "ref": "r 11",
+      "heading": "Strict liability offences",
+      "part": "Part 1 Preliminary provisions",
+      "file": "section-11.md"
+    },
+    {
+      "label": "12",
+      "ref": "r 12",
+      "heading": "Infringement offences",
+      "part": "Part 1 Preliminary provisions",
+      "file": "section-12.md"
+    },
+    {
+      "label": "13",
+      "ref": "r 13",
+      "heading": "Doing work on works, installations, fittings, and appliances",
+      "part": "Part 2 General safety requirements",
+      "file": "section-13.md"
+    },
+    {
+      "label": "14",
+      "ref": "r 14",
+      "heading": "Designing works, installations, fittings, and appliances",
+      "part": "Part 2 General safety requirements",
+      "file": "section-14.md"
+    },
+    {
+      "label": "14A",
+      "ref": "r 14A",
+      "heading": "Manufacturer's instructions",
+      "part": "Part 2 General safety requirements",
+      "file": "section-14a.md"
+    },
+    {
+      "label": "15",
+      "ref": "r 15",
+      "heading": "Using works, installations, fittings, appliances, and associated equipment",
+      "part": "Part 2 General safety requirements",
+      "file": "section-15.md"
+    },
+    {
+      "label": "15A",
+      "ref": "r 15A",
+      "heading": "Fittings and appliances at rented residential premises",
+      "part": "Part 2 General safety requirements",
+      "file": "section-15a.md"
+    },
+    {
+      "label": "16",
+      "ref": "r 16",
+      "heading": "Minimising risk of contact with live conductive parts",
+      "part": "Part 2 General safety requirements",
+      "file": "section-16.md"
+    },
+    {
+      "label": "17",
+      "ref": "r 17",
+      "heading": "Maintaining safe distances",
+      "part": "Part 2 General safety requirements",
+      "file": "section-17.md"
+    },
+    {
+      "label": "18",
+      "ref": "r 18",
+      "heading": "Notices where high voltages used, generated, or transmitted",
+      "part": "Part 2 General safety requirements",
+      "file": "section-18.md"
+    },
+    {
+      "label": "18A",
+      "ref": "r 18A",
+      "heading": "Signs when carrying out prescribed electrical work",
+      "part": "Part 2 General safety requirements",
+      "file": "section-18a.md"
+    },
+    {
+      "label": "19",
+      "ref": "r 19",
+      "heading": "Notifying WorkSafe of danger",
+      "part": "Part 2 General safety requirements",
+      "file": "section-19.md"
+    },
+    {
+      "label": "20",
+      "ref": "r 20",
+      "heading": "Electrically unsafe works and installations",
+      "part": "Part 2 General safety requirements",
+      "file": "section-20.md"
+    },
+    {
+      "label": "21",
+      "ref": "r 21",
+      "heading": "Electrically safe single-wire earth return systems",
+      "part": "Part 2 General safety requirements",
+      "file": "section-21.md"
+    },
+    {
+      "label": "22",
+      "ref": "r 22",
+      "heading": "Electrically unsafe low voltage fittings",
+      "part": "Part 2 General safety requirements",
+      "file": "section-22.md"
+    },
+    {
+      "label": "23",
+      "ref": "r 23",
+      "heading": "Electrically unsafe appliances",
+      "part": "Part 2 General safety requirements",
+      "file": "section-23.md"
+    },
+    {
+      "label": "24",
+      "ref": "r 24",
+      "heading": "Electrically unsafe RCDs",
+      "part": "Part 2 General safety requirements",
+      "file": "section-24.md"
+    },
+    {
+      "label": "24A",
+      "ref": "r 24A",
+      "heading": "Electrically unsafe safety-critical equipment",
+      "part": "Part 2 General safety requirements",
+      "file": "section-24a.md"
+    },
+    {
+      "label": "24B",
+      "ref": "r 24B",
+      "heading": "Electrically unsafe electrical work in relation to certain mining electrical equipment",
+      "part": "Part 2 General safety requirements",
+      "file": "section-24b.md"
+    },
+    {
+      "label": "25",
+      "ref": "r 25",
+      "heading": "Specific installations, fittings, and appliances deemed to be electrically safe",
+      "part": "Part 2 General safety requirements",
+      "file": "section-25.md"
+    },
+    {
+      "label": "26",
+      "ref": "r 26",
+      "heading": "When fittings and appliances in use deemed to be electrically safe",
+      "part": "Part 2 General safety requirements",
+      "file": "section-26.md"
+    },
+    {
+      "label": "27",
+      "ref": "r 27",
+      "heading": "Systems in general",
+      "part": "Part 3 Systems of supply",
+      "file": "section-27.md"
+    },
+    {
+      "label": "28",
+      "ref": "r 28",
+      "heading": "Voltage supply to installations",
+      "part": "Part 3 Systems of supply",
+      "file": "section-28.md"
+    },
+    {
+      "label": "29",
+      "ref": "r 29",
+      "heading": "Frequency of electricity supplied",
+      "part": "Part 3 Systems of supply",
+      "file": "section-29.md"
+    },
+    {
+      "label": "30",
+      "ref": "r 30",
+      "heading": "Requirements relating to safety of electricity supplied",
+      "part": "Part 3 Systems of supply",
+      "file": "section-30.md"
+    },
+    {
+      "label": "31",
+      "ref": "r 31",
+      "heading": "Requirements relating to quality of supply",
+      "part": "Part 3 Systems of supply",
+      "file": "section-31.md"
+    },
+    {
+      "label": "32",
+      "ref": "r 32",
+      "heading": "Protection against fault currents",
+      "part": "Part 3 Systems of supply",
+      "file": "section-32.md"
+    },
+    {
+      "label": "33",
+      "ref": "r 33",
+      "heading": "Requirements relating to construction of, or work in vicinity of, telecommunications equipment",
+      "part": "Part 3 Systems of supply",
+      "file": "section-33.md"
+    },
+    {
+      "label": "33A",
+      "ref": "r 33A",
+      "heading": "Limits of operation of SWER systems in relation to telecommunications",
+      "part": "Part 3 Systems of supply",
+      "file": "section-33a.md"
+    },
+    {
+      "label": "34",
+      "ref": "r 34",
+      "heading": "Protective fittings for works",
+      "part": "Part 4 Safety of works",
+      "file": "section-34.md"
+    },
+    {
+      "label": "35",
+      "ref": "r 35",
+      "heading": "Interference with, or movement of, works",
+      "part": "Part 4 Safety of works",
+      "file": "section-35.md"
+    },
+    {
+      "label": "36",
+      "ref": "r 36",
+      "heading": "Generating facilities and substations",
+      "part": "Part 4 Safety of works",
+      "file": "section-36.md"
+    },
+    {
+      "label": "37",
+      "ref": "r 37",
+      "heading": "Works constructed as low voltage installations",
+      "part": "Part 4 Safety of works",
+      "file": "section-37.md"
+    },
+    {
+      "label": "37A",
+      "ref": "r 37A",
+      "heading": "Trolley bus supply systems must be treated as works",
+      "part": "Part 4 Safety of works",
+      "file": "section-37a.md"
+    },
+    {
+      "label": "38",
+      "ref": "r 38",
+      "heading": "Testing works before connecting to supply",
+      "part": "Part 4 Safety of works",
+      "file": "section-38.md"
+    },
+    {
+      "label": "39",
+      "ref": "r 39",
+      "heading": "Regulations 40 to 46 do not apply to works covered by audited safety management systems",
+      "part": "Part 4 Safety of works",
+      "file": "section-39.md"
+    },
+    {
+      "label": "40",
+      "ref": "r 40",
+      "heading": "Safety checks of works",
+      "part": "Part 4 Safety of works",
+      "file": "section-40.md"
+    },
+    {
+      "label": "41",
+      "ref": "r 41",
+      "heading": "Structural loading on works",
+      "part": "Part 4 Safety of works",
+      "file": "section-41.md"
+    },
+    {
+      "label": "42",
+      "ref": "r 42",
+      "heading": "Requirements for earthing systems in works",
+      "part": "Part 4 Safety of works",
+      "file": "section-42.md"
+    },
+    {
+      "label": "43",
+      "ref": "r 43",
+      "heading": "Isolation fittings for works",
+      "part": "Part 4 Safety of works",
+      "file": "section-43.md"
+    },
+    {
+      "label": "44",
+      "ref": "r 44",
+      "heading": "High voltage conductors of overhead electric lines",
+      "part": "Part 4 Safety of works",
+      "file": "section-44.md"
+    },
+    {
+      "label": "45",
+      "ref": "r 45",
+      "heading": "Permanent notices on works",
+      "part": "Part 4 Safety of works",
+      "file": "section-45.md"
+    },
+    {
+      "label": "46",
+      "ref": "r 46",
+      "heading": "Keeping records and plans",
+      "part": "Part 4 Safety of works",
+      "file": "section-46.md"
+    },
+    {
+      "label": "47",
+      "ref": "r 47",
+      "heading": "Overview",
+      "part": "Part 4 Safety of works",
+      "file": "section-47.md"
+    },
+    {
+      "label": "48",
+      "ref": "r 48",
+      "heading": "What safety management systems must do",
+      "part": "Part 4 Safety of works",
+      "file": "section-48.md"
+    },
+    {
+      "label": "49",
+      "ref": "r 49",
+      "heading": "Substantive requirements of safety management systems",
+      "part": "Part 4 Safety of works",
+      "file": "section-49.md"
+    },
+    {
+      "label": "50",
+      "ref": "r 50",
+      "heading": "Documentation of safety management systems",
+      "part": "Part 4 Safety of works",
+      "file": "section-50.md"
+    },
+    {
+      "label": "51",
+      "ref": "r 51",
+      "heading": "Audit of safety management systems",
+      "part": "Part 4 Safety of works",
+      "file": "section-51.md"
+    },
+    {
+      "label": "52",
+      "ref": "r 52",
+      "heading": "Audit certificate for safety management systems",
+      "part": "Part 4 Safety of works",
+      "file": "section-52.md"
+    },
+    {
+      "label": "53",
+      "ref": "r 53",
+      "heading": "Statutory declaration by safety management system operator",
+      "part": "Part 4 Safety of works",
+      "file": "section-53.md"
+    },
+    {
+      "label": "54",
+      "ref": "r 54",
+      "heading": "Cancellation of audit certificate",
+      "part": "Part 4 Safety of works",
+      "file": "section-54.md"
+    },
+    {
+      "label": "55",
+      "ref": "r 55",
+      "heading": "Certification and declaration deemed to be compliance with section 61A of Act",
+      "part": "Part 4 Safety of works",
+      "file": "section-55.md"
+    },
+    {
+      "label": "56",
+      "ref": "r 56",
+      "heading": "Offences by accredited auditors",
+      "part": "Part 4 Safety of works",
+      "file": "section-56.md"
+    },
+    {
+      "label": "57",
+      "ref": "r 57",
+      "heading": "Exemption for domestic electrical wiring work",
+      "part": "Part 5 Safety of installations",
+      "file": "section-57.md"
+    },
+    {
+      "label": "58",
+      "ref": "r 58",
+      "heading": "Certified designs",
+      "part": "Part 5 Safety of installations",
+      "file": "section-58.md"
+    },
+    {
+      "label": "59",
+      "ref": "r 59",
+      "heading": "Low and extra-low voltage installations to comply with AS/NZS 3000",
+      "part": "Part 5 Safety of installations",
+      "file": "section-59.md"
+    },
+    {
+      "label": "60",
+      "ref": "r 60",
+      "heading": "Certain installations must comply with Part 2 of AS/NZS 3000",
+      "part": "Part 5 Safety of installations",
+      "file": "section-60.md"
+    },
+    {
+      "label": "61",
+      "ref": "r 61",
+      "heading": "Specific rules for installations under Part 1 of AS/NZS 3000",
+      "part": "Part 5 Safety of installations",
+      "file": "section-61.md"
+    },
+    {
+      "label": "61AA",
+      "ref": "r 61AA",
+      "heading": "Installations in excavated areas must comply with AS/NZS 3007",
+      "part": "Part 5 Safety of installations",
+      "file": "section-61aa.md"
+    },
+    {
+      "label": "61A",
+      "ref": "r 61A",
+      "heading": "Rule about 3-pin flat-pin socket-outlets in low voltage installations",
+      "part": "Part 5 Safety of installations",
+      "file": "section-61a.md"
+    },
+    {
+      "label": "62",
+      "ref": "r 62",
+      "heading": "High voltage installations treated as if works",
+      "part": "Part 5 Safety of installations",
+      "file": "section-62.md"
+    },
+    {
+      "label": "63",
+      "ref": "r 63",
+      "heading": "Testing prescribed electrical work on low and extra-low voltage installations",
+      "part": "Part 5 Safety of installations",
+      "file": "section-63.md"
+    },
+    {
+      "label": "64",
+      "ref": "r 64",
+      "heading": "Testing prescribed electrical work on high voltage installations",
+      "part": "Part 5 Safety of installations",
+      "file": "section-64.md"
+    },
+    {
+      "label": "65",
+      "ref": "r 65",
+      "heading": "Requirement for certificate of compliance",
+      "part": "Part 5 Safety of installations",
+      "file": "section-65.md"
+    },
+    {
+      "label": "66",
+      "ref": "r 66",
+      "heading": "Content of certificate of compliance",
+      "part": "Part 5 Safety of installations",
+      "file": "section-66.md"
+    },
+    {
+      "label": "67",
+      "ref": "r 67",
+      "heading": "Information recorded on certificate of compliance",
+      "part": "Part 5 Safety of installations",
+      "file": "section-67.md"
+    },
+    {
+      "label": "68",
+      "ref": "r 68",
+      "heading": "Who may issue certificate of compliance",
+      "part": "Part 5 Safety of installations",
+      "file": "section-68.md"
+    },
+    {
+      "label": "69",
+      "ref": "r 69",
+      "heading": "Offences relating to certificates of compliance",
+      "part": "Part 5 Safety of installations",
+      "file": "section-69.md"
+    },
+    {
+      "label": "70",
+      "ref": "r 70",
+      "heading": "High-risk prescribed electrical work to be inspected",
+      "part": "Part 5 Safety of installations",
+      "file": "section-70.md"
+    },
+    {
+      "label": "71",
+      "ref": "r 71",
+      "heading": "Who may carry out inspection",
+      "part": "Part 5 Safety of installations",
+      "file": "section-71.md"
+    },
+    {
+      "label": "72",
+      "ref": "r 72",
+      "heading": "Record of inspection",
+      "part": "Part 5 Safety of installations",
+      "file": "section-72.md"
+    },
+    {
+      "label": "72A",
+      "ref": "r 72A",
+      "heading": "What happens to records of inspection",
+      "part": "Part 5 Safety of installations",
+      "file": "section-72a.md"
+    },
+    {
+      "label": "73",
+      "ref": "r 73",
+      "heading": "Offences relating to inspection",
+      "part": "Part 5 Safety of installations",
+      "file": "section-73.md"
+    },
+    {
+      "label": "73A",
+      "ref": "r 73A",
+      "heading": "Before connecting installations to power supply",
+      "part": "Part 5 Safety of installations",
+      "file": "section-73a.md"
+    },
+    {
+      "label": "73B",
+      "ref": "r 73B",
+      "heading": "Offence relating to connection",
+      "part": "Part 5 Safety of installations",
+      "file": "section-73b.md"
+    },
+    {
+      "label": "74",
+      "ref": "r 74",
+      "heading": "Reconnecting or restoring power supply to certain low voltage installations",
+      "part": "Part 5 Safety of installations",
+      "file": "section-74.md"
+    },
+    {
+      "label": "74A",
+      "ref": "r 74A",
+      "heading": "Electrical safety certification",
+      "part": "Part 5 Safety of installations",
+      "file": "section-74a.md"
+    },
+    {
+      "label": "74B",
+      "ref": "r 74B",
+      "heading": "Exception for operators with maintenance management systems",
+      "part": "Part 5 Safety of installations",
+      "file": "section-74b.md"
+    },
+    {
+      "label": "74C",
+      "ref": "r 74C",
+      "heading": "Time when electrical safety certificate to be issued",
+      "part": "Part 5 Safety of installations",
+      "file": "section-74c.md"
+    },
+    {
+      "label": "74D",
+      "ref": "r 74D",
+      "heading": "Offences relating to electrical safety certificates",
+      "part": "Part 5 Safety of installations",
+      "file": "section-74d.md"
+    },
+    {
+      "label": "74E",
+      "ref": "r 74E",
+      "heading": "What happens to certificates of compliance",
+      "part": "Part 5 Safety of installations",
+      "file": "section-74e.md"
+    },
+    {
+      "label": "74F",
+      "ref": "r 74F",
+      "heading": "Details of high-risk work to be lodged on database",
+      "part": "Part 5 Safety of installations",
+      "file": "section-74f.md"
+    },
+    {
+      "label": "74G",
+      "ref": "r 74G",
+      "heading": "What happens to electrical safety certificates",
+      "part": "Part 5 Safety of installations",
+      "file": "section-74g.md"
+    },
+    {
+      "label": "74H",
+      "ref": "r 74H",
+      "heading": "Offences relating to record-keeping",
+      "part": "Part 5 Safety of installations",
+      "file": "section-74h.md"
+    },
+    {
+      "label": "74I",
+      "ref": "r 74I",
+      "heading": "Location of installations",
+      "part": "Part 5 Safety of installations",
+      "file": "section-74i.md"
+    },
+    {
+      "label": "75",
+      "ref": "r 75",
+      "heading": "Periodic assessments of certain installations",
+      "part": "Part 5 Safety of installations",
+      "file": "section-75.md"
+    },
+    {
+      "label": "76",
+      "ref": "r 76",
+      "heading": "No supply without warrant of electrical fitness",
+      "part": "Part 5 Safety of installations",
+      "file": "section-76.md"
+    },
+    {
+      "label": "77",
+      "ref": "r 77",
+      "heading": "Restrictions on use of connectable installations",
+      "part": "Part 5 Safety of installations",
+      "file": "section-77.md"
+    },
+    {
+      "label": "78",
+      "ref": "r 78",
+      "heading": "Issue of warrants of electrical fitness for connectable installations",
+      "part": "Part 5 Safety of installations",
+      "file": "section-78.md"
+    },
+    {
+      "label": "78A",
+      "ref": "r 78A",
+      "heading": "Interpretation",
+      "part": "Part 5A Mining electrical equipment and conductors",
+      "file": "section-78a.md"
+    },
+    {
+      "label": "78B",
+      "ref": "r 78B",
+      "heading": "Obligations in relation to alluvial mining operations and quarrying operations",
+      "part": "Part 5A Mining electrical equipment and conductors",
+      "file": "section-78b.md"
+    },
+    {
+      "label": "78C",
+      "ref": "r 78C",
+      "heading": "Standards for equipment at alluvial mining operations and quarrying operations",
+      "part": "Part 5A Mining electrical equipment and conductors",
+      "file": "section-78c.md"
+    },
+    {
+      "label": "78D",
+      "ref": "r 78D",
+      "heading": "Periodic assessment of equipment and conductors at alluvial mining operations and quarrying operations",
+      "part": "Part 5A Mining electrical equipment and conductors",
+      "file": "section-78d.md"
+    },
+    {
+      "label": "78E",
+      "ref": "r 78E",
+      "heading": "Obligations in relation to opencast mining operations",
+      "part": "Part 5A Mining electrical equipment and conductors",
+      "file": "section-78e.md"
+    },
+    {
+      "label": "78F",
+      "ref": "r 78F",
+      "heading": "Standards for equipment at opencast mining operations",
+      "part": "Part 5A Mining electrical equipment and conductors",
+      "file": "section-78f.md"
+    },
+    {
+      "label": "78G",
+      "ref": "r 78G",
+      "heading": "Safety assessment programmes at opencast mining operations",
+      "part": "Part 5A Mining electrical equipment and conductors",
+      "file": "section-78g.md"
+    },
+    {
+      "label": "78H",
+      "ref": "r 78H",
+      "heading": "Obligations in relation to tunnelling operations",
+      "part": "Part 5A Mining electrical equipment and conductors",
+      "file": "section-78h.md"
+    },
+    {
+      "label": "78I",
+      "ref": "r 78I",
+      "heading": "Obligations in relation to underground mining operations",
+      "part": "Part 5A Mining electrical equipment and conductors",
+      "file": "section-78i.md"
+    },
+    {
+      "label": "78J",
+      "ref": "r 78J",
+      "heading": "Certified designs for mining electrical equipment and conductors at tunnelling operations and underground mining operations",
+      "part": "Part 5A Mining electrical equipment and conductors",
+      "file": "section-78j.md"
+    },
+    {
+      "label": "78K",
+      "ref": "r 78K",
+      "heading": "Safety assessment programmes at tunnelling operations and underground mining operations",
+      "part": "Part 5A Mining electrical equipment and conductors",
+      "file": "section-78k.md"
+    },
+    {
+      "label": "78L",
+      "ref": "r 78L",
+      "heading": "General offences",
+      "part": "Part 5A Mining electrical equipment and conductors",
+      "file": "section-78l.md"
+    },
+    {
+      "label": "78M",
+      "ref": "r 78M",
+      "heading": "Obligations in relation to tourist mining operations",
+      "part": "Part 5A Mining electrical equipment and conductors",
+      "file": "section-78m.md"
+    },
+    {
+      "label": "79",
+      "ref": "r 79",
+      "heading": "Maintenance of domestic appliances",
+      "part": "Part 6 Safety of fittings and appliances",
+      "file": "section-79.md"
+    },
+    {
+      "label": "80",
+      "ref": "r 80",
+      "heading": "New and used fittings and appliances to be electrically safe",
+      "part": "Part 6 Safety of fittings and appliances",
+      "file": "section-80.md"
+    },
+    {
+      "label": "81",
+      "ref": "r 81",
+      "heading": "Evidence of compliance with standards",
+      "part": "Part 6 Safety of fittings and appliances",
+      "file": "section-81.md"
+    },
+    {
+      "label": "82",
+      "ref": "r 82",
+      "heading": "Offences relating to false or incorrect marking",
+      "part": "Part 6 Safety of fittings and appliances",
+      "file": "section-82.md"
+    },
+    {
+      "label": "83",
+      "ref": "r 83",
+      "heading": "Supplier declaration of conformity required before sale of declared medium risk articles",
+      "part": "Part 6 Safety of fittings and appliances",
+      "file": "section-83.md"
+    },
+    {
+      "label": "83A",
+      "ref": "r 83A",
+      "heading": "Deemed approval by WorkSafe for sale of medium risk EESS products",
+      "part": "Part 6 Safety of fittings and appliances",
+      "file": "section-83a.md"
+    },
+    {
+      "label": "84",
+      "ref": "r 84",
+      "heading": "Declared high risk articles not to be sold unless approved",
+      "part": "Part 6 Safety of fittings and appliances",
+      "file": "section-84.md"
+    },
+    {
+      "label": "85",
+      "ref": "r 85",
+      "heading": "Approval by WorkSafe for sale of declared high risk articles",
+      "part": "Part 6 Safety of fittings and appliances",
+      "file": "section-85.md"
+    },
+    {
+      "label": "86",
+      "ref": "r 86",
+      "heading": "Deemed approval by WorkSafe for sale of declared high risk articles",
+      "part": "Part 6 Safety of fittings and appliances",
+      "file": "section-86.md"
+    },
+    {
+      "label": "86A",
+      "ref": "r 86A",
+      "heading": "Deemed approval by WorkSafe for sale of high risk EESS products",
+      "part": "Part 6 Safety of fittings and appliances",
+      "file": "section-86a.md"
+    },
+    {
+      "label": "87",
+      "ref": "r 87",
+      "heading": "Prohibitions relating to fittings and appliances",
+      "part": "Part 6 Safety of fittings and appliances",
+      "file": "section-87.md"
+    },
+    {
+      "label": "88",
+      "ref": "r 88",
+      "heading": "Supply of electricity to hand-held appliances",
+      "part": "Part 6 Safety of fittings and appliances",
+      "file": "section-88.md"
+    },
+    {
+      "label": "89",
+      "ref": "r 89",
+      "heading": "Use of hand-held appliances in certain high-risk situations",
+      "part": "Part 6 Safety of fittings and appliances",
+      "file": "section-89.md"
+    },
+    {
+      "label": "89A",
+      "ref": "r 89A",
+      "heading": "Use of hand-held appliances in cramped spaces",
+      "part": "Part 6 Safety of fittings and appliances",
+      "file": "section-89a.md"
+    },
+    {
+      "label": "90",
+      "ref": "r 90",
+      "heading": "Testing appliances after certain work done on them",
+      "part": "Part 6 Safety of fittings and appliances",
+      "file": "section-90.md"
+    },
+    {
+      "label": "91",
+      "ref": "r 91",
+      "heading": "Periodic assessment of electrical medical devices",
+      "part": "Part 6 Safety of fittings and appliances",
+      "file": "section-91.md"
+    },
+    {
+      "label": "92",
+      "ref": "r 92",
+      "heading": "Limits of work that supervised persons may do",
+      "part": "Part 7 Registration, employer licences, and Board provisions",
+      "file": "section-92.md"
+    },
+    {
+      "label": "93",
+      "ref": "r 93",
+      "heading": "Limits of work that trainees may do",
+      "part": "Part 7 Registration, employer licences, and Board provisions",
+      "file": "section-93.md"
+    },
+    {
+      "label": "94",
+      "ref": "r 94",
+      "heading": "Requirements for system of operation of holders of employer licences",
+      "part": "Part 7 Registration, employer licences, and Board provisions",
+      "file": "section-94.md"
+    },
+    {
+      "label": "95",
+      "ref": "r 95",
+      "heading": "Certification of system of operation",
+      "part": "Part 7 Registration, employer licences, and Board provisions",
+      "file": "section-95.md"
+    },
+    {
+      "label": "96",
+      "ref": "r 96",
+      "heading": "Approved persons",
+      "part": "Part 7 Registration, employer licences, and Board provisions",
+      "file": "section-96.md"
+    },
+    {
+      "label": "97",
+      "ref": "r 97",
+      "heading": "Search criteria for register of electrical workers",
+      "part": "Part 7 Registration, employer licences, and Board provisions",
+      "file": "section-97.md"
+    },
+    {
+      "label": "98",
+      "ref": "r 98",
+      "heading": "Form of complaints",
+      "part": "Part 7 Registration, employer licences, and Board provisions",
+      "file": "section-98.md"
+    },
+    {
+      "label": "99",
+      "ref": "r 99",
+      "heading": "Fees payable to Board",
+      "part": "Part 7 Registration, employer licences, and Board provisions",
+      "file": "section-99.md"
+    },
+    {
+      "label": "100",
+      "ref": "r 100",
+      "heading": "Safety responsibilities of person who carries out work",
+      "part": "Part 8 Working practices",
+      "file": "section-100.md"
+    },
+    {
+      "label": "101",
+      "ref": "r 101",
+      "heading": "Responsibility of employers for safety of employees",
+      "part": "Part 8 Working practices",
+      "file": "section-101.md"
+    },
+    {
+      "label": "102",
+      "ref": "r 102",
+      "heading": "Work on live high voltage overhead electric lines",
+      "part": "Part 8 Working practices",
+      "file": "section-102.md"
+    },
+    {
+      "label": "103",
+      "ref": "r 103",
+      "heading": "Work on live conductors of low voltage overhead electric lines in installations",
+      "part": "Part 8 Working practices",
+      "file": "section-103.md"
+    },
+    {
+      "label": "103A",
+      "ref": "r 103A",
+      "heading": "Work on or near bare live conductors in alluvial mining operations, mining operations, and quarrying operations",
+      "part": "Part 8 Working practices",
+      "file": "section-103a.md"
+    },
+    {
+      "label": "104",
+      "ref": "r 104",
+      "heading": "Work on isolated high voltage fittings",
+      "part": "Part 8 Working practices",
+      "file": "section-104.md"
+    },
+    {
+      "label": "105",
+      "ref": "r 105",
+      "heading": "Work stringing additional conductors between poles or other supports",
+      "part": "Part 8 Working practices",
+      "file": "section-105.md"
+    },
+    {
+      "label": "106",
+      "ref": "r 106",
+      "heading": "Notices when working on works and installations",
+      "part": "Part 8 Working practices",
+      "file": "section-106.md"
+    },
+    {
+      "label": "107",
+      "ref": "r 107",
+      "heading": "Offences relating to Part 8",
+      "part": "Part 8 Working practices",
+      "file": "section-107.md"
+    },
+    {
+      "label": "108",
+      "ref": "r 108",
+      "heading": "WorkSafe's power to prescribe forms, etc",
+      "part": "Part 9 Miscellaneous",
+      "file": "section-108.md"
+    },
+    {
+      "label": "109",
+      "ref": "r 109",
+      "heading": "WorkSafe's power to exempt from requirements",
+      "part": "Part 9 Miscellaneous",
+      "file": "section-109.md"
+    },
+    {
+      "label": "110",
+      "ref": "r 110",
+      "heading": "Issuing urgent instructions, orders, or requirements",
+      "part": "Part 9 Miscellaneous",
+      "file": "section-110.md"
+    },
+    {
+      "label": "111",
+      "ref": "r 111",
+      "heading": "Gazette notices to be published on Internet site",
+      "part": "Part 9 Miscellaneous",
+      "file": "section-111.md"
+    },
+    {
+      "label": "111A",
+      "ref": "r 111A",
+      "heading": "Consolidation of certificates",
+      "part": "Part 9 Miscellaneous",
+      "file": "section-111a.md"
+    },
+    {
+      "label": "111B",
+      "ref": "r 111B",
+      "heading": "Authentication mark",
+      "part": "Part 9 Miscellaneous",
+      "file": "section-111b.md"
+    },
+    {
+      "label": "111C",
+      "ref": "r 111C",
+      "heading": "Offences relating to application of authentication mark",
+      "part": "Part 9 Miscellaneous",
+      "file": "section-111c.md"
+    },
+    {
+      "label": "112",
+      "ref": "r 112",
+      "heading": "Details that must be provided in reports of accidents",
+      "part": "Part 9 Miscellaneous",
+      "file": "section-112.md"
+    },
+    {
+      "label": "112A",
+      "ref": "r 112A",
+      "heading": "Database for recording certificate details on Internet site",
+      "part": "Part 9 Miscellaneous",
+      "file": "section-112a.md"
+    },
+    {
+      "label": "112B",
+      "ref": "r 112B",
+      "heading": "Access to database",
+      "part": "Part 9 Miscellaneous",
+      "file": "section-112b.md"
+    },
+    {
+      "label": "113",
+      "ref": "r 113",
+      "heading": "Existing and in-process works, installations, fittings, and appliances",
+      "part": "Part 9 Miscellaneous",
+      "file": "section-113.md"
+    },
+    {
+      "label": "114",
+      "ref": "r 114",
+      "heading": "Declared articles under previous regulations",
+      "part": "Part 9 Miscellaneous",
+      "file": "section-114.md"
+    },
+    {
+      "label": "115",
+      "ref": "r 115",
+      "heading": "Specified fittings and appliances under previous regulations",
+      "part": "Part 9 Miscellaneous",
+      "file": "section-115.md"
+    },
+    {
+      "label": "116",
+      "ref": "r 116",
+      "heading": "Secretary's exemptions",
+      "part": "Part 9 Miscellaneous",
+      "file": "section-116.md"
+    },
+    {
+      "label": "117",
+      "ref": "r 117",
+      "heading": "Warrants of electrical fitness",
+      "part": "Part 9 Miscellaneous",
+      "file": "section-117.md"
+    },
+    {
+      "label": "118",
+      "ref": "r 118",
+      "heading": "Certificates of compliance",
+      "part": "Part 9 Miscellaneous",
+      "file": "section-118.md"
+    },
+    {
+      "label": "118A",
+      "ref": "r 118A",
+      "heading": "Transitional provision relating to Electricity (Safety) Amendment Regulations 2011",
+      "part": "Part 9 Miscellaneous",
+      "file": "section-118a.md"
+    },
+    {
+      "label": "118B",
+      "ref": "r 118B",
+      "heading": "Transitional provision relating to Electricity (Safety) Amendment Regulations 2012",
+      "part": "Part 9 Miscellaneous",
+      "file": "section-118b.md"
+    },
+    {
+      "label": "118C",
+      "ref": "r 118C",
+      "heading": "Savings provision for existing mining electrical equipment in relation to Electricity (Safety) Amendment Regulations 2013",
+      "part": "Part 9 Miscellaneous",
+      "file": "section-118c.md"
+    },
+    {
+      "label": "118D",
+      "ref": "r 118D",
+      "heading": "Transitional provision relating to Electricity (Safety) Amendment Regulations 2013",
+      "part": "Part 9 Miscellaneous",
+      "file": "section-118d.md"
+    },
+    {
+      "label": "119",
+      "ref": "r 119",
+      "heading": "Arbitrators",
+      "part": "Part 9 Miscellaneous",
+      "file": "section-119.md"
+    },
+    {
+      "label": "120",
+      "ref": "r 120",
+      "heading": "Revocation of Electricity Regulations 1997",
+      "part": "Part 9 Miscellaneous",
+      "file": "section-120.md"
+    },
+    {
+      "label": "121",
+      "ref": "r 121",
+      "heading": "Amendment to Electricity (Hazards from Trees) Regulations 2003",
+      "part": "Part 9 Miscellaneous",
+      "file": "section-121.md"
+    },
+    {
+      "label": "122",
+      "ref": "r 122",
+      "heading": "Amendments to Electricity (China Free Trade Agreement) Regulations 2008",
+      "part": "Part 9 Miscellaneous",
+      "file": "section-122.md"
+    },
+    {
+      "label": "Schedule 1AA",
+      "ref": "Schedule 1AA",
+      "heading": "Transitional, savings, and related provisions",
+      "part": "",
+      "file": "schedule-1aa.md"
+    },
+    {
+      "label": "Schedule 1",
+      "ref": "Schedule 1",
+      "heading": "Prescribed electrical work",
+      "part": "",
+      "file": "schedule-1.md"
+    },
+    {
+      "label": "Schedule 2",
+      "ref": "Schedule 2",
+      "heading": "Electrical codes of practice and official standards cited in these regulations",
+      "part": "",
+      "file": "schedule-2.md"
+    },
+    {
+      "label": "Schedule 3",
+      "ref": "Schedule 3",
+      "heading": "Infringement notice and reminder notice",
+      "part": "",
+      "file": "schedule-3.md"
+    },
+    {
+      "label": "Schedule 4",
+      "ref": "Schedule 4",
+      "heading": "Standards applicable to fittings and appliances",
+      "part": "",
+      "file": "schedule-4.md"
+    },
+    {
+      "label": "Schedule 5",
+      "ref": "Schedule 5",
+      "heading": "Prescribed fees payable to WorkSafe",
+      "part": "",
+      "file": "schedule-5.md"
+    },
+    {
+      "label": "Schedule 6",
+      "ref": "Schedule 6",
+      "heading": "Prescribed fees payable to Board",
+      "part": "",
+      "file": "schedule-6.md"
+    },
+    {
+      "label": "Schedule 7",
+      "ref": "Schedule 7",
+      "heading": "Authentication mark",
+      "part": "",
+      "file": "schedule-7.md"
+    },
+    {
+      "label": "Schedule 8",
+      "ref": "Schedule 8",
+      "heading": "Rules for mining electrical equipment and conductors",
+      "part": "",
+      "file": "schedule-8.md"
+    },
+    {
+      "label": "1",
+      "ref": "r 1",
+      "heading": "Title",
+      "part": "",
+      "file": "section-1-2.md"
+    },
+    {
+      "label": "2",
+      "ref": "r 2",
+      "heading": "Commencement",
+      "part": "",
+      "file": "section-2-2.md"
+    },
+    {
+      "label": "3",
+      "ref": "r 3",
+      "heading": "Principal regulations",
+      "part": "",
+      "file": "section-3-2.md"
+    },
+    {
+      "label": "17",
+      "ref": "r 17",
+      "heading": "Application of amendments made by these regulations",
+      "part": "",
+      "file": "section-17-2.md"
+    }
+  ]
+}

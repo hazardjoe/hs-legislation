@@ -1,0 +1,11 @@
+# Electricity (Safety) Regulations 2010, r 34 Protective fittings for works
+As at 2 October 2026 · In force · Source: https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2010/36/en/latest/ · Fetched 11 December 2026
+Copy of public NZ legislation from the NZ Legislation API. Not the official version: check legislation.govt.nz.
+
+(1) The owner of works must ensure that the works have adequate electrical protection against short circuits and earth faults.
+(2) Where fittings that form part of any works are used to protect against over-current, short-circuiting, earth fault current, overvoltage, under-voltage, and no voltage, the owner of those works must ensure that the fittings are designed and installed to achieve the maximum practicable sensitivity and minimum practicable operating times, within the limits necessary to achieve discrimination, in relation to the characteristics of the circuits or other fittings that those fittings protect.
+(3) The owner or operator of works that contain fittings referred to in subclause (2) must ensure that the fittings are set to achieve the maximum practicable sensitivity and minimum practicable operating times, within the limits necessary to achieve discrimination, in relation to the characteristics of the circuits or other fittings that those fittings protect.
+(4) A person who owns works commits an offence and is liable on conviction to a level 2 penalty if he or she fails to comply with subclause (1) or (2).
+(5) A person who owns or operates works commits an offence and is liable on conviction to a level 2 penalty if he or she fails to comply with subclause (3).
+SR 1997/60 rr 60, 61, 62(1)
+Amendment notes: Regulation 34(4): amended, on 4 October 2013, by regulation 3(2) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).; Regulation 34(4): amended, on 1 July 2013, by regulation 7(1) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).; Regulation 34(5): amended, on 4 October 2013, by regulation 3(2) of the Criminal Procedure (Consequential Amendments) Regulations 2013 (SR 2013/409).; Regulation 34(5): amended, on 1 July 2013, by regulation 7(1) of the Electricity (Safety) Amendment Regulations 2012 (SR 2012/279).

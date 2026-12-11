@@ -1,0 +1,305 @@
+{
+  "work_id": "act_public_2026_38",
+  "title": "Health and Safety at Work Amendment Act 2026",
+  "version_id": "act_public_2026_38_en_2026-07-09B",
+  "as_at": "2026-07-09",
+  "status": "Not yet in force",
+  "source_xml": "https://www.legislation.govt.nz/act/public/2026/38/en/2026-07-09B.xml",
+  "fetched_at": "2026-12-11",
+  "sections": [
+    {
+      "label": "1",
+      "ref": "s 1",
+      "heading": "Title",
+      "part": "",
+      "file": "section-1.md"
+    },
+    {
+      "label": "2",
+      "ref": "s 2",
+      "heading": "Commencement",
+      "part": "",
+      "file": "section-2.md"
+    },
+    {
+      "label": "3",
+      "ref": "s 3",
+      "heading": "Principal Act",
+      "part": "Part 1 Amendments to Health and Safety at Work Act 2015",
+      "file": "section-3.md"
+    },
+    {
+      "label": "4",
+      "ref": "s 4",
+      "heading": "Section 3 replaced (Purpose)",
+      "part": "Part 1 Amendments to Health and Safety at Work Act 2015",
+      "file": "section-4.md"
+    },
+    {
+      "label": "5",
+      "ref": "s 5",
+      "heading": "Section 7 amended (Application of Act to Armed Forces)",
+      "part": "Part 1 Amendments to Health and Safety at Work Act 2015",
+      "file": "section-5.md"
+    },
+    {
+      "label": "6",
+      "ref": "s 6",
+      "heading": "Section 8 amended (Application of Act to intelligence and security agencies)",
+      "part": "Part 1 Amendments to Health and Safety at Work Act 2015",
+      "file": "section-6.md"
+    },
+    {
+      "label": "7",
+      "ref": "s 7",
+      "heading": "Section 16 amended (Interpretation)",
+      "part": "Part 1 Amendments to Health and Safety at Work Act 2015",
+      "file": "section-7.md"
+    },
+    {
+      "label": "8",
+      "ref": "s 8",
+      "heading": "Section 17 amended (Meaning of PCBU)",
+      "part": "Part 1 Amendments to Health and Safety at Work Act 2015",
+      "file": "section-8.md"
+    },
+    {
+      "label": "9",
+      "ref": "s 9",
+      "heading": "New sections 22A and 22B inserted",
+      "part": "Part 1 Amendments to Health and Safety at Work Act 2015",
+      "file": "section-9.md"
+    },
+    {
+      "label": "10",
+      "ref": "s 10",
+      "heading": "Section 23 amended (Meaning of notifiable injury or illness)",
+      "part": "Part 1 Amendments to Health and Safety at Work Act 2015",
+      "file": "section-10.md"
+    },
+    {
+      "label": "11",
+      "ref": "s 11",
+      "heading": "New sections 25A to 25C and cross-heading inserted",
+      "part": "Part 1 Amendments to Health and Safety at Work Act 2015",
+      "file": "section-11.md"
+    },
+    {
+      "label": "12",
+      "ref": "s 12",
+      "heading": "Section 34 replaced (PCBU must consult other PCBUs with same duty)",
+      "part": "Part 1 Amendments to Health and Safety at Work Act 2015",
+      "file": "section-12.md"
+    },
+    {
+      "label": "13",
+      "ref": "s 13",
+      "heading": "Section 35 replaced (Compliance with other enactments)",
+      "part": "Part 1 Amendments to Health and Safety at Work Act 2015",
+      "file": "section-13.md"
+    },
+    {
+      "label": "14",
+      "ref": "s 14",
+      "heading": "Section 36 amended (Primary duty of care)",
+      "part": "Part 1 Amendments to Health and Safety at Work Act 2015",
+      "file": "section-14.md"
+    },
+    {
+      "label": "15",
+      "ref": "s 15",
+      "heading": "Section 37 amended (Duty of PCBU who manages or controls workplace)",
+      "part": "Part 1 Amendments to Health and Safety at Work Act 2015",
+      "file": "section-15.md"
+    },
+    {
+      "label": "16",
+      "ref": "s 16",
+      "heading": "Section 38 amended (Duty of PCBU who manages or controls fixtures, fittings, or plant at workplaces)",
+      "part": "Part 1 Amendments to Health and Safety at Work Act 2015",
+      "file": "section-16.md"
+    },
+    {
+      "label": "17",
+      "ref": "s 17",
+      "heading": "Section 39 amended (Duty of PCBU who designs plant, substances, or structures)",
+      "part": "Part 1 Amendments to Health and Safety at Work Act 2015",
+      "file": "section-17.md"
+    },
+    {
+      "label": "18",
+      "ref": "s 18",
+      "heading": "Section 40 amended (Duty of PCBU who manufactures plant, substances, or structures)",
+      "part": "Part 1 Amendments to Health and Safety at Work Act 2015",
+      "file": "section-18.md"
+    },
+    {
+      "label": "19",
+      "ref": "s 19",
+      "heading": "Section 41 amended (Duty of PCBU who imports plant, substances, or structures)",
+      "part": "Part 1 Amendments to Health and Safety at Work Act 2015",
+      "file": "section-19.md"
+    },
+    {
+      "label": "20",
+      "ref": "s 20",
+      "heading": "Section 42 amended (Duty of PCBU who supplies plant, substances, or structures)",
+      "part": "Part 1 Amendments to Health and Safety at Work Act 2015",
+      "file": "section-20.md"
+    },
+    {
+      "label": "21",
+      "ref": "s 21",
+      "heading": "Section 43 amended (Duty of PCBU who installs, constructs, or commissions plant or structures)",
+      "part": "Part 1 Amendments to Health and Safety at Work Act 2015",
+      "file": "section-21.md"
+    },
+    {
+      "label": "22",
+      "ref": "s 22",
+      "heading": "Section 44 amended (Duty of officers)",
+      "part": "Part 1 Amendments to Health and Safety at Work Act 2015",
+      "file": "section-22.md"
+    },
+    {
+      "label": "23",
+      "ref": "s 23",
+      "heading": "Section 144 amended (Private prosecutions)",
+      "part": "Part 1 Amendments to Health and Safety at Work Act 2015",
+      "file": "section-23.md"
+    },
+    {
+      "label": "24",
+      "ref": "s 24",
+      "heading": "Section 151 amended (Sentencing criteria)",
+      "part": "Part 1 Amendments to Health and Safety at Work Act 2015",
+      "file": "section-24.md"
+    },
+    {
+      "label": "25",
+      "ref": "s 25",
+      "heading": "Section 190 amended (Functions and powers of regulator other than WorkSafe)",
+      "part": "Part 1 Amendments to Health and Safety at Work Act 2015",
+      "file": "section-25.md"
+    },
+    {
+      "label": "26",
+      "ref": "s 26",
+      "heading": "Section 219 amended (Procedure for making regulations relating to definitions, exclusions, or exemptions)",
+      "part": "Part 1 Amendments to Health and Safety at Work Act 2015",
+      "file": "section-26.md"
+    },
+    {
+      "label": "27",
+      "ref": "s 27",
+      "heading": "Section 220 amended (Regulator may grant exemption from compliance with regulations)",
+      "part": "Part 1 Amendments to Health and Safety at Work Act 2015",
+      "file": "section-27.md"
+    },
+    {
+      "label": "28",
+      "ref": "s 28",
+      "heading": "Section 222 amended (Approval of codes of practice)",
+      "part": "Part 1 Amendments to Health and Safety at Work Act 2015",
+      "file": "section-28.md"
+    },
+    {
+      "label": "29",
+      "ref": "s 29",
+      "heading": "New section 222A inserted (Development of approved codes of practice)",
+      "part": "Part 1 Amendments to Health and Safety at Work Act 2015",
+      "file": "section-29.md"
+    },
+    {
+      "label": "30",
+      "ref": "s 30",
+      "heading": "Section 226 amended (Use of approved codes of practice in proceedings)",
+      "part": "Part 1 Amendments to Health and Safety at Work Act 2015",
+      "file": "section-30.md"
+    },
+    {
+      "label": "31",
+      "ref": "s 31",
+      "heading": "Schedule 1 amended",
+      "part": "Part 1 Amendments to Health and Safety at Work Act 2015",
+      "file": "section-31.md"
+    },
+    {
+      "label": "32",
+      "ref": "s 32",
+      "heading": "New Schedule 1A inserted",
+      "part": "Part 1 Amendments to Health and Safety at Work Act 2015",
+      "file": "section-32.md"
+    },
+    {
+      "label": "33",
+      "ref": "s 33",
+      "heading": "Principal Act",
+      "part": "Part 2 Amendments to WorkSafe New Zealand Act 2013",
+      "file": "section-33.md"
+    },
+    {
+      "label": "34",
+      "ref": "s 34",
+      "heading": "Section 3 amended (Interpretation)",
+      "part": "Part 2 Amendments to WorkSafe New Zealand Act 2013",
+      "file": "section-34.md"
+    },
+    {
+      "label": "35",
+      "ref": "s 35",
+      "heading": "Section 9 amended (WorkSafe New Zealand’s main objective)",
+      "part": "Part 2 Amendments to WorkSafe New Zealand Act 2013",
+      "file": "section-35.md"
+    },
+    {
+      "label": "36",
+      "ref": "s 36",
+      "heading": "Section 10 amended (WorkSafe New Zealand’s functions)",
+      "part": "Part 2 Amendments to WorkSafe New Zealand Act 2013",
+      "file": "section-36.md"
+    },
+    {
+      "label": "37",
+      "ref": "s 37",
+      "heading": "Principal regulations",
+      "part": "Part 3 Amendments to Health and Safety at Work (General Risk and Workplace Management) Regulations 2016",
+      "file": "section-37.md"
+    },
+    {
+      "label": "38",
+      "ref": "s 38",
+      "heading": "Regulation 9 amended (Duty to provide information, supervision, training, and instruction)",
+      "part": "Part 3 Amendments to Health and Safety at Work (General Risk and Workplace Management) Regulations 2016",
+      "file": "section-38.md"
+    },
+    {
+      "label": "39",
+      "ref": "s 39",
+      "heading": "Regulation 15 amended (General duty of PCBU to provide personal protective equipment)",
+      "part": "Part 3 Amendments to Health and Safety at Work (General Risk and Workplace Management) Regulations 2016",
+      "file": "section-39.md"
+    },
+    {
+      "label": "40",
+      "ref": "s 40",
+      "heading": "Regulation 19 amended (Duty of PCBU to ensure personal protective equipment worn or used by other persons)",
+      "part": "Part 3 Amendments to Health and Safety at Work (General Risk and Workplace Management) Regulations 2016",
+      "file": "section-40.md"
+    },
+    {
+      "label": "Schedule 1",
+      "ref": "Schedule 1",
+      "heading": "New Part 3 inserted into Schedule 1 of Health and Safety at Work Act 2015",
+      "part": "",
+      "file": "schedule-1.md"
+    },
+    {
+      "label": "Schedule 2",
+      "ref": "Schedule 2",
+      "heading": "New Schedule 1A inserted into Health and Safety at Work Act 2015",
+      "part": "",
+      "file": "schedule-2.md"
+    }
+  ]
+}
