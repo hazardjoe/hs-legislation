@@ -38,7 +38,7 @@ https://raw.githubusercontent.com/hazardjoe/hs-legislation/main/data/nz/works/ac
 
 ## Schedule
 
-Sundays at 06:30 UTC, and by hand from the Actions tab ("Fetch legislation"). The XML is downloaded only when a work's latest version is new.
+Fridays at 18:30 UTC (Saturday morning in New Zealand), and by hand from the Actions tab ("Fetch legislation"). The XML is downloaded only when a work's latest version is new.
 
 GitHub turns off scheduled workflows in a public repo after 60 days with no activity. Every run commits a change to `index.json` to keep the repo active, but GitHub's docs don't say whether a workflow's own commits count, so check the Actions tab every few weeks. If the schedule has been turned off, turn it back on there.
 

@@ -2,7 +2,8 @@ name: Fetch legislation
 
 on:
   schedule:
-    - cron: "30 6 * * 0" # Sunday 06:30 UTC, off the busy start of the hour
+    # Saturday morning in NZ, so a delayed run still lands before Monday. Off the busy start of the hour.
+    - cron: "30 18 * * 5" # Friday 18:30 UTC
   workflow_dispatch:
 
 permissions:
