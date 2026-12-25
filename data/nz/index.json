@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T22:14:29Z",
+  "generated_at": "2026-12-25T23:05:51Z",
   "notice": "Copy of public NZ legislation from the NZ Legislation API. Not the official version: check legislation.govt.nz.",
   "source": "NZ Legislation API (api.legislation.govt.nz)",
   "works": [
@@ -1142,30 +1142,6 @@
         }
       },
       {
-        "work_id": "secondary-legislation_pco-drafted_2016_18",
-        "title": "Health and Safety at Work (Petroleum Exploration and Extraction) Regulations 2016",
-        "type": "secondary_legislation",
-        "status": "In force",
-        "latest": {
-          "version_id": "secondary-legislation_pco-drafted_2016_18_en_2025-03-30",
-          "as_at": "2025-03-30",
-          "is_latest": true,
-          "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/18/en/latest/"
-        }
-      },
-      {
-        "work_id": "secondary-legislation_pco-drafted_2016_14",
-        "title": "Health and Safety at Work (Major Hazard Facilities) Regulations 2016",
-        "type": "secondary_legislation",
-        "status": "In force",
-        "latest": {
-          "version_id": "secondary-legislation_pco-drafted_2016_14_en_2025-03-30",
-          "as_at": "2025-03-30",
-          "is_latest": true,
-          "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/14/en/latest/"
-        }
-      },
-      {
         "work_id": "secondary-legislation_pco-drafted_2016_15",
         "title": "Health and Safety at Work (Asbestos) Regulations 2016",
         "type": "secondary_legislation",
@@ -1187,6 +1163,30 @@
           "as_at": "2025-03-30",
           "is_latest": true,
           "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/19/en/latest/"
+        }
+      },
+      {
+        "work_id": "secondary-legislation_pco-drafted_2016_18",
+        "title": "Health and Safety at Work (Petroleum Exploration and Extraction) Regulations 2016",
+        "type": "secondary_legislation",
+        "status": "In force",
+        "latest": {
+          "version_id": "secondary-legislation_pco-drafted_2016_18_en_2025-03-30",
+          "as_at": "2025-03-30",
+          "is_latest": true,
+          "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/18/en/latest/"
+        }
+      },
+      {
+        "work_id": "secondary-legislation_pco-drafted_2016_14",
+        "title": "Health and Safety at Work (Major Hazard Facilities) Regulations 2016",
+        "type": "secondary_legislation",
+        "status": "In force",
+        "latest": {
+          "version_id": "secondary-legislation_pco-drafted_2016_14_en_2025-03-30",
+          "as_at": "2025-03-30",
+          "is_latest": true,
+          "html": "https://www.legislation.govt.nz/secondary-legislation/pco-drafted/2016/14/en/latest/"
         }
       },
       {
